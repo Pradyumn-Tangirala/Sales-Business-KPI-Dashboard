@@ -1,0 +1,2501 @@
+Order_ID,Date,Customer_Name,Region,Category,Quantity,Unit_Price,Cost,Profit
+ORD-10000,2023-10-05,Nicholas Stone,North,Electronics,10,647.89,428.23,2196.6
+ORD-10001,2023-10-30,Thomas Lopez,North,Office Supplies,8,31.37,12.79,148.64
+ORD-10002,2023-03-12,Maria Coleman,North,Clothing,5,91.56,46.23,226.65
+ORD-10003,2023-04-19,Kayla Reynolds,North,Clothing,1,113.7,45.71,67.99
+ORD-10004,2023-09-30,Brianna Zimmerman,East,Clothing,8,107.26,49.97,458.32
+ORD-10005,2023-10-27,Alejandro Ruiz,East,Electronics,2,822.15,516.37,611.56
+ORD-10006,2023-12-05,Kevin Melendez,West,Clothing,6,96.49,49.12,284.22
+ORD-10007,2023-12-10,Kevin Morales,North,Office Supplies,9,23.94,10.47,121.23
+ORD-10008,2023-10-27,John Carrillo,East,Office Supplies,10,48.6,19.95,286.5
+ORD-10009,2023-12-07,Christina Cook,North,Electronics,2,312.57,168.84,287.46
+ORD-10010,2023-09-11,Jeffrey Turner,East,Electronics,8,414.9,284.38,1044.16
+ORD-10011,2023-05-26,Joshua Lopez,North,Furniture,5,40.95,26.95,70.0
+ORD-10012,2023-11-17,Dustin Sanchez,East,Office Supplies,6,38.48,12.69,154.74
+ORD-10013,2023-08-22,Alexandra Rogers,North,Electronics,8,842.18,572.38,2158.4
+ORD-10014,2023-11-14,Laura Shea,North,Clothing,8,65.94,37.06,231.04
+ORD-10015,2023-02-25,Christopher Pena,North,Electronics,6,362.76,217.85,869.46
+ORD-10016,2023-11-01,Andrew Jenkins,East,Clothing,5,22.43,9.83,63.0
+ORD-10017,2023-12-29,Jamie Mckinney,West,Office Supplies,10,44.64,13.93,307.1
+ORD-10018,2023-10-06,Patrick Sosa,North,Furniture,4,176.45,131.77,178.72
+ORD-10019,2023-08-26,Brooke Newman,East,Office Supplies,5,22.26,9.12,65.7
+ORD-10020,2023-01-02,Henry Thomas,North,Furniture,9,494.55,308.34,1675.89
+ORD-10021,2023-11-02,Donald Horn,East,Clothing,7,116.78,54.63,435.05
+ORD-10022,2023-03-03,Connie King,West,Clothing,7,73.63,42.12,220.57
+ORD-10023,2023-05-30,Sarah Dunn,East,Furniture,6,158.67,101.73,341.64
+ORD-10024,2023-02-02,Justin Stewart,North,Furniture,5,98.91,72.54,131.85
+ORD-10025,2023-04-08,Mrs. Shelby Smith,East,Electronics,9,796.02,494.38,2714.76
+ORD-10026,2023-12-27,Mr. Samuel Sandoval DDS,North,Clothing,6,117.75,66.94,304.86
+ORD-10027,2023-02-20,Stephanie Romero,North,Electronics,6,954.01,592.79,2167.32
+ORD-10028,2023-10-09,Austin Novak,North,Clothing,4,50.91,20.4,122.04
+ORD-10029,2023-03-20,Jacob Stone,South,Electronics,3,319.67,195.61,372.18
+ORD-10030,2023-12-16,Raymond Thomas,West,Furniture,2,451.23,357.56,187.34
+ORD-10031,2023-07-20,Christopher Holt,West,Furniture,2,135.55,91.37,88.36
+ORD-10032,2023-05-03,Erin Stone,West,Electronics,3,954.82,596.47,1075.05
+ORD-10033,2023-03-30,Debbie Jones,East,Furniture,3,468.71,316.06,457.95
+ORD-10034,2023-10-16,Jennifer Johnson,West,Furniture,9,90.35,60.45,269.1
+ORD-10035,2023-10-19,Anthony Christian,West,Office Supplies,10,26.83,9.52,173.1
+ORD-10036,2023-12-17,Leah Williams,East,Furniture,3,381.91,290.48,274.29
+ORD-10037,2023-09-27,David Mccarty,South,Furniture,2,336.5,262.66,147.68
+ORD-10038,2023-12-14,Steven Walker,West,Electronics,1,907.08,461.17,445.91
+ORD-10039,2023-07-12,Robert Schultz,South,Office Supplies,1,19.65,7.68,11.97
+ORD-10040,2023-12-07,Kathryn Novak,South,Clothing,2,100.47,50.92,99.1
+ORD-10041,2023-12-10,Robert Cooper,East,Furniture,9,399.77,286.18,1022.31
+ORD-10042,2023-10-06,Dana Lee,West,Clothing,9,104.71,51.67,477.36
+ORD-10043,2023-01-02,Austin Holt,North,Office Supplies,2,8.71,3.36,10.7
+ORD-10044,2023-12-24,Robert Whitehead,West,Furniture,10,353.18,215.16,1380.2
+ORD-10045,2023-11-10,Nathan Perez,North,Office Supplies,3,32.57,12.73,59.52
+ORD-10046,2023-01-31,Christian Keller,West,Office Supplies,2,26.42,10.12,32.6
+ORD-10047,2023-10-30,Robert Brown,South,Electronics,3,80.4,42.76,112.92
+ORD-10048,2023-07-30,Donald Miller,East,Clothing,6,94.57,53.59,245.88
+ORD-10049,2023-12-29,Valerie Fritz,West,Electronics,8,747.78,403.42,2754.88
+ORD-10050,2023-07-11,Shawn Zamora,West,Electronics,3,857.74,461.02,1190.16
+ORD-10051,2023-01-14,Brooke Mejia,North,Furniture,1,291.22,226.07,65.15
+ORD-10052,2023-12-16,Julie Leach,North,Furniture,6,128.08,95.21,197.22
+ORD-10053,2023-12-16,Kimberly Cooper,East,Office Supplies,10,19.45,7.17,122.8
+ORD-10054,2023-11-23,Travis Ruiz,West,Furniture,7,324.22,222.33,713.23
+ORD-10055,2023-10-21,Steven Hernandez,North,Electronics,7,80.59,44.58,252.07
+ORD-10056,2023-10-24,Carlos Leonard,East,Clothing,8,41.85,21.01,166.72
+ORD-10057,2023-12-20,Ashley Mason,West,Clothing,3,35.66,19.87,47.37
+ORD-10058,2023-06-25,Shannon Lara,West,Office Supplies,5,36.15,11.75,122.0
+ORD-10059,2023-12-31,Pamela Moran,North,Furniture,5,291.13,184.83,531.5
+ORD-10060,2023-05-30,Mark Moore,West,Furniture,3,113.27,80.39,98.64
+ORD-10061,2023-10-20,Kathryn Dean,West,Electronics,1,665.03,361.51,303.52
+ORD-10062,2023-03-26,John Dixon,North,Electronics,7,845.05,484.56,2523.43
+ORD-10063,2023-03-23,Margaret Rojas,West,Clothing,7,90.79,41.2,347.13
+ORD-10064,2023-08-18,Emily Washington,North,Electronics,6,138.12,83.06,330.36
+ORD-10065,2023-11-14,Diana Jimenez,North,Office Supplies,6,30.46,12.74,106.32
+ORD-10066,2023-06-20,Kelli Miller,North,Electronics,2,996.17,509.79,972.76
+ORD-10067,2023-11-18,Randy Proctor,West,Office Supplies,5,7.74,2.7,25.2
+ORD-10068,2023-08-04,Bradley Rodriguez,West,Clothing,3,99.56,55.59,131.91
+ORD-10069,2023-12-24,Juan Smith,West,Furniture,10,119.47,92.16,273.1
+ORD-10070,2023-10-05,Carmen Johnson,South,Electronics,2,274.53,183.57,181.92
+ORD-10071,2023-05-22,Eric Perkins,West,Electronics,5,349.97,239.96,550.05
+ORD-10072,2023-11-14,Kenneth Lewis,West,Clothing,8,33.78,15.02,150.08
+ORD-10073,2023-11-25,Julie Donaldson,North,Office Supplies,4,34.42,13.97,81.8
+ORD-10074,2023-11-19,Jeffrey Anderson,West,Furniture,8,23.0,14.07,71.44
+ORD-10075,2023-10-25,Kristopher White,South,Electronics,1,415.47,252.59,162.88
+ORD-10076,2023-06-18,John Huffman,East,Furniture,2,474.6,315.62,317.96
+ORD-10077,2023-01-18,Mark Massey,West,Furniture,1,165.83,126.84,38.99
+ORD-10078,2023-03-11,Dawn Rasmussen,West,Electronics,4,467.99,266.51,805.92
+ORD-10079,2023-02-13,Bradley Ayers,South,Clothing,1,68.64,35.73,32.91
+ORD-10080,2023-04-07,Chad Roach,East,Clothing,8,137.23,79.19,464.32
+ORD-10081,2023-09-14,David Pope,West,Furniture,8,451.43,359.78,733.2
+ORD-10082,2023-07-08,Michael Smith,West,Clothing,9,70.04,36.82,298.98
+ORD-10083,2023-09-06,Bethany Martin,East,Electronics,2,781.3,444.18,674.24
+ORD-10084,2023-10-01,Ann Thompson,North,Clothing,1,71.54,38.33,33.21
+ORD-10085,2023-12-21,Gary Estrada,West,Clothing,1,53.54,26.39,27.15
+ORD-10086,2023-11-21,Cynthia Patton,West,Furniture,5,221.5,164.06,287.2
+ORD-10087,2023-12-27,Amy Saunders,North,Electronics,5,430.04,278.06,759.9
+ORD-10088,2023-10-20,Aaron Wells Jr.,North,Electronics,6,191.37,129.87,369.0
+ORD-10089,2023-10-11,Brandon Cline,East,Furniture,10,417.04,293.49,1235.5
+ORD-10090,2023-02-16,Derrick Baxter,North,Furniture,3,94.6,65.05,88.65
+ORD-10091,2023-12-14,Mr. Jerry Price,North,Electronics,10,99.21,67.1,321.1
+ORD-10092,2023-12-11,Cindy Hartman,East,Clothing,8,112.31,63.01,394.4
+ORD-10093,2023-05-11,Amber Ballard,West,Clothing,6,33.0,17.59,92.46
+ORD-10094,2023-09-17,John Hernandez,North,Office Supplies,10,18.61,7.93,106.8
+ORD-10095,2023-10-02,Jessica Butler,West,Clothing,1,56.33,26.37,29.96
+ORD-10096,2023-07-07,Randy Cox,North,Office Supplies,4,32.09,13.64,73.8
+ORD-10097,2023-11-16,Sean Nixon,West,Electronics,10,358.47,190.99,1674.8
+ORD-10098,2023-10-25,Tammy Cruz,East,Electronics,1,621.91,355.93,265.98
+ORD-10099,2023-10-12,Joseph Clarke,West,Electronics,5,997.87,506.36,2457.55
+ORD-10100,2023-10-18,Dr. Gregory Chavez,North,Electronics,7,930.38,595.44,2344.58
+ORD-10101,2023-10-12,Richard Brown,North,Office Supplies,7,20.37,6.43,97.58
+ORD-10102,2023-12-12,Matthew Webb,South,Office Supplies,1,25.25,9.06,16.19
+ORD-10103,2023-09-10,Kelly Waters,East,Furniture,4,447.71,299.21,594.0
+ORD-10104,2023-04-21,Ryan Flores,West,Furniture,7,316.59,190.53,882.42
+ORD-10105,2023-04-15,Paul King,South,Furniture,3,317.04,237.29,239.25
+ORD-10106,2023-09-10,Robert Rodriguez,North,Office Supplies,6,8.53,3.22,31.86
+ORD-10107,2023-12-01,Jennifer Ray,East,Office Supplies,8,48.62,21.4,217.76
+ORD-10108,2023-04-06,Christopher Washington,East,Office Supplies,2,29.63,9.81,39.64
+ORD-10109,2023-01-31,Stephen Martin,South,Clothing,1,139.63,63.55,76.08
+ORD-10110,2023-10-23,Darlene Scott,East,Furniture,6,334.14,244.67,536.82
+ORD-10111,2023-09-01,John Simpson,North,Electronics,5,459.01,248.89,1050.6
+ORD-10112,2023-07-19,Matthew Hamilton,West,Electronics,7,921.42,552.06,2585.52
+ORD-10113,2023-11-29,Tracy Adams,North,Furniture,8,102.14,79.92,177.76
+ORD-10114,2023-05-19,Megan Sanchez,North,Furniture,10,460.79,295.46,1653.3
+ORD-10115,2023-10-15,Matthew Simpson,West,Electronics,7,848.65,586.34,1836.17
+ORD-10116,2023-01-24,William Lee,East,Clothing,3,139.29,78.08,183.63
+ORD-10117,2023-08-09,Nancy Grant,North,Clothing,8,117.02,68.83,385.52
+ORD-10118,2023-03-09,Stephen Jones,East,Office Supplies,10,37.44,18.32,191.2
+ORD-10119,2023-07-05,Alyssa Bailey,West,Office Supplies,2,27.88,13.86,28.04
+ORD-10120,2023-11-13,Lisa Ferguson,West,Clothing,10,137.76,67.98,697.8
+ORD-10121,2023-04-16,Sally Kelly,North,Electronics,7,488.09,321.33,1167.32
+ORD-10122,2023-11-23,Matthew Newman,North,Office Supplies,5,38.78,16.15,113.15
+ORD-10123,2023-05-24,Samantha Stephens,West,Clothing,6,50.28,21.21,174.42
+ORD-10124,2023-03-21,Adam Lyons,South,Clothing,2,89.08,44.86,88.44
+ORD-10125,2023-08-29,Mary Carey,North,Furniture,10,227.76,150.64,771.2
+ORD-10126,2023-04-23,Jacqueline Green,East,Furniture,4,248.26,157.63,362.52
+ORD-10127,2023-09-22,Crystal Simmons,North,Clothing,5,36.41,21.45,74.8
+ORD-10128,2023-10-03,Lauren Pacheco,East,Electronics,10,638.26,443.94,1943.2
+ORD-10129,2023-09-12,Rachel Wilson,West,Electronics,2,470.95,260.12,421.66
+ORD-10130,2023-05-01,William Gomez,South,Electronics,1,740.12,397.13,342.99
+ORD-10131,2023-05-29,Jennifer Jones,North,Clothing,10,85.62,37.47,481.5
+ORD-10132,2023-10-21,Elaine Martinez,North,Furniture,5,107.46,67.96,197.5
+ORD-10133,2023-05-19,Sarah Mann,North,Furniture,2,311.22,229.71,163.02
+ORD-10134,2023-01-08,Cheryl Simon DDS,East,Electronics,1,793.97,535.65,258.32
+ORD-10135,2023-09-16,Mario Williams,East,Electronics,8,493.71,333.28,1283.44
+ORD-10136,2023-10-01,Carly Wilkins,North,Electronics,8,322.68,189.84,1062.72
+ORD-10137,2023-11-18,Jason Hammond,East,Clothing,10,73.95,44.14,298.1
+ORD-10138,2023-12-11,William Mcdaniel,West,Clothing,9,124.05,58.15,593.1
+ORD-10139,2023-04-21,Carlos Richardson,North,Furniture,7,103.0,81.91,147.63
+ORD-10140,2023-06-28,Trevor Powell,North,Furniture,9,320.05,253.53,598.68
+ORD-10141,2023-11-21,Joel Simmons,North,Electronics,2,632.76,382.24,501.04
+ORD-10142,2023-05-23,Bonnie White,East,Electronics,6,444.25,278.07,997.08
+ORD-10143,2023-10-15,Mario Smith,West,Electronics,7,662.82,398.03,1853.53
+ORD-10144,2023-10-07,Jody Wilson,North,Furniture,6,263.54,189.46,444.48
+ORD-10145,2023-11-19,Robert Rice,West,Office Supplies,8,7.63,2.69,39.52
+ORD-10146,2023-10-13,Julie Lee,East,Office Supplies,9,34.05,10.46,212.31
+ORD-10147,2023-12-01,Lauren Christian,East,Electronics,6,486.76,340.28,878.88
+ORD-10148,2023-11-28,Scott Williams,North,Electronics,5,889.52,466.77,2113.75
+ORD-10149,2023-07-10,Matthew Compton,North,Electronics,10,914.08,628.32,2857.6
+ORD-10150,2023-04-25,Patricia Rodriguez,West,Electronics,6,653.48,389.9,1581.48
+ORD-10151,2023-03-12,Ronald Young,West,Furniture,9,487.74,297.95,1708.11
+ORD-10152,2023-08-30,Joseph Small,North,Electronics,2,657.91,408.44,498.94
+ORD-10153,2023-03-11,Rachel Franco,North,Furniture,10,89.49,63.65,258.4
+ORD-10154,2023-04-22,Craig Arnold,West,Clothing,3,92.33,44.6,143.19
+ORD-10155,2023-02-07,Kathleen Joseph,East,Office Supplies,10,19.62,9.19,104.3
+ORD-10156,2023-12-05,Daniel Garcia,North,Office Supplies,1,22.69,8.74,13.95
+ORD-10157,2023-12-22,David Johnson,North,Office Supplies,7,28.31,11.3,119.07
+ORD-10158,2023-11-18,Steven Parker,West,Clothing,7,70.0,36.17,236.81
+ORD-10159,2023-07-23,Laura Jones,North,Electronics,2,792.34,462.04,660.6
+ORD-10160,2023-08-09,Penny Mullins,North,Electronics,6,593.07,395.46,1185.66
+ORD-10161,2023-09-26,Colleen Johnston,South,Clothing,2,126.12,57.98,136.28
+ORD-10162,2023-12-07,Emily Smith,North,Clothing,9,79.32,44.32,315.0
+ORD-10163,2023-12-05,Jennifer Christian,East,Furniture,6,346.47,254.85,549.72
+ORD-10164,2023-05-17,William Miller,West,Office Supplies,4,34.38,10.97,93.64
+ORD-10165,2023-01-20,Kristin Lopez,West,Clothing,4,132.31,77.02,221.16
+ORD-10166,2023-12-31,Danielle Wilcox,North,Clothing,8,57.53,24.77,262.08
+ORD-10167,2023-08-26,James Kelly,West,Furniture,9,150.63,116.55,306.72
+ORD-10168,2023-05-27,Savannah Rivera,South,Furniture,2,383.04,288.75,188.58
+ORD-10169,2023-12-03,Kevin Richardson,East,Clothing,8,24.27,13.61,85.28
+ORD-10170,2023-10-07,Michael Kelly,West,Furniture,3,85.63,57.55,84.24
+ORD-10171,2023-11-02,Hayden Buckley,East,Office Supplies,9,10.94,3.41,67.77
+ORD-10172,2023-10-15,Elizabeth Waters,North,Furniture,1,64.29,42.31,21.98
+ORD-10173,2023-12-11,Molly Stevenson,West,Office Supplies,10,33.6,13.27,203.3
+ORD-10174,2023-03-09,Michael Vance,North,Electronics,1,758.46,381.81,376.65
+ORD-10175,2023-12-27,Joshua Lucero,North,Electronics,9,890.32,477.58,3714.66
+ORD-10176,2023-11-20,Adam Thompson,East,Clothing,1,86.16,38.91,47.25
+ORD-10177,2023-10-26,Jeffrey Clark,South,Office Supplies,1,26.17,8.22,17.95
+ORD-10178,2023-08-05,Nicole Frazier,East,Electronics,10,767.01,435.34,3316.7
+ORD-10179,2023-01-01,Carlos Archer,South,Office Supplies,3,5.8,2.39,10.23
+ORD-10180,2023-10-31,Cassidy Thomas,West,Office Supplies,7,21.22,7.19,98.21
+ORD-10181,2023-10-26,Wesley Byrd,East,Clothing,3,40.59,21.71,56.64
+ORD-10182,2023-10-31,Diane Holmes,North,Clothing,9,88.66,51.2,337.14
+ORD-10183,2023-11-03,Justin Cooper,West,Office Supplies,8,13.25,4.36,71.12
+ORD-10184,2023-12-25,Nicole House,North,Office Supplies,4,8.26,3.5,19.04
+ORD-10185,2023-06-28,Alexander Adams,North,Clothing,1,32.32,16.07,16.25
+ORD-10186,2023-02-02,Linda Lane,East,Furniture,2,475.82,361.69,228.26
+ORD-10187,2023-05-05,Frank Foster,South,Office Supplies,2,13.95,5.79,16.32
+ORD-10188,2023-09-12,Jordan Davis,West,Furniture,2,419.85,295.91,247.88
+ORD-10189,2023-10-11,Albert Cruz,East,Electronics,2,455.24,254.24,402.0
+ORD-10190,2023-06-27,Johnny Walker,East,Furniture,5,476.53,370.04,532.45
+ORD-10191,2023-11-24,Eric Mcdaniel,North,Clothing,4,22.93,10.41,50.08
+ORD-10192,2023-10-11,Mark Olson,West,Clothing,7,79.39,43.9,248.43
+ORD-10193,2023-11-22,Kevin Bolton,East,Electronics,2,722.05,439.27,565.56
+ORD-10194,2023-05-12,Ricardo Lawson,North,Clothing,5,127.06,63.64,317.1
+ORD-10195,2023-03-01,Jerry Young,North,Clothing,3,134.95,54.38,241.71
+ORD-10196,2023-11-23,Nancy Hill MD,North,Office Supplies,7,31.39,9.85,150.78
+ORD-10197,2023-11-25,Jamie Harmon,West,Office Supplies,9,31.92,15.89,144.27
+ORD-10198,2023-09-02,Ashlee Cooley,East,Office Supplies,7,6.4,2.4,28.0
+ORD-10199,2023-12-28,Megan Russell,East,Office Supplies,1,38.9,14.89,24.01
+ORD-10200,2023-08-30,Melissa Coleman,East,Office Supplies,10,42.28,15.56,267.2
+ORD-10201,2023-11-12,Sean Norton,West,Clothing,1,119.7,61.61,58.09
+ORD-10202,2023-12-09,Michael Olsen,West,Office Supplies,9,42.23,20.24,197.91
+ORD-10203,2023-09-13,Ryan Goodwin,East,Electronics,1,804.38,535.1,269.28
+ORD-10204,2023-07-09,Kristen Tucker,East,Clothing,8,41.88,16.78,200.8
+ORD-10205,2023-03-07,Dustin Pearson,North,Office Supplies,4,42.51,15.89,106.48
+ORD-10206,2023-09-15,Jimmy Garcia,South,Furniture,2,137.57,85.46,104.22
+ORD-10207,2023-12-06,Brian Roach,East,Furniture,1,245.83,155.11,90.72
+ORD-10208,2023-12-27,Frederick Myers,East,Office Supplies,3,43.0,21.29,65.13
+ORD-10209,2023-03-08,Brianna Osborne,West,Electronics,10,900.11,575.72,3243.9
+ORD-10210,2023-09-02,Anthony Jackson,East,Office Supplies,2,31.94,15.93,32.02
+ORD-10211,2023-11-25,Zachary Cole,East,Electronics,8,166.6,103.57,504.24
+ORD-10212,2023-11-27,William Herring III,North,Furniture,6,50.38,33.26,102.72
+ORD-10213,2023-12-09,Megan Harrison,East,Clothing,2,86.63,46.88,79.5
+ORD-10214,2023-12-15,Cassandra Silva,East,Office Supplies,4,8.48,3.78,18.8
+ORD-10215,2023-11-24,Jennifer Williams,East,Office Supplies,10,29.11,13.07,160.4
+ORD-10216,2023-04-09,Karl Cole,East,Clothing,10,92.35,39.16,531.9
+ORD-10217,2023-07-14,Michael Brown,East,Office Supplies,2,20.1,9.34,21.52
+ORD-10218,2023-10-14,David Stevens,West,Furniture,6,198.35,149.46,293.34
+ORD-10219,2023-12-17,Katherine Campbell,West,Office Supplies,2,7.39,3.17,8.44
+ORD-10220,2023-12-07,Amber Walker,North,Furniture,9,173.05,119.94,477.99
+ORD-10221,2023-10-11,Sandra Nichols,West,Office Supplies,10,14.68,6.92,77.6
+ORD-10222,2023-12-01,Christina Dean,West,Electronics,6,540.04,370.13,1019.46
+ORD-10223,2023-10-29,Jacob Cooper,North,Clothing,9,138.48,78.87,536.49
+ORD-10224,2023-12-30,Richard Smith,East,Electronics,8,769.82,432.82,2696.0
+ORD-10225,2023-05-27,Kevin Contreras,East,Furniture,9,75.16,55.75,174.69
+ORD-10226,2023-04-26,Holly Green,East,Office Supplies,1,44.46,17.77,26.69
+ORD-10227,2023-05-08,John Johnson,West,Office Supplies,3,35.43,15.12,60.93
+ORD-10228,2023-11-15,Ian Lopez,West,Furniture,5,207.15,161.25,229.5
+ORD-10229,2023-12-20,Megan Owen,West,Clothing,2,149.81,69.97,159.68
+ORD-10230,2023-12-23,Angel Greene,East,Furniture,2,138.95,99.59,78.72
+ORD-10231,2023-11-22,Jennifer Coleman,South,Furniture,3,220.16,153.9,198.78
+ORD-10232,2023-12-24,Brian Barton,West,Furniture,4,402.2,271.62,522.32
+ORD-10233,2023-10-17,Cody Cole,South,Clothing,2,18.56,8.15,20.82
+ORD-10234,2023-06-07,Amy Morrison,West,Office Supplies,1,13.16,4.74,8.42
+ORD-10235,2023-12-09,Troy English,North,Furniture,8,228.21,147.86,642.8
+ORD-10236,2023-12-04,Ebony Robertson,West,Furniture,10,345.8,232.99,1128.1
+ORD-10237,2023-05-07,Samantha Rice,East,Electronics,3,609.99,420.29,569.1
+ORD-10238,2023-07-26,Jessica Garrett,West,Office Supplies,6,35.85,12.97,137.28
+ORD-10239,2023-11-25,Veronica Ford,South,Clothing,1,35.51,15.55,19.96
+ORD-10240,2023-11-29,Carlos Barnes,East,Office Supplies,4,40.02,16.16,95.44
+ORD-10241,2023-09-22,Laura Lee,North,Clothing,1,128.62,66.82,61.8
+ORD-10242,2023-08-14,Barbara Mcguire,East,Furniture,7,232.44,173.65,411.53
+ORD-10243,2023-05-04,Brittany Bradley,North,Office Supplies,3,27.49,9.29,54.6
+ORD-10244,2023-03-15,Joseph Rogers,West,Clothing,6,99.49,43.63,335.16
+ORD-10245,2023-11-15,Julie Smith,West,Clothing,6,124.1,50.63,440.82
+ORD-10246,2023-10-16,Alex Trujillo,South,Clothing,1,49.69,21.27,28.42
+ORD-10247,2023-10-01,Christopher Taylor,North,Electronics,6,698.19,356.91,2047.68
+ORD-10248,2023-06-06,Justin Brown,South,Office Supplies,3,28.75,12.64,48.33
+ORD-10249,2023-10-17,Robert Khan,North,Clothing,4,143.46,84.11,237.4
+ORD-10250,2023-11-18,Angela Gonzales,South,Clothing,3,93.71,37.54,168.51
+ORD-10251,2023-01-31,Marie Foster,North,Electronics,5,254.47,175.17,396.5
+ORD-10252,2023-11-02,Becky Camacho,East,Electronics,3,698.42,412.2,858.66
+ORD-10253,2023-01-27,Charles Benitez,East,Electronics,1,398.16,268.96,129.2
+ORD-10254,2023-02-09,Daniel Johnston,West,Clothing,10,134.96,67.46,675.0
+ORD-10255,2023-04-14,Brittney Mullins,East,Office Supplies,7,41.06,20.36,144.9
+ORD-10256,2023-11-25,Diana Ryan,North,Furniture,9,79.94,60.3,176.76
+ORD-10257,2023-11-28,Lisa Cline,East,Electronics,8,639.25,426.52,1701.84
+ORD-10258,2023-10-16,Joanna James,West,Office Supplies,6,42.24,16.41,154.98
+ORD-10259,2023-09-25,Angela Hoover,North,Furniture,2,285.08,180.28,209.6
+ORD-10260,2023-10-28,Shawna Zhang,West,Electronics,5,493.21,302.28,954.65
+ORD-10261,2023-10-27,John Mckinney,North,Clothing,3,65.09,38.53,79.68
+ORD-10262,2023-07-23,Gregory Frank,East,Furniture,1,202.69,161.93,40.76
+ORD-10263,2023-04-12,Michelle Webb,East,Office Supplies,7,19.96,8.96,77.0
+ORD-10264,2023-11-14,Daniel Perry,North,Electronics,5,774.57,421.47,1765.5
+ORD-10265,2023-11-23,Victoria Patel,South,Furniture,2,82.49,51.23,62.52
+ORD-10266,2023-05-28,Jimmy Lopez,West,Clothing,6,119.28,59.7,357.48
+ORD-10267,2023-12-02,Allison Griffith,West,Office Supplies,6,26.16,9.14,102.12
+ORD-10268,2023-02-27,Destiny Harrell,North,Electronics,2,315.21,185.6,259.22
+ORD-10269,2023-07-02,James Montgomery,East,Office Supplies,5,48.63,22.15,132.4
+ORD-10270,2023-08-19,Tina Moore,North,Electronics,10,598.15,397.82,2003.3
+ORD-10271,2023-04-07,Monica Smith,North,Electronics,2,917.0,604.64,624.72
+ORD-10272,2023-06-21,Teresa Warren,East,Clothing,2,85.74,39.09,93.3
+ORD-10273,2023-11-11,Nicole Aguilar,West,Furniture,8,263.02,160.81,817.68
+ORD-10274,2023-10-29,Mason Harding,West,Office Supplies,6,41.17,12.96,169.26
+ORD-10275,2023-11-12,Heather Lopez,West,Office Supplies,8,45.13,22.3,182.64
+ORD-10276,2023-09-21,Max Smith,East,Electronics,1,206.29,139.6,66.69
+ORD-10277,2023-08-07,Joseph Mitchell,West,Clothing,3,89.66,48.98,122.04
+ORD-10278,2023-11-25,Glenn Rose,West,Clothing,4,91.85,41.61,200.96
+ORD-10279,2023-12-22,Zachary Hill,West,Clothing,9,82.36,36.74,410.58
+ORD-10280,2023-05-07,Carlos Walker,East,Clothing,10,88.76,45.3,434.6
+ORD-10281,2023-02-11,John Bailey,South,Electronics,2,281.74,147.75,267.98
+ORD-10282,2023-02-15,Donna Perry,East,Clothing,5,148.95,66.1,414.25
+ORD-10283,2023-02-06,Anna House,South,Electronics,3,861.65,442.1,1258.65
+ORD-10284,2023-07-14,Robert Duke,East,Electronics,4,981.94,563.88,1672.24
+ORD-10285,2023-12-20,Todd Harmon,East,Electronics,4,864.67,436.82,1711.4
+ORD-10286,2023-03-10,Patrick Huang,North,Office Supplies,9,15.5,5.02,94.32
+ORD-10287,2023-05-22,Lacey Weaver,West,Office Supplies,2,32.61,16.08,33.06
+ORD-10288,2023-08-30,Roger Baker,East,Clothing,9,64.19,36.26,251.37
+ORD-10289,2023-01-04,Jennifer Davis,East,Electronics,4,733.72,397.94,1343.12
+ORD-10290,2023-07-17,Donna Vazquez,West,Furniture,9,360.37,244.87,1039.5
+ORD-10291,2023-06-10,Alejandra Ortiz,North,Furniture,2,125.02,93.71,62.62
+ORD-10292,2023-04-22,Megan Gray,North,Electronics,9,641.54,339.77,2715.93
+ORD-10293,2023-06-10,Jordan Chapman,North,Clothing,10,32.49,18.64,138.5
+ORD-10294,2023-07-15,Jon Thompson,North,Office Supplies,1,10.82,4.89,5.93
+ORD-10295,2023-10-14,Connie Powell,North,Electronics,6,600.0,405.54,1166.76
+ORD-10296,2023-10-31,Kristina Rhodes,West,Office Supplies,7,48.78,24.17,172.27
+ORD-10297,2023-11-24,Richard Smith,East,Clothing,3,144.2,82.01,186.57
+ORD-10298,2023-11-24,Anthony Palmer,East,Office Supplies,4,35.06,16.87,72.76
+ORD-10299,2023-05-16,Penny Roberts,North,Furniture,3,57.0,35.46,64.62
+ORD-10300,2023-11-01,Jose Copeland,South,Clothing,2,26.07,14.46,23.22
+ORD-10301,2023-10-30,David Anderson,East,Furniture,4,157.15,101.63,222.08
+ORD-10302,2023-03-06,Danielle Obrien,East,Furniture,2,153.45,92.19,122.52
+ORD-10303,2023-05-26,Kristie Hernandez,West,Furniture,1,417.42,290.3,127.12
+ORD-10304,2023-12-12,Sandra Young,West,Furniture,5,324.64,216.87,538.85
+ORD-10305,2023-08-19,Charles Anderson,West,Furniture,9,132.8,79.93,475.83
+ORD-10306,2023-07-22,Sara Reyes,North,Furniture,1,113.12,77.85,35.27
+ORD-10307,2023-12-21,Sheryl Simmons,East,Electronics,5,930.05,545.26,1923.95
+ORD-10308,2023-05-01,Linda Gonzales,East,Furniture,10,272.52,215.84,566.8
+ORD-10309,2023-06-12,Joshua Lynch,South,Clothing,1,96.72,40.12,56.6
+ORD-10310,2023-08-18,Lynn Nelson,North,Electronics,2,299.48,163.01,272.94
+ORD-10311,2023-04-25,Jason Williams,North,Clothing,2,31.17,12.76,36.82
+ORD-10312,2023-11-19,Jennifer Dixon,East,Clothing,10,124.46,66.77,576.9
+ORD-10313,2023-08-24,Deborah Reyes,East,Furniture,4,453.98,285.69,673.16
+ORD-10314,2023-05-30,Rhonda Knight,West,Electronics,7,505.89,276.98,1602.37
+ORD-10315,2023-02-28,Stacie Mcdonald,West,Furniture,5,342.05,211.49,652.8
+ORD-10316,2023-11-07,Derrick Wilson,West,Clothing,3,73.95,31.05,128.7
+ORD-10317,2023-06-05,Elizabeth Mooney DVM,West,Electronics,1,938.39,633.72,304.67
+ORD-10318,2023-10-03,Kristen King,South,Clothing,2,74.79,34.69,80.2
+ORD-10319,2023-01-03,Crystal Jackson,North,Electronics,9,889.65,465.64,3816.09
+ORD-10320,2023-03-02,Megan Jones,South,Clothing,2,117.06,63.03,108.06
+ORD-10321,2023-08-17,Joseph Potter,West,Clothing,6,45.8,24.24,129.36
+ORD-10322,2023-10-30,Jonathan Burns,East,Furniture,5,251.82,159.61,461.05
+ORD-10323,2023-11-04,Sherry Howard,East,Furniture,9,180.52,113.36,604.44
+ORD-10324,2023-04-21,Kelly Johnson,South,Furniture,1,72.38,47.35,25.03
+ORD-10325,2023-02-21,Daniel Shea,West,Electronics,3,85.73,45.37,121.08
+ORD-10326,2023-04-03,Zachary Lopez,East,Furniture,7,331.94,232.6,695.38
+ORD-10327,2023-04-02,Justin Brown,West,Office Supplies,9,17.48,7.83,86.85
+ORD-10328,2023-11-04,Charles Durham,East,Office Supplies,3,15.18,7.43,23.25
+ORD-10329,2023-12-27,John Jordan,North,Office Supplies,6,49.92,17.03,197.34
+ORD-10330,2023-07-12,David Horne,West,Electronics,9,990.92,531.11,4138.29
+ORD-10331,2023-02-28,Kevin Edwards,West,Furniture,8,463.64,299.39,1314.0
+ORD-10332,2023-09-29,Megan Duarte,West,Furniture,9,145.22,92.43,475.11
+ORD-10333,2023-07-10,Philip Craig,West,Electronics,8,886.89,444.88,3536.08
+ORD-10334,2023-03-30,Edward Jones,West,Office Supplies,8,20.83,6.48,114.8
+ORD-10335,2023-12-10,Amy Harrison,East,Furniture,5,477.9,365.4,562.5
+ORD-10336,2023-04-15,Mr. Daniel Garza,North,Clothing,5,15.05,8.93,30.6
+ORD-10337,2023-12-14,Christina Leonard,West,Office Supplies,5,9.11,3.13,29.9
+ORD-10338,2023-11-17,Kaylee Richard,North,Clothing,4,142.08,78.66,253.68
+ORD-10339,2023-06-30,Amanda Smith,North,Clothing,4,28.64,14.18,57.84
+ORD-10340,2023-12-28,Melissa Gray,East,Office Supplies,8,42.33,19.9,179.44
+ORD-10341,2023-08-02,David Williams,East,Office Supplies,9,43.3,17.41,233.01
+ORD-10342,2023-02-19,Tammy Johnson,North,Furniture,2,475.66,328.98,293.36
+ORD-10343,2023-04-15,Michelle Thompson,West,Furniture,8,167.25,109.52,461.84
+ORD-10344,2023-11-22,William Jones,East,Electronics,10,790.58,455.51,3350.7
+ORD-10345,2023-05-10,Claire Martinez,North,Electronics,3,577.96,399.25,536.13
+ORD-10346,2023-10-03,John Sloan,North,Furniture,9,68.1,44.59,211.59
+ORD-10347,2023-11-04,William Brown,East,Clothing,4,67.47,39.49,111.92
+ORD-10348,2023-08-04,Aaron Elliott,West,Electronics,3,289.8,184.39,316.23
+ORD-10349,2023-11-02,Anne Jimenez,North,Electronics,1,984.99,539.16,445.83
+ORD-10350,2023-08-09,Carla Mcclain,East,Office Supplies,8,19.72,9.05,85.36
+ORD-10351,2023-06-20,Nicholas Park,West,Furniture,10,456.44,334.73,1217.1
+ORD-10352,2023-04-10,Jennifer Livingston,East,Office Supplies,9,35.26,17.58,159.12
+ORD-10353,2023-12-23,Travis Hart,East,Furniture,5,127.16,97.29,149.35
+ORD-10354,2023-12-03,Gabriel Edwards,South,Electronics,1,89.73,53.29,36.44
+ORD-10355,2023-09-16,Travis Rice,North,Office Supplies,5,43.02,20.08,114.7
+ORD-10356,2023-11-24,Courtney Hurst,East,Clothing,4,81.23,44.83,145.6
+ORD-10357,2023-05-09,Brian Rocha,West,Office Supplies,6,12.47,5.81,39.96
+ORD-10358,2023-10-06,Shannon Andersen,North,Clothing,3,80.13,35.45,134.04
+ORD-10359,2023-03-30,Brent Garner,North,Office Supplies,1,8.39,2.92,5.47
+ORD-10360,2023-06-30,Stacey Hoffman,North,Office Supplies,6,45.05,18.41,159.84
+ORD-10361,2023-11-11,Christine Austin,South,Clothing,1,15.44,6.77,8.67
+ORD-10362,2023-06-14,Marilyn Leonard,West,Clothing,1,22.19,11.24,10.95
+ORD-10363,2023-01-13,Kent Anderson,North,Clothing,5,29.31,14.59,73.6
+ORD-10364,2023-05-23,Scott Bennett,North,Office Supplies,10,48.93,21.41,275.2
+ORD-10365,2023-10-24,Christine Rogers,West,Clothing,7,140.21,66.6,515.27
+ORD-10366,2023-10-31,Ryan Howell,South,Clothing,2,62.18,31.62,61.12
+ORD-10367,2023-02-12,Ryan Padilla,East,Electronics,2,126.16,78.39,95.54
+ORD-10368,2023-12-24,Robert Warren,North,Furniture,5,91.97,69.95,110.1
+ORD-10369,2023-03-16,Marcus Garcia,South,Furniture,3,323.52,203.38,360.42
+ORD-10370,2023-01-02,Jonathan Potter,East,Office Supplies,5,34.09,11.51,112.9
+ORD-10371,2023-10-30,Justin Barajas,North,Furniture,8,246.67,163.51,665.28
+ORD-10372,2023-04-22,Charles Martin,North,Office Supplies,10,16.36,5.08,112.8
+ORD-10373,2023-10-20,Elaine Chavez,East,Clothing,8,123.0,71.17,414.64
+ORD-10374,2023-07-04,William Lewis,North,Electronics,8,765.81,493.89,2175.36
+ORD-10375,2023-10-28,Pamela Shepard,South,Clothing,2,122.93,66.99,111.88
+ORD-10376,2023-03-25,Tonya Alvarez,East,Office Supplies,8,39.53,15.28,194.0
+ORD-10377,2023-10-19,Lindsey Mcmahon,North,Electronics,6,195.96,108.22,526.44
+ORD-10378,2023-12-24,Angela Sexton,East,Clothing,2,97.16,42.69,108.94
+ORD-10379,2023-11-29,Keith Brooks,East,Electronics,2,830.58,446.39,768.38
+ORD-10380,2023-09-10,Jamie Murray,West,Clothing,10,65.09,34.04,310.5
+ORD-10381,2023-10-30,Gregg Hernandez,East,Electronics,7,231.31,156.82,521.43
+ORD-10382,2023-03-27,Jose Flores,South,Electronics,3,494.58,251.41,729.51
+ORD-10383,2023-12-06,Raymond James,North,Clothing,7,44.24,20.11,168.91
+ORD-10384,2023-12-03,Tina Taylor,East,Clothing,1,89.1,49.4,39.7
+ORD-10385,2023-12-15,Robert Sanchez,East,Office Supplies,6,32.76,14.94,106.92
+ORD-10386,2023-12-15,Sharon Wilson,East,Furniture,6,292.97,232.8,361.02
+ORD-10387,2023-11-10,Dominique Wade,West,Electronics,1,192.15,132.79,59.36
+ORD-10388,2023-10-06,Elizabeth Lopez,South,Electronics,3,162.11,88.75,220.08
+ORD-10389,2023-02-02,Cory Davis,North,Clothing,2,131.56,74.51,114.1
+ORD-10390,2023-03-24,Robert Cross,East,Furniture,10,300.19,216.46,837.3
+ORD-10391,2023-04-04,William Mills,North,Furniture,3,81.54,51.02,91.56
+ORD-10392,2023-11-06,Tonya Brady,East,Clothing,3,138.22,58.21,240.03
+ORD-10393,2023-09-19,Paul Pena,North,Clothing,7,29.59,16.84,89.25
+ORD-10394,2023-04-10,Austin Cox,North,Furniture,9,271.06,207.4,572.94
+ORD-10395,2023-12-05,Robert Ramirez,North,Electronics,5,941.45,631.95,1547.5
+ORD-10396,2023-10-30,Larry Cox,West,Office Supplies,6,31.94,13.55,110.34
+ORD-10397,2023-10-29,Gina Heath,North,Furniture,5,406.51,304.4,510.55
+ORD-10398,2023-04-03,Christopher Roberts,North,Electronics,6,95.31,53.86,248.7
+ORD-10399,2023-10-27,Jessica Henry,West,Clothing,8,128.43,68.36,480.56
+ORD-10400,2023-10-01,Andrea Johnston,East,Electronics,4,611.63,350.68,1043.8
+ORD-10401,2023-12-30,Jeremy Martin,North,Furniture,9,157.26,101.74,499.68
+ORD-10402,2023-11-29,Susan Mitchell,West,Electronics,6,146.19,82.74,380.7
+ORD-10403,2023-10-02,Amber Rodriguez,North,Office Supplies,9,31.69,13.58,162.99
+ORD-10404,2023-11-25,Vickie Hall,East,Furniture,7,94.19,69.91,169.96
+ORD-10405,2023-11-25,Brandon Huang,North,Electronics,7,478.81,291.45,1311.52
+ORD-10406,2023-07-28,Joseph Travis,East,Office Supplies,5,33.06,14.6,92.3
+ORD-10407,2023-09-08,Dorothy Martin,East,Office Supplies,1,7.96,2.53,5.43
+ORD-10408,2023-12-10,Malik Ellis,East,Furniture,1,158.62,121.81,36.81
+ORD-10409,2023-01-02,Terry Pierce,North,Electronics,4,383.22,218.45,659.08
+ORD-10410,2023-01-14,Christopher Andrews,East,Furniture,5,60.95,47.67,66.4
+ORD-10411,2023-12-18,Veronica Brady,East,Furniture,1,305.41,197.71,107.7
+ORD-10412,2023-11-14,John Yang,North,Furniture,8,453.79,345.99,862.4
+ORD-10413,2023-11-24,Joshua Weber,North,Clothing,10,82.0,45.87,361.3
+ORD-10414,2023-10-22,Larry Lambert,East,Clothing,6,77.93,33.39,267.24
+ORD-10415,2023-11-06,Crystal Watts,East,Clothing,8,90.01,42.75,378.08
+ORD-10416,2023-10-12,Jonathan Marshall,North,Electronics,7,338.5,176.14,1136.52
+ORD-10417,2023-08-30,Michael Mendoza,East,Clothing,3,22.67,12.35,30.96
+ORD-10418,2023-05-04,Valerie Johnson,North,Furniture,8,262.21,179.87,658.72
+ORD-10419,2023-11-20,Laura Parrish,West,Furniture,1,119.61,93.77,25.84
+ORD-10420,2023-11-15,Crystal Mcdonald,North,Clothing,4,54.24,26.23,112.04
+ORD-10421,2023-11-29,Tyler Green,East,Furniture,7,80.4,52.07,198.31
+ORD-10422,2023-12-15,Derek Rich,East,Furniture,10,204.24,148.4,558.4
+ORD-10423,2023-10-24,Christopher Brennan,North,Electronics,10,802.99,461.04,3419.5
+ORD-10424,2023-10-25,Douglas Burns,West,Furniture,5,339.18,246.24,464.7
+ORD-10425,2023-10-25,Hunter Mccoy,West,Office Supplies,7,18.17,5.7,87.29
+ORD-10426,2023-01-05,Donald Collins,North,Electronics,10,169.77,105.25,645.2
+ORD-10427,2023-11-11,Rebekah Long,North,Furniture,3,389.2,256.51,398.07
+ORD-10428,2023-12-31,Michael Pratt,East,Furniture,6,20.57,13.98,39.54
+ORD-10429,2023-06-30,Kaitlyn Coleman,North,Electronics,3,277.95,177.34,301.83
+ORD-10430,2023-10-27,Stacey Fleming,North,Electronics,6,164.64,106.75,347.34
+ORD-10431,2023-05-15,Carol Brown,South,Clothing,3,145.73,67.63,234.3
+ORD-10432,2023-11-19,Margaret Crawford,North,Electronics,8,818.78,445.8,2983.84
+ORD-10433,2023-10-11,Laura Wilkins,East,Clothing,2,147.82,74.47,146.7
+ORD-10434,2023-04-04,Brandon Jones,West,Clothing,9,70.0,41.26,258.66
+ORD-10435,2023-12-28,Jared Woods,East,Office Supplies,6,30.73,11.76,113.82
+ORD-10436,2023-08-12,Crystal Farmer,East,Electronics,6,118.1,82.53,213.42
+ORD-10437,2023-10-15,Kelly Thompson,South,Electronics,3,394.45,225.87,505.74
+ORD-10438,2023-08-14,Jesus Green,West,Electronics,5,998.48,653.62,1724.3
+ORD-10439,2023-10-13,Raymond Russell,West,Furniture,4,271.66,215.67,223.96
+ORD-10440,2023-03-30,Cassandra Davis,East,Furniture,1,484.98,345.72,139.26
+ORD-10441,2023-10-16,Alejandra Hicks,North,Furniture,10,39.33,27.39,119.4
+ORD-10442,2023-07-29,Thomas Wolfe,West,Clothing,6,100.82,42.54,349.68
+ORD-10443,2023-04-03,Janet Gilmore,North,Clothing,6,146.64,84.1,375.24
+ORD-10444,2023-09-11,David Warren,West,Clothing,6,79.25,33.73,273.12
+ORD-10445,2023-01-13,Michael Riley,East,Office Supplies,6,21.06,7.13,83.58
+ORD-10446,2023-11-01,Mary Larson,West,Electronics,8,422.51,273.23,1194.24
+ORD-10447,2023-07-11,Tracy Valenzuela,East,Electronics,4,467.72,289.97,711.0
+ORD-10448,2023-02-23,Dr. Courtney Bradley DDS,North,Office Supplies,2,48.78,22.03,53.5
+ORD-10449,2023-04-11,Monica Thomas,North,Electronics,7,112.95,68.54,310.87
+ORD-10450,2023-12-28,Richard Jones,East,Clothing,5,53.63,22.47,155.8
+ORD-10451,2023-10-11,Gregory Taylor,East,Electronics,9,373.72,217.67,1404.45
+ORD-10452,2023-12-08,Victoria Torres,North,Office Supplies,7,20.19,6.9,93.03
+ORD-10453,2023-09-24,James Mueller,North,Electronics,1,578.54,356.24,222.3
+ORD-10454,2023-12-29,Lisa Larson,East,Clothing,4,77.79,42.99,139.2
+ORD-10455,2023-05-05,Savannah Morris,North,Office Supplies,9,19.49,7.19,110.7
+ORD-10456,2023-11-07,Sarah Wagner,West,Electronics,7,257.89,143.89,798.0
+ORD-10457,2023-10-04,Brian Rivers,North,Furniture,9,396.49,277.02,1075.23
+ORD-10458,2023-11-28,Carrie Meza,East,Clothing,10,60.79,29.87,309.2
+ORD-10459,2023-05-31,Linda Tyler,North,Clothing,10,138.23,78.77,594.6
+ORD-10460,2023-01-13,Benjamin Alvarez,East,Electronics,10,315.94,171.49,1444.5
+ORD-10461,2023-11-13,Chris Davis,West,Electronics,3,804.59,511.86,878.19
+ORD-10462,2023-10-24,Ms. Elizabeth Berry,East,Office Supplies,4,19.19,6.9,49.16
+ORD-10463,2023-07-03,Brenda Valdez,East,Furniture,4,486.56,292.38,776.72
+ORD-10464,2023-12-19,Paul Marshall,North,Electronics,7,771.33,486.42,1994.37
+ORD-10465,2023-10-25,Amy Woodward,North,Clothing,1,128.16,67.75,60.41
+ORD-10466,2023-09-23,Melissa Krause,West,Electronics,1,484.43,297.53,186.9
+ORD-10467,2023-09-18,Michelle Gonzalez,East,Electronics,8,671.81,367.48,2434.64
+ORD-10468,2023-09-19,Pamela Price MD,East,Office Supplies,7,10.01,3.53,45.36
+ORD-10469,2023-10-26,George Jones,East,Office Supplies,9,39.5,16.93,203.13
+ORD-10470,2023-12-21,Lisa Young,West,Clothing,9,107.77,63.55,397.98
+ORD-10471,2023-11-28,Spencer Thomas,East,Electronics,8,835.49,558.98,2212.08
+ORD-10472,2023-10-31,Amanda Ashley,West,Office Supplies,9,43.93,21.38,202.95
+ORD-10473,2023-12-15,Julie Mayer,East,Furniture,8,282.12,189.05,744.56
+ORD-10474,2023-05-19,Teresa Ortiz,North,Electronics,9,470.76,277.2,1742.04
+ORD-10475,2023-09-22,Allison Lewis,South,Clothing,3,101.8,40.94,182.58
+ORD-10476,2023-12-11,Kathy Baxter,West,Furniture,9,281.12,172.45,978.03
+ORD-10477,2023-09-18,Jenna Evans,West,Clothing,7,141.15,76.45,452.9
+ORD-10478,2023-05-02,Michael Robinson,East,Clothing,1,91.62,52.87,38.75
+ORD-10479,2023-11-05,Sandra Thompson,South,Furniture,3,147.12,97.68,148.32
+ORD-10480,2023-11-17,Andrew Smith,West,Office Supplies,9,39.88,16.22,212.94
+ORD-10481,2023-03-15,Donna Stark,North,Office Supplies,2,42.88,14.41,56.94
+ORD-10482,2023-09-16,John Williams,North,Clothing,3,99.09,50.48,145.83
+ORD-10483,2023-06-09,Jennifer Griffin,West,Office Supplies,1,38.14,15.73,22.41
+ORD-10484,2023-10-14,James Perez,East,Office Supplies,9,30.59,12.88,159.39
+ORD-10485,2023-12-30,Danielle Bond,West,Clothing,6,113.1,63.4,298.2
+ORD-10486,2023-02-26,William Bentley,West,Furniture,6,349.32,249.72,597.6
+ORD-10487,2023-11-08,Selena Anderson,West,Clothing,5,133.77,75.12,293.25
+ORD-10488,2023-11-14,Benjamin Baker,West,Office Supplies,3,10.61,4.83,17.34
+ORD-10489,2023-09-03,Heather Roberts,West,Electronics,9,129.75,78.42,461.97
+ORD-10490,2023-01-31,Michelle Brown,South,Clothing,2,78.38,36.65,83.46
+ORD-10491,2023-02-24,Erin Ortiz,West,Office Supplies,8,27.55,8.91,149.12
+ORD-10492,2023-10-20,Dr. Rachel Johnson MD,East,Office Supplies,5,36.45,11.78,123.35
+ORD-10493,2023-06-30,Nancy Payne,East,Furniture,7,223.37,146.68,536.83
+ORD-10494,2023-06-14,Alicia Martinez,North,Electronics,8,853.28,472.97,3042.48
+ORD-10495,2023-09-15,Nicole Macias,West,Furniture,10,210.12,145.12,650.0
+ORD-10496,2023-12-26,Donald Johnson,South,Electronics,1,658.63,447.86,210.77
+ORD-10497,2023-07-07,Maria Garrison,East,Electronics,10,613.52,329.14,2843.8
+ORD-10498,2023-10-22,Bonnie Williams,West,Office Supplies,1,46.22,22.3,23.92
+ORD-10499,2023-03-03,Andrew Frazier,North,Electronics,9,893.21,454.75,3946.14
+ORD-10500,2023-11-25,Ashley Vaughn,West,Electronics,5,484.38,327.5,784.4
+ORD-10501,2023-07-29,Arthur Bailey,North,Office Supplies,4,24.02,9.59,57.72
+ORD-10502,2023-03-28,Brandon Paul,South,Clothing,3,58.28,23.97,102.93
+ORD-10503,2023-02-15,Rebecca Rhodes,North,Office Supplies,1,34.23,16.62,17.61
+ORD-10504,2023-11-15,Joel Dorsey,North,Office Supplies,2,15.44,7.3,16.28
+ORD-10505,2023-11-28,Adam Patterson,North,Electronics,4,894.6,616.28,1113.28
+ORD-10506,2023-11-21,Martha Long,West,Furniture,6,157.14,121.22,215.52
+ORD-10507,2023-11-30,Carl Moreno,South,Office Supplies,2,46.03,20.13,51.8
+ORD-10508,2023-01-03,Cory Torres,North,Electronics,4,358.77,181.52,709.0
+ORD-10509,2023-04-01,Christian Blevins,North,Clothing,4,30.5,13.87,66.52
+ORD-10510,2023-11-18,Taylor Thornton,East,Office Supplies,5,25.78,9.18,83.0
+ORD-10511,2023-10-08,Alexandra Foley,West,Office Supplies,4,28.36,10.9,69.84
+ORD-10512,2023-09-19,Sara Baker,East,Office Supplies,5,44.89,22.31,112.9
+ORD-10513,2023-11-04,George Mack,North,Office Supplies,7,41.39,14.7,186.83
+ORD-10514,2023-12-10,Stephanie Campbell,East,Electronics,7,766.12,391.85,2619.89
+ORD-10515,2023-06-22,Todd Gray,West,Electronics,2,85.3,43.94,82.72
+ORD-10516,2023-10-21,Sandra Brown,South,Furniture,3,472.69,338.03,403.98
+ORD-10517,2023-09-19,Michael Blanchard,East,Furniture,8,178.59,141.99,292.8
+ORD-10518,2023-12-02,Adam Munoz,East,Furniture,4,361.08,234.95,504.52
+ORD-10519,2023-03-07,Carl Dawson,North,Furniture,7,354.62,263.14,640.36
+ORD-10520,2023-10-19,Joan Ford,East,Electronics,5,697.37,350.89,1732.4
+ORD-10521,2023-12-24,Leslie Cervantes,West,Office Supplies,1,23.25,10.23,13.02
+ORD-10522,2023-11-10,Jesus Coleman,West,Furniture,3,20.17,16.02,12.45
+ORD-10523,2023-12-13,Janet Perez,East,Furniture,9,232.11,151.67,723.96
+ORD-10524,2023-10-15,Devon Diaz,East,Clothing,6,107.3,63.87,260.58
+ORD-10525,2023-12-24,Jennifer Rodriguez,North,Furniture,4,118.83,85.71,132.48
+ORD-10526,2023-11-06,Charles Young,South,Furniture,2,377.45,249.22,256.46
+ORD-10527,2023-02-28,Brandon Hunt,West,Electronics,8,841.23,544.2,2376.24
+ORD-10528,2023-08-06,Alexandria Simon,East,Furniture,5,109.88,71.59,191.45
+ORD-10529,2023-10-28,Olivia Castillo,South,Furniture,1,77.51,54.03,23.48
+ORD-10530,2023-10-21,Pedro Brewer,West,Office Supplies,1,6.27,2.78,3.49
+ORD-10531,2023-03-16,April Mclaughlin,North,Furniture,4,107.83,75.65,128.72
+ORD-10532,2023-12-12,Kathy Shaw,North,Office Supplies,8,26.25,9.22,136.24
+ORD-10533,2023-11-06,Angelica Roberts,West,Electronics,2,138.69,69.74,137.9
+ORD-10534,2023-03-28,Amanda Dean,East,Furniture,5,352.83,219.47,666.8
+ORD-10535,2023-12-28,Patrick Walker,North,Clothing,3,139.95,79.21,182.22
+ORD-10536,2023-09-29,Jennifer Gill,West,Office Supplies,3,39.36,16.57,68.37
+ORD-10537,2023-12-23,Edward Gomez,West,Clothing,7,63.87,28.61,246.82
+ORD-10538,2023-11-09,Marcia Russo,West,Clothing,10,38.49,18.03,204.6
+ORD-10539,2023-11-05,Joshua Smith,East,Furniture,3,225.58,166.33,177.75
+ORD-10540,2023-02-19,Kimberly Keller,East,Office Supplies,7,12.45,4.69,54.32
+ORD-10541,2023-12-21,April Smith,East,Furniture,1,214.91,166.68,48.23
+ORD-10542,2023-08-07,Samantha Compton,North,Furniture,1,116.87,85.17,31.7
+ORD-10543,2023-09-09,Sarah Donovan,North,Electronics,8,59.26,34.46,198.4
+ORD-10544,2023-10-02,Douglas Dixon,East,Electronics,3,153.16,94.26,176.7
+ORD-10545,2023-11-04,Paul Sutton,East,Electronics,9,204.02,138.66,588.24
+ORD-10546,2023-09-13,Patricia Lara,West,Electronics,9,651.86,352.46,2694.6
+ORD-10547,2023-02-28,Jacqueline Rose,North,Clothing,2,55.25,28.46,53.58
+ORD-10548,2023-10-25,Lisa Lane,North,Office Supplies,5,30.57,10.73,99.2
+ORD-10549,2023-12-23,Michael Phillips,North,Electronics,1,185.41,107.64,77.77
+ORD-10550,2023-07-25,Steven Taylor,West,Office Supplies,9,17.33,8.6,78.57
+ORD-10551,2023-08-18,Anthony Noble,North,Office Supplies,3,37.31,11.88,76.29
+ORD-10552,2023-10-06,Joshua Thomas,West,Electronics,3,638.6,333.94,913.98
+ORD-10553,2023-11-13,Michael Fuller,East,Electronics,7,869.83,495.59,2619.68
+ORD-10554,2023-01-04,Justin Gray,North,Office Supplies,7,47.53,22.12,177.87
+ORD-10555,2023-06-12,Vernon Nunez,West,Clothing,7,131.83,65.5,464.31
+ORD-10556,2023-03-18,Susan Moore,North,Clothing,3,32.0,18.99,39.03
+ORD-10557,2023-01-30,Tyrone Jones,West,Office Supplies,8,16.77,5.74,88.24
+ORD-10558,2023-10-30,Thomas Mcdonald,East,Clothing,7,85.23,45.04,281.33
+ORD-10559,2023-10-02,Christopher Warner,North,Electronics,8,258.51,139.67,950.72
+ORD-10560,2023-12-15,Amy Zavala,South,Office Supplies,1,17.83,7.82,10.01
+ORD-10561,2023-03-06,Jane Mcmillan,West,Furniture,6,342.58,248.55,564.18
+ORD-10562,2023-02-20,Katherine Mosley,West,Electronics,8,881.59,583.02,2388.56
+ORD-10563,2023-04-22,Sierra Jones,East,Office Supplies,5,47.56,17.41,150.75
+ORD-10564,2023-11-19,Jason Clark,West,Clothing,2,98.99,53.64,90.7
+ORD-10565,2023-06-23,Christina Gray,North,Office Supplies,8,11.14,5.32,46.56
+ORD-10566,2023-10-17,Marcia Ray,West,Electronics,1,974.7,552.49,422.21
+ORD-10567,2023-10-03,Heather Tran,East,Electronics,3,662.35,423.15,717.6
+ORD-10568,2023-12-22,Amber Tanner,North,Clothing,10,116.52,56.95,595.7
+ORD-10569,2023-02-12,Scott Aguilar,North,Clothing,4,103.13,46.66,225.88
+ORD-10570,2023-12-12,Jared Thompson,West,Clothing,8,97.1,45.58,412.16
+ORD-10571,2023-07-22,Monica Blake,East,Clothing,9,115.3,55.34,539.64
+ORD-10572,2023-08-11,John Kim,East,Clothing,10,73.22,31.7,415.2
+ORD-10573,2023-12-23,Joshua Kim,South,Office Supplies,1,17.22,7.63,9.59
+ORD-10574,2023-02-28,Paul Crane,West,Electronics,4,412.04,218.03,776.04
+ORD-10575,2023-07-18,Robert Bailey,West,Electronics,9,417.18,281.63,1219.95
+ORD-10576,2023-07-03,Katherine Serrano,South,Electronics,3,790.85,516.8,822.15
+ORD-10577,2023-10-15,Laura Hart,North,Office Supplies,4,15.52,7.27,33.0
+ORD-10578,2023-02-03,Michelle Reid,West,Clothing,7,37.17,21.96,106.47
+ORD-10579,2023-05-05,Jonathan Acevedo,East,Electronics,8,236.72,147.32,715.2
+ORD-10580,2023-10-27,Darlene James,East,Clothing,8,118.58,59.16,475.36
+ORD-10581,2023-02-06,Maria Weaver,North,Electronics,2,270.73,160.12,221.22
+ORD-10582,2023-08-23,Gary Campbell,West,Office Supplies,1,19.62,7.09,12.53
+ORD-10583,2023-12-02,Charlotte Nelson,South,Electronics,1,474.41,300.45,173.96
+ORD-10584,2023-10-08,Bryan Koch,West,Electronics,7,745.24,440.0,2136.68
+ORD-10585,2023-05-29,Sarah Mercado,North,Electronics,7,568.75,381.84,1308.37
+ORD-10586,2023-11-24,Richard Wyatt,South,Office Supplies,1,28.68,11.26,17.42
+ORD-10587,2023-01-25,Danielle Brown,East,Furniture,2,24.01,16.23,15.56
+ORD-10588,2023-09-28,Steven Browning,West,Electronics,3,322.72,170.77,455.85
+ORD-10589,2023-05-02,Mark Morgan,East,Furniture,9,114.28,76.67,338.49
+ORD-10590,2023-02-08,Ashley Williams,North,Furniture,6,333.16,249.6,501.36
+ORD-10591,2023-10-04,Jason Bernard,North,Office Supplies,8,19.12,7.36,94.08
+ORD-10592,2023-09-14,Lisa Miller,West,Clothing,9,142.97,72.97,630.0
+ORD-10593,2023-01-11,Heather Medina,West,Furniture,8,396.34,247.15,1193.52
+ORD-10594,2023-12-09,Fred Ruiz,West,Furniture,1,82.89,58.6,24.29
+ORD-10595,2023-12-31,Tiffany Hale,East,Electronics,7,704.26,394.35,2169.37
+ORD-10596,2023-12-27,Brandon Boyd,North,Clothing,3,66.76,28.32,115.32
+ORD-10597,2023-10-15,Carlos Smith DVM,East,Electronics,10,487.93,337.9,1500.3
+ORD-10598,2023-12-23,Douglas Barnes,North,Furniture,1,446.29,269.71,176.58
+ORD-10599,2023-05-20,Karen Ramirez,West,Furniture,9,274.79,175.69,891.9
+ORD-10600,2023-05-17,John Smith,East,Office Supplies,5,14.01,5.61,42.0
+ORD-10601,2023-11-10,Andrew Harvey,West,Electronics,5,645.81,376.52,1346.45
+ORD-10602,2023-04-23,Rebecca Hunt MD,South,Clothing,1,15.24,8.11,7.13
+ORD-10603,2023-08-29,Anthony Mayer,West,Clothing,10,120.14,71.88,482.6
+ORD-10604,2023-11-24,Eileen Meza,North,Office Supplies,9,43.02,15.3,249.48
+ORD-10605,2023-06-08,Bradley Sanders,North,Office Supplies,8,19.41,8.67,85.92
+ORD-10606,2023-02-14,Dawn Gardner,South,Clothing,1,124.24,64.07,60.17
+ORD-10607,2023-10-30,Brian Duran,East,Furniture,9,217.84,167.58,452.34
+ORD-10608,2023-12-09,Jim Sanchez,East,Electronics,3,576.28,313.73,787.65
+ORD-10609,2023-06-13,Leslie Chavez,North,Clothing,9,27.31,14.35,116.64
+ORD-10610,2023-11-30,Robert Pope,North,Clothing,7,132.11,75.91,393.4
+ORD-10611,2023-05-10,Shannon Meyer,North,Electronics,4,738.84,432.81,1224.12
+ORD-10612,2023-10-26,Joshua Wood,West,Office Supplies,1,34.4,16.48,17.92
+ORD-10613,2023-08-03,Brian Gallegos,South,Furniture,3,347.26,269.76,232.5
+ORD-10614,2023-10-01,Mike Moore,North,Office Supplies,9,36.43,17.51,170.28
+ORD-10615,2023-08-13,Samantha Wilson,West,Office Supplies,5,22.75,6.86,79.45
+ORD-10616,2023-12-26,Ryan Palmer,East,Electronics,5,901.89,575.91,1629.9
+ORD-10617,2023-07-03,Daniel Wilson,West,Furniture,6,442.4,296.0,878.4
+ORD-10618,2023-02-17,Charles Rodriguez,South,Office Supplies,3,38.71,17.44,63.81
+ORD-10619,2023-11-18,Chase Rogers,East,Office Supplies,10,25.61,9.68,159.3
+ORD-10620,2023-12-09,Mark Schroeder,North,Office Supplies,6,12.94,3.93,54.06
+ORD-10621,2023-05-17,Melvin Pollard,West,Electronics,2,779.38,450.1,658.56
+ORD-10622,2023-12-02,Kristina Johnson,East,Furniture,7,64.57,47.42,120.05
+ORD-10623,2023-11-01,Stephanie Beasley,North,Clothing,3,121.35,59.68,185.01
+ORD-10624,2023-07-12,Marc Rice,West,Furniture,2,280.53,188.32,184.42
+ORD-10625,2023-09-19,Shannon Munoz,West,Office Supplies,4,42.06,20.91,84.6
+ORD-10626,2023-12-21,Antonio Kirby,North,Office Supplies,7,29.79,14.75,105.28
+ORD-10627,2023-05-27,Richard Clark,North,Office Supplies,1,24.67,10.44,14.23
+ORD-10628,2023-07-29,Regina Smith,West,Electronics,8,393.16,273.23,959.44
+ORD-10629,2023-07-16,Benjamin Wright,West,Furniture,6,263.86,173.16,544.2
+ORD-10630,2023-02-24,Timothy Ruiz DDS,North,Clothing,6,37.75,17.75,120.0
+ORD-10631,2023-02-10,Richard Harrison,West,Electronics,10,691.24,476.94,2143.0
+ORD-10632,2023-11-15,Tammy Martinez,North,Clothing,3,74.81,42.4,97.23
+ORD-10633,2023-12-27,Cassandra Hanson,East,Furniture,5,123.25,89.82,167.15
+ORD-10634,2023-12-06,Linda Armstrong,West,Clothing,8,36.34,17.17,153.36
+ORD-10635,2023-04-01,Sarah Butler,East,Furniture,4,198.86,150.82,192.16
+ORD-10636,2023-10-30,Robert Lynch,North,Clothing,2,54.01,23.68,60.66
+ORD-10637,2023-06-24,Kaitlyn Cohen,West,Office Supplies,10,19.43,6.13,133.0
+ORD-10638,2023-05-04,Jacob Reyes,West,Furniture,3,283.01,191.4,274.83
+ORD-10639,2023-10-28,Edward Mclaughlin,South,Office Supplies,1,13.08,5.44,7.64
+ORD-10640,2023-10-25,Susan Garrison,East,Office Supplies,3,25.42,10.09,45.99
+ORD-10641,2023-12-31,James Smith,West,Clothing,2,124.54,70.85,107.38
+ORD-10642,2023-09-14,Rachel Watson,East,Office Supplies,7,35.44,16.23,134.47
+ORD-10643,2023-10-24,Mr. Ian Garcia,East,Office Supplies,3,18.77,6.7,36.21
+ORD-10644,2023-10-30,Jennifer Lopez,East,Clothing,10,62.86,37.68,251.8
+ORD-10645,2023-12-19,Larry Guerrero,East,Furniture,6,263.79,180.93,497.16
+ORD-10646,2023-07-09,Tina Olson,East,Office Supplies,9,18.29,9.09,82.8
+ORD-10647,2023-11-29,Jennifer Alvarez,East,Clothing,10,83.68,46.55,371.3
+ORD-10648,2023-10-05,Bethany Brown,West,Electronics,6,768.56,498.83,1618.38
+ORD-10649,2023-09-17,Sandra Hayden,North,Electronics,4,449.67,252.69,787.92
+ORD-10650,2023-01-25,Amy Robinson,South,Electronics,3,295.63,153.69,425.82
+ORD-10651,2023-09-26,Mitchell Weber,West,Electronics,1,318.11,221.28,96.83
+ORD-10652,2023-11-27,Tyler Lindsey,North,Office Supplies,6,36.82,13.14,142.08
+ORD-10653,2023-02-26,Jessica Ayers,East,Clothing,4,50.19,23.1,108.36
+ORD-10654,2023-12-02,Casey Tran,North,Furniture,2,223.83,155.1,137.46
+ORD-10655,2023-01-24,Michael Wilson,East,Office Supplies,10,45.18,19.38,258.0
+ORD-10656,2023-06-15,Kaitlin Myers,North,Office Supplies,7,12.65,4.14,59.57
+ORD-10657,2023-11-30,Joseph Cardenas,East,Clothing,5,101.05,52.51,242.7
+ORD-10658,2023-11-18,David Jones,North,Office Supplies,10,12.16,5.19,69.7
+ORD-10659,2023-11-06,Gwendolyn Thomas,West,Clothing,1,130.52,75.46,55.06
+ORD-10660,2023-10-30,Rebecca Jimenez,North,Electronics,7,421.29,281.26,980.21
+ORD-10661,2023-11-06,Jo Morgan,West,Clothing,1,139.63,64.12,75.51
+ORD-10662,2023-10-12,Michelle Williams,West,Clothing,4,109.39,55.68,214.84
+ORD-10663,2023-05-02,Julie Whitaker,West,Electronics,7,541.3,329.5,1482.6
+ORD-10664,2023-11-25,Jennifer Price,South,Furniture,1,405.97,318.78,87.19
+ORD-10665,2023-10-30,Melissa Haynes,West,Electronics,5,360.93,181.02,899.55
+ORD-10666,2023-03-14,Jessica Burns,West,Clothing,6,20.86,10.61,61.5
+ORD-10667,2023-12-01,Michael Richardson,North,Electronics,5,974.86,489.65,2426.05
+ORD-10668,2023-10-29,Elizabeth Cox,West,Electronics,10,801.28,532.3,2689.8
+ORD-10669,2023-09-05,Melanie Anderson,North,Office Supplies,6,16.25,5.2,66.3
+ORD-10670,2023-07-05,Julia Navarro,West,Electronics,4,863.26,567.35,1183.64
+ORD-10671,2023-12-18,Cynthia Ingram DDS,South,Clothing,3,24.05,13.84,30.63
+ORD-10672,2023-09-06,Jeff Kaufman,West,Clothing,3,93.7,51.92,125.34
+ORD-10673,2023-10-11,Laura Moore,North,Electronics,1,187.24,102.19,85.05
+ORD-10674,2023-10-09,Walter Petersen,East,Office Supplies,9,32.41,11.12,191.61
+ORD-10675,2023-04-10,Patricia Hardy,West,Furniture,3,309.18,222.14,261.12
+ORD-10676,2023-12-18,John Hart,East,Clothing,10,123.11,52.72,703.9
+ORD-10677,2023-08-02,Carla Cannon,East,Office Supplies,10,17.26,6.63,106.3
+ORD-10678,2023-10-22,Lawrence King,East,Clothing,1,56.02,28.27,27.75
+ORD-10679,2023-10-01,Alexander Powell,East,Office Supplies,5,8.39,2.96,27.15
+ORD-10680,2023-05-18,Courtney Castaneda,North,Clothing,1,27.74,15.97,11.77
+ORD-10681,2023-11-15,Paul Brooks,West,Clothing,8,68.19,32.68,284.08
+ORD-10682,2023-10-05,Robert Stevens,North,Office Supplies,6,48.78,22.2,159.48
+ORD-10683,2023-08-11,Amy Marshall,West,Electronics,8,463.31,298.86,1315.6
+ORD-10684,2023-06-07,Dr. Patrick Garcia,West,Office Supplies,1,35.21,13.96,21.25
+ORD-10685,2023-01-26,Jennifer Allen,North,Electronics,1,167.62,87.67,79.95
+ORD-10686,2023-08-27,Dr. Mark Jones DVM,North,Furniture,5,488.49,381.4,535.45
+ORD-10687,2023-02-01,Kelsey Martin,South,Office Supplies,2,10.53,3.84,13.38
+ORD-10688,2023-10-31,Jennifer Sanchez,South,Office Supplies,1,48.01,19.23,28.78
+ORD-10689,2023-10-15,Ashley Thomas,North,Clothing,2,86.39,47.52,77.74
+ORD-10690,2023-06-27,Christina Gray,North,Office Supplies,3,17.78,8.03,29.25
+ORD-10691,2023-12-09,Jon Perry,West,Electronics,1,115.7,61.5,54.2
+ORD-10692,2023-12-09,Nathan Smith,East,Office Supplies,7,23.15,8.62,101.71
+ORD-10693,2023-03-11,Thomas Hicks,East,Clothing,8,40.69,16.87,190.56
+ORD-10694,2023-03-29,Brandon Jones,West,Furniture,6,240.06,148.98,546.48
+ORD-10695,2023-06-24,Paul Yang Jr.,West,Office Supplies,9,10.6,4.4,55.8
+ORD-10696,2023-09-05,Mitchell Perez,North,Office Supplies,3,49.16,22.52,79.92
+ORD-10697,2023-03-15,Ashley Washington,East,Furniture,8,421.35,290.29,1048.48
+ORD-10698,2023-12-17,Perry Warren,East,Electronics,7,930.0,467.7,3236.1
+ORD-10699,2023-06-30,Andrea Rogers,West,Clothing,8,102.02,56.84,361.44
+ORD-10700,2023-11-21,Savannah Cardenas,East,Office Supplies,6,20.4,10.07,61.98
+ORD-10701,2023-01-10,Greg Hopkins,East,Clothing,10,105.71,57.41,483.0
+ORD-10702,2023-11-05,Miranda Yates,West,Electronics,6,398.69,249.68,894.06
+ORD-10703,2023-08-31,Alexis Brandt,East,Office Supplies,3,19.54,7.92,34.86
+ORD-10704,2023-02-05,Victoria Wilkinson,East,Office Supplies,8,45.28,22.5,182.24
+ORD-10705,2023-10-25,Christina Harris,West,Clothing,5,34.77,15.94,94.15
+ORD-10706,2023-12-22,Andre King,North,Clothing,1,113.64,61.4,52.24
+ORD-10707,2023-12-01,Amy Henderson,East,Furniture,6,129.65,98.14,189.06
+ORD-10708,2023-12-30,Ryan Jones,West,Clothing,6,64.82,38.87,155.7
+ORD-10709,2023-11-14,James Ingram,North,Furniture,9,160.27,112.6,429.03
+ORD-10710,2023-04-27,Noah Cole,South,Furniture,1,349.19,261.81,87.38
+ORD-10711,2023-01-09,Whitney Reyes,South,Office Supplies,2,24.19,10.94,26.5
+ORD-10712,2023-04-17,Christine Woods,East,Clothing,6,96.42,39.6,340.92
+ORD-10713,2023-05-21,Brandi Garcia,West,Furniture,8,235.38,168.23,537.2
+ORD-10714,2023-02-10,Joseph Alexander,West,Electronics,9,689.97,466.47,2011.5
+ORD-10715,2023-10-12,Kristin Davidson,West,Furniture,10,336.96,226.69,1102.7
+ORD-10716,2023-07-30,Carlos Hoffman,East,Furniture,4,87.51,68.62,75.56
+ORD-10717,2023-05-07,Donna Adams,South,Furniture,2,70.41,49.3,42.22
+ORD-10718,2023-12-21,Alvin Weaver,North,Electronics,7,877.1,442.08,3045.14
+ORD-10719,2023-07-27,James Hodge,North,Furniture,10,269.0,171.61,973.9
+ORD-10720,2023-09-15,Zachary Day,East,Clothing,3,62.64,26.71,107.79
+ORD-10721,2023-11-06,Caitlin Rosario DVM,West,Furniture,6,69.71,49.8,119.46
+ORD-10722,2023-11-19,Jacqueline Brown,West,Clothing,5,59.1,34.61,122.45
+ORD-10723,2023-09-26,Peter Morrison,West,Furniture,10,216.3,142.58,737.2
+ORD-10724,2023-11-08,Timothy Vargas,North,Furniture,5,176.78,116.13,303.25
+ORD-10725,2023-12-21,Scott Kline,South,Electronics,1,301.09,160.05,141.04
+ORD-10726,2023-10-22,Alexander Wilson,West,Electronics,9,118.98,60.46,526.68
+ORD-10727,2023-08-07,Casey Wolf,West,Electronics,7,482.39,298.29,1288.7
+ORD-10728,2023-11-28,Amber Fox,West,Office Supplies,3,11.99,5.93,18.18
+ORD-10729,2023-07-19,Rhonda Anthony,South,Furniture,2,381.01,257.4,247.22
+ORD-10730,2023-03-05,Carla Ortega,East,Office Supplies,2,24.34,11.76,25.16
+ORD-10731,2023-04-01,Erika Friedman,West,Clothing,6,96.59,42.17,326.52
+ORD-10732,2023-11-05,Suzanne Riley,North,Furniture,5,48.03,33.85,70.9
+ORD-10733,2023-03-01,Michael Torres,East,Furniture,6,35.98,26.7,55.68
+ORD-10734,2023-11-20,Kayla Sosa,East,Clothing,4,118.49,56.25,248.96
+ORD-10735,2023-12-15,James Stephenson,West,Clothing,4,118.23,57.67,242.24
+ORD-10736,2023-11-19,Stacy Fox,North,Electronics,7,132.61,86.6,322.07
+ORD-10737,2023-12-20,Rachel Alvarez,North,Electronics,6,433.08,253.92,1074.96
+ORD-10738,2023-12-26,Elizabeth Jones,East,Office Supplies,4,33.55,11.5,88.2
+ORD-10739,2023-03-03,Melissa Morales,East,Clothing,8,98.23,39.78,467.6
+ORD-10740,2023-02-05,Sandra King,East,Clothing,8,82.85,39.27,348.64
+ORD-10741,2023-03-15,Derrick Hall,East,Electronics,9,483.18,268.12,1935.54
+ORD-10742,2023-10-01,Bradley Brown,North,Electronics,4,619.73,407.24,849.96
+ORD-10743,2023-07-28,Ashley Hall,West,Office Supplies,1,5.94,2.38,3.56
+ORD-10744,2023-11-05,Shawn Haynes,West,Clothing,1,33.82,16.46,17.36
+ORD-10745,2023-12-11,Glenn Reed,East,Furniture,4,132.42,101.5,123.68
+ORD-10746,2023-04-04,Caroline Rose,North,Furniture,9,458.75,284.58,1567.53
+ORD-10747,2023-09-09,Ellen Taylor,West,Office Supplies,4,44.28,18.57,102.84
+ORD-10748,2023-06-08,Eric Hughes,East,Electronics,4,722.21,451.36,1083.4
+ORD-10749,2023-10-16,Johnny Meyer,South,Furniture,3,78.16,57.31,62.55
+ORD-10750,2023-12-18,Joshua Miller,East,Electronics,5,324.64,209.72,574.6
+ORD-10751,2023-05-04,Roy Wilson,North,Clothing,10,16.73,7.99,87.4
+ORD-10752,2023-05-24,Thomas Grant,West,Office Supplies,10,25.84,12.31,135.3
+ORD-10753,2023-09-15,Jonathan Parsons,East,Electronics,4,578.69,403.71,699.92
+ORD-10754,2023-12-14,Steve Richards,East,Electronics,2,316.87,161.14,311.46
+ORD-10755,2023-11-05,Justin Campbell,West,Clothing,2,29.58,15.31,28.54
+ORD-10756,2023-04-22,Elizabeth Pham,South,Office Supplies,3,48.15,15.92,96.69
+ORD-10757,2023-12-27,Christie Ramsey,East,Office Supplies,8,13.08,5.54,60.32
+ORD-10758,2023-10-28,Mr. Craig Higgins,South,Electronics,1,732.45,373.97,358.48
+ORD-10759,2023-02-23,Jennifer Valencia,East,Clothing,7,145.54,80.09,458.15
+ORD-10760,2023-06-14,Kathleen Parker,East,Clothing,7,54.71,29.68,175.21
+ORD-10761,2023-11-04,James Williams,North,Furniture,1,93.5,63.76,29.74
+ORD-10762,2023-12-03,Kenneth Allen,West,Clothing,4,98.92,57.21,166.84
+ORD-10763,2023-06-04,Shelby Anderson,East,Furniture,2,229.75,146.73,166.04
+ORD-10764,2023-03-09,Tracy Gray,South,Electronics,3,954.57,657.09,892.44
+ORD-10765,2023-12-30,Taylor Gonzales,East,Furniture,8,193.25,149.35,351.2
+ORD-10766,2023-10-07,Christina Blake,North,Furniture,3,116.86,77.45,118.23
+ORD-10767,2023-03-09,Krystal Chambers,East,Furniture,10,399.89,290.27,1096.2
+ORD-10768,2023-07-15,Tara Richardson,East,Electronics,1,238.62,127.88,110.74
+ORD-10769,2023-03-24,Douglas Tran,East,Furniture,6,469.1,286.06,1098.24
+ORD-10770,2023-05-08,Charles Banks,North,Clothing,2,93.54,46.36,94.36
+ORD-10771,2023-12-10,William Bullock,East,Office Supplies,3,46.58,19.88,80.1
+ORD-10772,2023-11-28,Debra Hill,West,Electronics,3,313.49,164.54,446.85
+ORD-10773,2023-10-04,Kari Valdez,West,Office Supplies,6,39.4,12.2,163.2
+ORD-10774,2023-09-27,Diana House,West,Office Supplies,2,22.53,10.87,23.32
+ORD-10775,2023-10-19,Steven Smith,West,Furniture,2,235.75,175.59,120.32
+ORD-10776,2023-03-03,Christopher Porter,East,Furniture,2,413.14,316.25,193.78
+ORD-10777,2023-04-12,Ryan Brooks,East,Clothing,8,38.37,18.25,160.96
+ORD-10778,2023-10-26,Jessica Parker,North,Office Supplies,10,45.55,20.58,249.7
+ORD-10779,2023-11-06,Jenny Smith,North,Electronics,3,677.56,440.41,711.45
+ORD-10780,2023-11-10,Joseph Hawkins,East,Clothing,9,89.77,43.49,416.52
+ORD-10781,2023-11-23,Donna Morgan,South,Office Supplies,1,17.11,6.76,10.35
+ORD-10782,2023-11-14,Russell Hurley,North,Clothing,7,76.34,37.7,270.48
+ORD-10783,2023-03-23,Richard Harmon,West,Furniture,3,93.45,70.86,67.77
+ORD-10784,2023-09-24,Kristi Rodriguez,North,Furniture,8,401.78,292.37,875.28
+ORD-10785,2023-04-10,John Davila,South,Furniture,1,30.63,22.88,7.75
+ORD-10786,2023-10-17,Sean Morris PhD,West,Furniture,9,273.67,178.99,852.12
+ORD-10787,2023-06-15,Karen Pearson,East,Electronics,7,971.87,500.02,3302.95
+ORD-10788,2023-11-16,Russell Ryan,North,Electronics,4,352.49,218.95,534.16
+ORD-10789,2023-10-30,Kelly Moran,North,Office Supplies,7,22.92,7.14,110.46
+ORD-10790,2023-10-30,Katherine Baldwin,West,Office Supplies,4,36.46,17.31,76.6
+ORD-10791,2023-10-11,Kayla Bennett MD,East,Furniture,4,147.37,91.22,224.6
+ORD-10792,2023-01-26,Jim Acosta,South,Furniture,3,87.69,66.04,64.95
+ORD-10793,2023-05-26,Mitchell Taylor,South,Electronics,3,901.6,513.99,1162.83
+ORD-10794,2023-11-28,David Wright,East,Electronics,8,514.95,299.72,1721.84
+ORD-10795,2023-12-25,Donna Hampton,North,Office Supplies,6,7.69,3.0,28.14
+ORD-10796,2023-09-30,Wesley Woods,East,Office Supplies,8,26.53,12.07,115.68
+ORD-10797,2023-09-08,Garrett Blankenship,West,Clothing,1,127.09,62.96,64.13
+ORD-10798,2023-12-28,Samantha Clarke,West,Office Supplies,6,34.05,14.22,118.98
+ORD-10799,2023-10-12,Brian Davis,East,Office Supplies,5,9.99,3.87,30.6
+ORD-10800,2023-04-23,William Peters,East,Electronics,3,458.91,245.65,639.78
+ORD-10801,2023-11-20,Samantha Lee,West,Electronics,6,848.86,518.36,1983.0
+ORD-10802,2023-11-12,Eric Peterson,North,Clothing,4,46.38,27.26,76.48
+ORD-10803,2023-12-03,Yolanda Glass,East,Electronics,3,332.26,229.87,307.17
+ORD-10804,2023-12-24,Suzanne Ingram,West,Electronics,7,993.07,512.25,3365.74
+ORD-10805,2023-07-11,Jennifer Harris,North,Electronics,4,997.62,585.93,1646.76
+ORD-10806,2023-05-11,Robert Lester,West,Electronics,9,825.36,515.07,2792.61
+ORD-10807,2023-05-24,Mrs. Amy Smith MD,West,Furniture,1,221.6,142.05,79.55
+ORD-10808,2023-09-27,Kenneth Anderson,South,Furniture,2,142.88,104.69,76.38
+ORD-10809,2023-06-05,Michael Lopez DDS,North,Office Supplies,9,39.05,12.98,234.63
+ORD-10810,2023-06-11,Nancy Holt,East,Clothing,10,146.37,86.51,598.6
+ORD-10811,2023-11-16,Beverly Harvey,East,Clothing,2,31.46,18.54,25.84
+ORD-10812,2023-11-04,Regina Torres,East,Office Supplies,2,40.46,13.22,54.48
+ORD-10813,2023-12-15,Roberto Gonzalez,West,Clothing,1,51.46,29.05,22.41
+ORD-10814,2023-12-15,Leonard Oliver,North,Clothing,2,60.36,31.82,57.08
+ORD-10815,2023-01-09,Michael Matthews,West,Electronics,9,264.24,156.01,974.07
+ORD-10816,2023-08-18,Tiffany Miranda,East,Clothing,6,61.1,33.24,167.16
+ORD-10817,2023-03-06,Robert George,East,Furniture,10,232.91,160.92,719.9
+ORD-10818,2023-10-25,Billy Alvarez,East,Furniture,1,499.08,303.88,195.2
+ORD-10819,2023-10-05,Mr. Joshua Hayes DDS,South,Office Supplies,2,44.98,20.47,49.02
+ORD-10820,2023-09-04,Kristin Bowen,South,Electronics,2,243.5,129.16,228.68
+ORD-10821,2023-10-19,Lee Williams,South,Office Supplies,3,47.47,22.69,74.34
+ORD-10822,2023-08-31,Kelsey May,North,Furniture,10,142.85,113.42,294.3
+ORD-10823,2023-11-22,William Jenkins,West,Electronics,4,816.92,441.11,1503.24
+ORD-10824,2023-11-13,Angela Levy,East,Furniture,2,64.26,38.65,51.22
+ORD-10825,2023-05-31,Danielle Barber,West,Furniture,7,459.65,348.32,779.31
+ORD-10826,2023-07-02,Bryan Thompson,North,Electronics,4,937.06,643.6,1173.84
+ORD-10827,2023-10-13,Matthew Mccarthy,West,Office Supplies,2,13.32,6.42,13.8
+ORD-10828,2023-11-04,Amber Martinez,East,Furniture,2,211.27,141.01,140.52
+ORD-10829,2023-12-04,Renee Moyer,West,Electronics,4,930.22,563.04,1468.72
+ORD-10830,2023-11-12,Kayla Booker,North,Clothing,3,136.3,74.06,186.72
+ORD-10831,2023-04-03,Kimberly Franklin,East,Office Supplies,9,27.69,9.61,162.72
+ORD-10832,2023-08-31,Travis Harrison,North,Clothing,9,127.92,74.51,480.69
+ORD-10833,2023-10-12,Caroline Garrison,West,Office Supplies,2,17.63,8.32,18.62
+ORD-10834,2023-11-10,Manuel Jones,East,Furniture,4,162.37,109.66,210.84
+ORD-10835,2023-10-03,David Powers,West,Electronics,4,348.7,196.78,607.68
+ORD-10836,2023-06-16,Teresa Singh,East,Clothing,8,59.7,29.72,239.84
+ORD-10837,2023-06-23,Eric Mccoy,East,Office Supplies,3,31.57,12.14,58.29
+ORD-10838,2023-06-09,Eric Rojas,West,Clothing,5,46.98,27.0,99.9
+ORD-10839,2023-07-23,Crystal Hall,North,Clothing,2,106.6,63.49,86.22
+ORD-10840,2023-11-14,Theresa Chavez,South,Furniture,3,477.79,349.17,385.86
+ORD-10841,2023-10-07,Jesus Bennett,North,Office Supplies,2,47.8,20.16,55.28
+ORD-10842,2023-01-29,Jason Walker,North,Clothing,9,125.05,73.75,461.7
+ORD-10843,2023-07-25,Robin Ramsey,East,Furniture,3,430.1,326.3,311.4
+ORD-10844,2023-12-05,Cory Jennings,East,Clothing,9,113.18,62.15,459.27
+ORD-10845,2023-11-12,Joshua Phelps,West,Electronics,9,605.09,340.88,2377.89
+ORD-10846,2023-02-28,Jennifer Weiss,North,Clothing,7,124.43,61.55,440.16
+ORD-10847,2023-02-17,Kelly Miller,West,Clothing,9,42.15,22.39,177.84
+ORD-10848,2023-04-17,Christopher Hernandez,West,Office Supplies,9,16.18,5.47,96.39
+ORD-10849,2023-11-10,Ms. Tammy Wilson MD,West,Furniture,2,417.34,292.56,249.56
+ORD-10850,2023-10-29,Alicia Phillips,North,Furniture,7,73.47,56.95,115.64
+ORD-10851,2023-12-29,Scott Byrd,North,Office Supplies,2,47.79,23.32,48.94
+ORD-10852,2023-01-23,Brett Roman,East,Furniture,7,58.13,46.21,83.44
+ORD-10853,2023-10-04,Monique Wood,East,Furniture,6,48.85,33.62,91.38
+ORD-10854,2023-11-20,Natalie Anderson,West,Office Supplies,4,22.15,8.45,54.8
+ORD-10855,2023-07-07,Eddie Harrell,East,Office Supplies,7,36.43,17.8,130.41
+ORD-10856,2023-04-13,Cheryl Lee,North,Furniture,8,496.64,368.97,1021.36
+ORD-10857,2023-12-23,Miss Gloria Morris,North,Clothing,9,114.85,47.59,605.34
+ORD-10858,2023-10-20,Karen Anderson,North,Clothing,10,120.63,57.01,636.2
+ORD-10859,2023-10-20,Alex Hood,West,Clothing,9,35.39,20.83,131.04
+ORD-10860,2023-05-02,Wayne Bartlett,West,Office Supplies,2,27.22,11.69,31.06
+ORD-10861,2023-08-27,Julie Clark,North,Electronics,4,912.07,574.89,1348.72
+ORD-10862,2023-10-05,Juan Miller,North,Electronics,6,494.68,281.06,1281.72
+ORD-10863,2023-01-09,Jason Stevens,West,Office Supplies,1,41.85,14.07,27.78
+ORD-10864,2023-05-11,Nicole Brewer,East,Furniture,10,269.34,173.45,958.9
+ORD-10865,2023-12-23,Rodney Murphy,East,Clothing,2,30.03,17.49,25.08
+ORD-10866,2023-08-19,Ricky Lutz,East,Electronics,1,864.01,598.83,265.18
+ORD-10867,2023-01-12,Daniel Martin,East,Furniture,1,212.62,140.77,71.85
+ORD-10868,2023-12-27,Todd Ruiz,West,Electronics,1,762.77,510.62,252.15
+ORD-10869,2023-09-17,Taylor Hebert,East,Clothing,3,25.8,13.71,36.27
+ORD-10870,2023-04-13,Diane Hardin,East,Office Supplies,10,45.89,22.48,234.1
+ORD-10871,2023-11-25,Matthew Henry,East,Furniture,7,471.63,327.47,1009.12
+ORD-10872,2023-12-09,Robert Watson,North,Office Supplies,9,22.34,8.01,128.97
+ORD-10873,2023-12-03,Brittany Simmons,West,Office Supplies,9,41.42,16.65,222.93
+ORD-10874,2023-06-03,Susan Munoz,North,Furniture,3,50.87,34.81,48.18
+ORD-10875,2023-04-01,Richard Flores,East,Clothing,9,62.6,34.07,256.77
+ORD-10876,2023-06-08,Cynthia Harrison,West,Electronics,5,720.72,477.66,1215.3
+ORD-10877,2023-08-01,Whitney Phelps,South,Electronics,2,252.27,168.05,168.44
+ORD-10878,2023-07-22,Joseph Williams,West,Clothing,4,39.51,23.26,65.0
+ORD-10879,2023-03-23,Albert Wood,East,Electronics,7,114.85,59.72,385.91
+ORD-10880,2023-05-04,Mrs. Natalie Bolton MD,East,Clothing,7,106.97,47.87,413.7
+ORD-10881,2023-05-06,Trevor Larson,West,Office Supplies,1,7.14,2.24,4.9
+ORD-10882,2023-07-12,Rebecca Lane,North,Electronics,3,559.89,309.82,750.21
+ORD-10883,2023-06-18,Amber Yoder,North,Furniture,8,472.34,371.25,808.72
+ORD-10884,2023-10-01,Edward Blanchard,North,Furniture,8,128.26,93.44,278.56
+ORD-10885,2023-07-31,Amanda Floyd,West,Electronics,1,907.5,574.12,333.38
+ORD-10886,2023-08-02,Paul Hall,West,Furniture,6,105.33,78.9,158.58
+ORD-10887,2023-12-21,Abigail Wiley,North,Office Supplies,5,11.29,5.38,29.55
+ORD-10888,2023-05-25,Lori Orozco,North,Clothing,5,82.83,46.65,180.9
+ORD-10889,2023-03-02,Susan Nicholson,West,Clothing,6,120.62,62.82,346.8
+ORD-10890,2023-07-16,Joshua Clark,East,Clothing,5,25.9,12.81,65.45
+ORD-10891,2023-07-26,Jasmine Collins,North,Furniture,8,48.93,36.67,98.08
+ORD-10892,2023-07-22,Bailey Brennan,North,Clothing,8,64.82,33.1,253.76
+ORD-10893,2023-05-17,Christopher Walton,West,Office Supplies,10,13.86,4.78,90.8
+ORD-10894,2023-12-12,Molly Schmitt,West,Furniture,10,486.21,299.16,1870.5
+ORD-10895,2023-08-26,Gregory Schmitt,North,Office Supplies,5,33.68,14.98,93.5
+ORD-10896,2023-03-18,Shelley Barnes,East,Electronics,2,716.64,383.57,666.14
+ORD-10897,2023-12-23,James Jones,North,Clothing,9,92.58,43.2,444.42
+ORD-10898,2023-12-30,John Freeman,South,Furniture,1,310.61,236.21,74.4
+ORD-10899,2023-11-11,Nancy Ramirez,West,Clothing,2,137.44,60.13,154.62
+ORD-10900,2023-10-25,Sheri Ortiz,West,Clothing,3,55.3,24.46,92.52
+ORD-10901,2023-02-02,Timothy Cook,North,Office Supplies,7,5.28,2.26,21.14
+ORD-10902,2023-03-01,Tony Boyer,North,Office Supplies,9,49.91,21.21,258.3
+ORD-10903,2023-05-07,Kristina Kennedy,East,Office Supplies,8,48.27,17.05,249.76
+ORD-10904,2023-02-21,Darlene Harrison,East,Furniture,10,273.72,165.77,1079.5
+ORD-10905,2023-06-27,Shawna Terry,North,Clothing,5,54.51,26.35,140.8
+ORD-10906,2023-02-01,Vincent Clark,North,Office Supplies,3,33.47,14.24,57.69
+ORD-10907,2023-12-01,Elizabeth Castillo,East,Clothing,9,49.75,25.44,218.79
+ORD-10908,2023-12-05,Donald Parker,West,Electronics,10,566.04,328.47,2375.7
+ORD-10909,2023-03-23,Vickie Cox,West,Office Supplies,5,19.0,8.16,54.2
+ORD-10910,2023-12-04,Amanda Hickman,East,Office Supplies,6,36.31,13.07,139.44
+ORD-10911,2023-02-10,Heidi Ellis,East,Furniture,9,128.22,94.29,305.37
+ORD-10912,2023-11-19,Sharon Beck,East,Clothing,9,39.65,16.02,212.67
+ORD-10913,2023-08-12,Christopher Anderson,North,Clothing,2,149.11,82.39,133.44
+ORD-10914,2023-04-23,Ashley Walls,East,Electronics,2,488.16,322.03,332.26
+ORD-10915,2023-04-10,Stephen Simmons,West,Clothing,2,25.33,13.16,24.34
+ORD-10916,2023-08-21,Ruben Flynn,South,Furniture,2,386.15,255.02,262.26
+ORD-10917,2023-07-11,Ashley Beltran,South,Clothing,2,119.82,64.47,110.7
+ORD-10918,2023-05-26,Courtney Lawson,East,Furniture,2,496.71,357.29,278.84
+ORD-10919,2023-05-19,Shelby George,West,Office Supplies,4,38.11,18.21,79.6
+ORD-10920,2023-08-29,Anthony White,West,Furniture,10,49.85,36.47,133.8
+ORD-10921,2023-02-22,Daniel Ramirez,South,Clothing,3,93.84,38.78,165.18
+ORD-10922,2023-12-18,Kara Rocha,East,Office Supplies,9,10.8,3.78,63.18
+ORD-10923,2023-10-20,Danielle Sanchez,South,Electronics,3,780.98,435.96,1035.06
+ORD-10924,2023-09-19,Andrew Mason,South,Furniture,2,111.06,79.52,63.08
+ORD-10925,2023-12-28,Justin Middleton,North,Office Supplies,3,28.39,9.9,55.47
+ORD-10926,2023-11-18,Dawn Brown,West,Electronics,9,463.66,284.08,1616.22
+ORD-10927,2023-12-29,Jeffrey Smith,East,Office Supplies,5,7.38,3.09,21.45
+ORD-10928,2023-10-19,Lee Martin,East,Clothing,8,27.71,12.04,125.36
+ORD-10929,2023-09-15,Nicholas Taylor,East,Clothing,9,49.28,29.26,180.18
+ORD-10930,2023-12-12,Regina Bailey,West,Furniture,8,260.15,184.6,604.4
+ORD-10931,2023-04-17,Teresa Murray,West,Office Supplies,2,38.33,13.0,50.66
+ORD-10932,2023-11-27,Donna Byrd,West,Office Supplies,1,38.68,16.87,21.81
+ORD-10933,2023-10-20,Mariah Sanders,West,Office Supplies,7,34.4,12.66,152.18
+ORD-10934,2023-06-25,Kelly Robinson,West,Office Supplies,5,30.38,9.38,105.0
+ORD-10935,2023-11-29,Vanessa Carter,West,Clothing,5,116.08,62.11,269.85
+ORD-10936,2023-12-10,Mark Johnson,West,Electronics,7,928.24,501.1,2989.98
+ORD-10937,2023-03-12,Matthew Walsh,North,Office Supplies,8,47.39,21.3,208.72
+ORD-10938,2023-06-11,Stacey Anderson,East,Clothing,9,134.01,55.89,703.08
+ORD-10939,2023-08-29,Dr. Gerald Lowery,West,Electronics,3,579.8,381.89,593.73
+ORD-10940,2023-01-26,Samantha Rogers,West,Clothing,2,97.64,47.66,99.96
+ORD-10941,2023-09-23,Tammy Villarreal,North,Clothing,7,64.29,30.37,237.44
+ORD-10942,2023-01-30,Caitlin Ford,East,Office Supplies,7,9.17,4.04,35.91
+ORD-10943,2023-01-31,Kristina Clark,West,Clothing,7,21.64,9.67,83.79
+ORD-10944,2023-11-25,Todd Glenn,East,Furniture,6,219.47,143.17,457.8
+ORD-10945,2023-12-15,Preston Long,West,Electronics,9,808.66,562.31,2217.15
+ORD-10946,2023-01-09,Melissa Reed,East,Clothing,4,104.73,56.27,193.84
+ORD-10947,2023-12-11,Gina Boone,South,Clothing,2,82.54,41.87,81.34
+ORD-10948,2023-01-16,Bradley Terry,North,Clothing,3,128.59,70.85,173.22
+ORD-10949,2023-01-20,Tony Williams,West,Office Supplies,3,26.22,11.43,44.37
+ORD-10950,2023-01-18,Linda Williams,South,Electronics,1,848.48,442.54,405.94
+ORD-10951,2023-10-02,Sarah Ferguson,North,Clothing,5,21.15,8.5,63.25
+ORD-10952,2023-10-16,Erin Jackson,North,Furniture,3,381.07,253.78,381.87
+ORD-10953,2023-11-17,Brenda Hester,West,Furniture,3,99.36,76.08,69.84
+ORD-10954,2023-08-22,Luis Shelton,East,Office Supplies,8,9.63,4.01,44.96
+ORD-10955,2023-11-14,Kathryn Carter,East,Electronics,4,222.9,137.55,341.4
+ORD-10956,2023-05-10,Patricia Castillo,East,Office Supplies,6,31.28,11.89,116.34
+ORD-10957,2023-08-23,Stephanie Brock,East,Clothing,7,59.61,32.03,193.06
+ORD-10958,2023-03-16,Christopher Hunt,East,Furniture,1,186.39,120.25,66.14
+ORD-10959,2023-01-23,Jeffrey Schmidt,North,Electronics,6,515.66,281.59,1404.42
+ORD-10960,2023-04-02,April Parker,West,Office Supplies,5,15.41,7.24,40.85
+ORD-10961,2023-11-26,Kelsey Ramirez,West,Office Supplies,6,5.86,2.64,19.32
+ORD-10962,2023-11-01,Molly Carroll,North,Furniture,10,24.5,18.94,55.6
+ORD-10963,2023-04-04,Stephen Murray,East,Furniture,5,480.98,361.46,597.6
+ORD-10964,2023-02-13,Bradley Riley,East,Clothing,9,144.78,75.92,619.74
+ORD-10965,2023-09-23,Brandon Castro,North,Office Supplies,4,5.01,1.51,14.0
+ORD-10966,2023-12-23,Jeremy Bridges,South,Furniture,2,417.03,274.24,285.58
+ORD-10967,2023-11-25,Megan Proctor,West,Office Supplies,7,24.21,9.81,100.8
+ORD-10968,2023-05-02,Denise Clark,North,Office Supplies,1,27.77,12.96,14.81
+ORD-10969,2023-12-03,Keith Le,East,Clothing,10,70.27,32.49,377.8
+ORD-10970,2023-10-06,Ryan Robinson,East,Electronics,10,527.74,343.22,1845.2
+ORD-10971,2023-11-04,Nicholas White,North,Furniture,4,90.85,68.92,87.72
+ORD-10972,2023-01-24,Kyle Casey,North,Electronics,1,134.78,79.31,55.47
+ORD-10973,2023-10-11,Patricia Shaw,East,Office Supplies,5,8.46,2.96,27.5
+ORD-10974,2023-10-20,Darrell Wheeler,North,Electronics,9,386.1,200.38,1671.48
+ORD-10975,2023-06-21,Victor Brooks,West,Furniture,3,378.72,297.78,242.82
+ORD-10976,2023-08-22,Kimberly Lowery,North,Clothing,4,60.15,28.27,127.52
+ORD-10977,2023-11-01,Michael Brown,South,Electronics,3,297.67,167.82,389.55
+ORD-10978,2023-12-21,Devin Harris,East,Office Supplies,9,40.61,18.39,199.98
+ORD-10979,2023-05-21,Kyle Gallagher,South,Clothing,3,47.95,20.66,81.87
+ORD-10980,2023-04-16,Benjamin Chavez MD,West,Office Supplies,5,48.59,19.07,147.6
+ORD-10981,2023-11-27,Lauren Richardson,West,Furniture,1,428.36,259.7,168.66
+ORD-10982,2023-12-25,Tony Peterson,West,Electronics,2,394.82,247.47,294.7
+ORD-10983,2023-02-14,Charles Young,East,Clothing,7,79.27,37.68,291.13
+ORD-10984,2023-12-21,Jeremiah Clark,West,Electronics,6,558.56,296.09,1574.82
+ORD-10985,2023-09-24,Kirsten Schwartz,North,Electronics,5,278.43,174.01,522.1
+ORD-10986,2023-12-31,Daniel Miller PhD,North,Electronics,7,706.36,454.11,1765.75
+ORD-10987,2023-11-29,Melissa Michael,South,Furniture,1,433.26,296.96,136.3
+ORD-10988,2023-05-29,Nicole Powell DVM,West,Furniture,1,252.96,176.79,76.17
+ORD-10989,2023-08-26,Bobby Sims,South,Clothing,2,60.51,32.48,56.06
+ORD-10990,2023-01-16,Briana Brown,North,Electronics,7,673.53,391.21,1976.24
+ORD-10991,2023-02-16,Gregory Alvarado,East,Clothing,3,42.07,17.97,72.3
+ORD-10992,2023-04-19,Gerald Clark,East,Furniture,2,383.32,237.53,291.58
+ORD-10993,2023-09-07,Ryan Kelly,North,Clothing,3,63.63,32.12,94.53
+ORD-10994,2023-12-05,Paul Jennings,West,Furniture,5,331.89,260.9,354.95
+ORD-10995,2023-10-04,Julia Andrews,North,Furniture,5,174.57,108.41,330.8
+ORD-10996,2023-11-23,Emily Richardson,East,Furniture,7,285.19,222.31,440.16
+ORD-10997,2023-09-04,Emily Powell,South,Office Supplies,1,45.39,13.63,31.76
+ORD-10998,2023-10-14,Robert Becker,North,Office Supplies,7,40.07,19.3,145.39
+ORD-10999,2023-06-02,Jennifer Wyatt,South,Office Supplies,2,6.46,2.42,8.08
+ORD-11000,2023-10-26,Thomas Adams,North,Electronics,2,356.41,222.9,267.02
+ORD-11001,2023-12-25,Connie Fleming,West,Office Supplies,7,42.91,16.54,184.59
+ORD-11002,2023-12-11,Christopher Robinson,North,Office Supplies,9,35.7,17.28,165.78
+ORD-11003,2023-07-15,Sara Lee,West,Electronics,7,981.43,541.54,3079.23
+ORD-11004,2023-11-13,Kevin Barker,West,Clothing,6,62.33,27.83,207.0
+ORD-11005,2023-08-06,Andres Nelson,East,Furniture,3,164.71,106.19,175.56
+ORD-11006,2023-03-04,Edward Stone,West,Furniture,5,171.39,108.21,315.9
+ORD-11007,2023-11-18,Kathryn Rodriguez PhD,North,Clothing,2,133.17,57.39,151.56
+ORD-11008,2023-11-21,Debbie Thomas,East,Office Supplies,2,35.48,10.94,49.08
+ORD-11009,2023-12-03,Nicole Barber,West,Clothing,7,79.09,38.9,281.33
+ORD-11010,2023-04-06,Hunter Shaw,South,Clothing,2,81.54,41.11,80.86
+ORD-11011,2023-07-15,Brandy Flores,East,Clothing,2,44.99,23.94,42.1
+ORD-11012,2023-09-15,Jacob Williams,East,Clothing,1,55.3,22.56,32.74
+ORD-11013,2023-10-27,Matthew Collier,East,Electronics,3,657.29,456.32,602.91
+ORD-11014,2023-12-02,Dylan Nelson,East,Furniture,3,389.06,261.74,381.96
+ORD-11015,2023-04-17,Shawn Blankenship,West,Electronics,5,393.23,273.84,596.95
+ORD-11016,2023-10-17,Scott Conner,North,Clothing,8,125.55,56.12,555.44
+ORD-11017,2023-01-18,Debbie Webster,South,Electronics,1,196.31,121.98,74.33
+ORD-11018,2023-10-21,Craig Mcdonald,West,Electronics,2,272.88,176.24,193.28
+ORD-11019,2023-01-07,Vincent Kemp,East,Furniture,8,85.56,54.98,244.64
+ORD-11020,2023-12-25,Jamie Mccormick,East,Office Supplies,8,7.48,2.41,40.56
+ORD-11021,2023-04-29,Sandra Jordan,East,Office Supplies,4,47.98,18.72,117.04
+ORD-11022,2023-03-20,Marcus Hayes,West,Electronics,6,818.7,537.9,1684.8
+ORD-11023,2023-11-08,Kristin Webb,West,Clothing,8,33.59,14.17,155.36
+ORD-11024,2023-12-23,Dawn Nichols,East,Furniture,1,35.95,25.23,10.72
+ORD-11025,2023-11-24,Lisa Davis,West,Electronics,6,464.28,301.28,978.0
+ORD-11026,2023-12-14,Katherine Wright,East,Clothing,2,53.0,24.78,56.44
+ORD-11027,2023-11-29,Christine Smith,West,Electronics,8,506.02,315.4,1524.96
+ORD-11028,2023-12-11,Randall Freeman,South,Office Supplies,2,7.02,3.1,7.84
+ORD-11029,2023-11-11,Doris Alvarado,East,Office Supplies,9,35.23,11.82,210.69
+ORD-11030,2023-05-27,Kelsey Farmer,South,Clothing,1,62.02,29.5,32.52
+ORD-11031,2023-04-08,Joseph Mccall,South,Office Supplies,2,39.04,19.0,40.08
+ORD-11032,2023-01-11,Michael Mason,East,Electronics,8,272.42,147.79,997.04
+ORD-11033,2023-10-23,Patrick Carroll,North,Furniture,8,76.01,55.37,165.12
+ORD-11034,2023-03-31,Maria Roy,East,Office Supplies,5,39.76,13.32,132.2
+ORD-11035,2023-03-20,Andrew Garcia,West,Office Supplies,8,15.45,4.77,85.44
+ORD-11036,2023-10-30,Gina Pittman,North,Electronics,2,525.57,267.84,515.46
+ORD-11037,2023-01-21,Christopher Jimenez,West,Office Supplies,3,16.49,6.74,29.25
+ORD-11038,2023-11-08,Douglas Mcdonald,East,Clothing,5,82.15,40.74,207.05
+ORD-11039,2023-06-03,Tristan Rhodes,West,Furniture,4,448.61,356.12,369.96
+ORD-11040,2023-11-03,Cameron Bell,East,Office Supplies,10,33.46,12.02,214.4
+ORD-11041,2023-06-30,Samantha Sanchez,East,Furniture,4,380.56,296.72,335.36
+ORD-11042,2023-12-27,Ryan Rios,North,Office Supplies,4,20.37,7.76,50.44
+ORD-11043,2023-10-13,Roberto Moore,West,Furniture,8,477.79,365.94,894.8
+ORD-11044,2023-11-28,Alison Bailey,West,Electronics,5,320.44,179.84,703.0
+ORD-11045,2023-12-18,Brandon Reyes,North,Office Supplies,3,16.95,6.73,30.66
+ORD-11046,2023-03-21,Peter Wilson,East,Clothing,5,17.61,8.63,44.9
+ORD-11047,2023-09-14,Leah Johnson,North,Office Supplies,10,46.54,19.33,272.1
+ORD-11048,2023-01-22,Sara Moore,South,Electronics,1,934.3,535.8,398.5
+ORD-11049,2023-12-30,Miss Rachel Jones,East,Clothing,3,75.65,36.59,117.18
+ORD-11050,2023-03-05,Daniel Good,North,Office Supplies,5,42.01,12.94,145.35
+ORD-11051,2023-09-10,Michael Cochran,North,Office Supplies,6,43.34,15.33,168.06
+ORD-11052,2023-08-17,Shannon Little,North,Electronics,4,100.6,57.84,171.04
+ORD-11053,2023-12-06,Brian Frost,East,Furniture,2,147.47,103.75,87.44
+ORD-11054,2023-11-26,Joseph Hughes,East,Furniture,3,156.34,113.5,128.52
+ORD-11055,2023-10-27,Joel Fleming,East,Clothing,8,49.1,27.15,175.6
+ORD-11056,2023-11-13,Anthony Baker,North,Office Supplies,6,23.6,10.37,79.38
+ORD-11057,2023-11-10,Melissa Rodriguez,East,Office Supplies,1,12.98,4.85,8.13
+ORD-11058,2023-11-19,Sharon Tapia,North,Office Supplies,3,20.89,7.03,41.58
+ORD-11059,2023-12-22,Lisa Robinson,North,Furniture,1,436.28,271.93,164.35
+ORD-11060,2023-11-24,Cody Ramirez,North,Electronics,1,208.95,118.24,90.71
+ORD-11061,2023-05-19,Samantha Tran,West,Furniture,9,418.67,310.25,975.78
+ORD-11062,2023-11-08,Mark Lucas,East,Furniture,10,112.43,81.44,309.9
+ORD-11063,2023-06-23,Lisa Wang,West,Office Supplies,3,18.08,5.69,37.17
+ORD-11064,2023-03-31,James Martinez,West,Electronics,5,166.2,85.67,402.65
+ORD-11065,2023-11-11,James Lopez,East,Electronics,4,397.97,258.3,558.68
+ORD-11066,2023-12-12,Jeffrey Anderson,West,Electronics,10,136.52,83.38,531.4
+ORD-11067,2023-05-29,Cesar Malone,East,Electronics,2,450.17,277.17,346.0
+ORD-11068,2023-12-08,Martin Robinson,North,Clothing,5,59.17,32.3,134.35
+ORD-11069,2023-04-27,Derrick Smith,North,Electronics,8,465.92,325.99,1119.44
+ORD-11070,2023-11-27,Gail Taylor,East,Electronics,8,213.25,113.34,799.28
+ORD-11071,2023-05-25,Megan Weaver,East,Electronics,8,801.85,489.41,2499.52
+ORD-11072,2023-12-28,Brian Andrews,North,Furniture,6,428.46,336.8,549.96
+ORD-11073,2023-12-17,Amanda Dean,North,Furniture,4,72.29,47.31,99.92
+ORD-11074,2023-05-18,Margaret Fields,West,Office Supplies,3,45.02,19.73,75.87
+ORD-11075,2023-09-29,Mark Lester,East,Clothing,10,87.71,36.1,516.1
+ORD-11076,2023-11-23,Sarah King,West,Clothing,9,31.21,15.18,144.27
+ORD-11077,2023-10-12,Thomas Davis,North,Office Supplies,3,45.37,17.31,84.18
+ORD-11078,2023-10-05,Andre Todd,West,Furniture,1,93.39,56.67,36.72
+ORD-11079,2023-12-15,Jacob Edwards,West,Office Supplies,7,27.22,9.13,126.63
+ORD-11080,2023-11-29,Cody Ingram,East,Clothing,2,22.22,10.15,24.14
+ORD-11081,2023-12-18,Jonathan Ewing MD,South,Furniture,2,144.06,113.84,60.44
+ORD-11082,2023-09-15,Megan Boyd,West,Furniture,5,56.9,37.16,98.7
+ORD-11083,2023-01-14,Marc Garza,West,Clothing,5,61.33,27.14,170.95
+ORD-11084,2023-10-11,Katherine Cook,North,Clothing,4,132.12,72.41,238.84
+ORD-11085,2023-10-09,Amanda Morris,South,Clothing,1,48.64,22.99,25.65
+ORD-11086,2023-03-28,Raymond Harrington,West,Clothing,8,100.87,59.7,329.36
+ORD-11087,2023-05-26,Jane Gonzalez,West,Furniture,5,95.24,71.71,117.65
+ORD-11088,2023-09-20,Kevin Hansen,West,Office Supplies,1,21.0,7.83,13.17
+ORD-11089,2023-10-02,Eric Torres,East,Clothing,7,51.82,31.05,145.39
+ORD-11090,2023-11-26,Jesus Middleton,East,Office Supplies,5,48.74,17.07,158.35
+ORD-11091,2023-03-18,Hunter Johnson,West,Electronics,4,851.58,575.81,1103.08
+ORD-11092,2023-12-09,Gregory Allen,North,Clothing,4,76.85,32.94,175.64
+ORD-11093,2023-12-29,Raymond Nichols,West,Electronics,6,426.4,263.44,977.76
+ORD-11094,2023-02-18,Jason King,North,Clothing,3,19.54,9.96,28.74
+ORD-11095,2023-05-18,David Garcia,West,Electronics,10,122.05,78.99,430.6
+ORD-11096,2023-02-14,Laura Olsen,North,Electronics,5,455.37,312.89,712.4
+ORD-11097,2023-12-30,Crystal Evans,North,Furniture,3,150.8,118.42,97.14
+ORD-11098,2023-11-06,Brandon Thompson,West,Furniture,10,258.55,174.97,835.8
+ORD-11099,2023-02-26,Antonio Nicholson,West,Furniture,8,388.87,306.63,657.92
+ORD-11100,2023-07-29,Carolyn Murray,West,Clothing,2,130.77,74.43,112.68
+ORD-11101,2023-10-31,Wendy Smith,East,Furniture,4,215.91,149.73,264.72
+ORD-11102,2023-02-08,Deborah Curry,East,Electronics,9,555.95,360.16,1762.11
+ORD-11103,2023-01-09,Christian Estes,East,Office Supplies,10,39.41,13.36,260.5
+ORD-11104,2023-02-06,Edwin Cruz,East,Office Supplies,1,33.59,13.12,20.47
+ORD-11105,2023-10-26,Carl Yu,East,Electronics,1,645.48,346.45,299.03
+ORD-11106,2023-10-05,Alison Clark,West,Office Supplies,6,37.89,14.65,139.44
+ORD-11107,2023-10-18,Darren Estrada,North,Electronics,5,56.64,32.2,122.2
+ORD-11108,2023-11-09,Michael Wallace MD,West,Furniture,5,383.64,286.93,483.55
+ORD-11109,2023-10-01,Juan Mcfarland,West,Clothing,6,100.95,41.42,357.18
+ORD-11110,2023-12-14,Samuel Anderson,East,Furniture,10,482.14,301.95,1801.9
+ORD-11111,2023-07-22,Francisco Curry,East,Clothing,8,104.1,53.51,404.72
+ORD-11112,2023-06-14,Sara Edwards,East,Office Supplies,8,46.43,15.25,249.44
+ORD-11113,2023-10-30,Jesse King,West,Clothing,9,26.06,14.29,105.93
+ORD-11114,2023-09-20,Laura Brown,East,Electronics,4,836.62,532.81,1215.24
+ORD-11115,2023-11-11,Mrs. Dana Farrell,North,Furniture,1,346.25,220.93,125.32
+ORD-11116,2023-11-15,Ann Herring,West,Office Supplies,1,36.62,13.19,23.43
+ORD-11117,2023-11-24,Carla Potter,South,Furniture,3,264.76,178.97,257.37
+ORD-11118,2023-11-30,Jennifer Mcmahon,West,Office Supplies,8,15.6,6.63,71.76
+ORD-11119,2023-04-24,Jonathan Huang,West,Clothing,10,114.93,54.56,603.7
+ORD-11120,2023-12-27,Jesse Taylor,East,Furniture,10,453.39,282.92,1704.7
+ORD-11121,2023-02-20,Lucas Myers,North,Electronics,10,597.24,317.67,2795.7
+ORD-11122,2023-07-06,Daniel Riggs,North,Office Supplies,3,10.08,4.96,15.36
+ORD-11123,2023-10-30,Emily Nguyen,East,Furniture,8,370.71,227.83,1143.04
+ORD-11124,2023-01-02,Derrick Rodriguez,West,Clothing,4,112.3,54.83,229.88
+ORD-11125,2023-07-14,Jeremy Burch,East,Electronics,1,428.79,245.35,183.44
+ORD-11126,2023-10-05,Dale Walsh,West,Furniture,6,83.64,50.98,195.96
+ORD-11127,2023-12-15,Stacie Lin,East,Office Supplies,2,35.25,12.62,45.26
+ORD-11128,2023-12-24,James Floyd,North,Clothing,5,87.53,36.09,257.2
+ORD-11129,2023-11-06,Gary Fisher,West,Office Supplies,10,49.05,18.82,302.3
+ORD-11130,2023-10-04,Bob Smith,East,Clothing,5,39.37,18.08,106.45
+ORD-11131,2023-09-02,Helen Douglas,East,Office Supplies,10,15.16,7.36,78.0
+ORD-11132,2023-10-11,James Hunter,North,Furniture,5,204.25,134.6,348.25
+ORD-11133,2023-10-24,Krystal Graham,East,Office Supplies,7,11.85,5.37,45.36
+ORD-11134,2023-12-03,Laura Turner,East,Furniture,6,218.66,144.09,447.42
+ORD-11135,2023-01-24,Rebecca Adams,South,Furniture,2,115.74,85.72,60.04
+ORD-11136,2023-03-17,Jessica Campbell,North,Furniture,9,422.43,314.33,972.9
+ORD-11137,2023-11-03,Paul Gomez,West,Furniture,5,82.86,51.46,157.0
+ORD-11138,2023-09-19,Matthew Greene,North,Electronics,2,65.75,45.33,40.84
+ORD-11139,2023-09-21,Melanie Spencer,South,Clothing,1,81.76,48.65,33.11
+ORD-11140,2023-11-04,Alejandro Campbell,East,Office Supplies,4,41.19,16.28,99.64
+ORD-11141,2023-12-15,Victoria Davis,West,Electronics,8,640.1,356.26,2270.72
+ORD-11142,2023-02-16,Chad Mayo,East,Electronics,6,369.23,190.25,1073.88
+ORD-11143,2023-06-12,Patricia Green,North,Electronics,5,970.08,615.0,1775.4
+ORD-11144,2023-11-23,Mrs. Theresa Barnes MD,North,Clothing,4,51.89,27.82,96.28
+ORD-11145,2023-07-24,Sarah Prince,North,Furniture,6,486.74,309.71,1062.18
+ORD-11146,2023-12-05,Alejandro Farrell,South,Office Supplies,3,45.39,19.05,79.02
+ORD-11147,2023-11-17,Michael Martin,West,Furniture,1,53.61,37.56,16.05
+ORD-11148,2023-06-05,Derek Diaz,North,Office Supplies,6,7.45,3.44,24.06
+ORD-11149,2023-11-09,Tracy Gutierrez,North,Office Supplies,10,25.44,10.86,145.8
+ORD-11150,2023-06-04,Tiffany Snyder,North,Furniture,4,340.79,232.63,432.64
+ORD-11151,2023-12-05,Christopher Hinton,West,Office Supplies,10,18.7,8.87,98.3
+ORD-11152,2023-02-01,John Roy,West,Electronics,4,699.85,487.77,848.32
+ORD-11153,2023-08-16,Phillip Elliott,North,Clothing,3,20.06,8.66,34.2
+ORD-11154,2023-07-13,Mary Phillips,East,Electronics,10,508.07,292.46,2156.1
+ORD-11155,2023-12-21,Katrina Martinez,West,Clothing,7,147.24,80.81,465.01
+ORD-11156,2023-11-11,Gloria Long,East,Electronics,7,187.63,119.04,480.13
+ORD-11157,2023-12-15,Robin Guerra,North,Office Supplies,6,25.17,11.88,79.74
+ORD-11158,2023-12-12,Deborah Powell,South,Clothing,2,141.32,59.85,162.94
+ORD-11159,2023-12-24,Jasmin Brooks,South,Office Supplies,2,26.76,9.52,34.48
+ORD-11160,2023-11-06,Paul Hogan,East,Clothing,5,120.64,50.93,348.55
+ORD-11161,2023-07-28,Danielle Mullen,West,Office Supplies,8,45.11,22.11,184.0
+ORD-11162,2023-07-03,Amy Lynch,North,Office Supplies,9,24.27,10.19,126.72
+ORD-11163,2023-12-19,Isaac Andrews,West,Office Supplies,5,21.87,9.99,59.4
+ORD-11164,2023-09-04,Karla Goodwin,East,Electronics,3,298.34,161.73,409.83
+ORD-11165,2023-10-01,Christopher Griffin,West,Electronics,10,395.74,271.23,1245.1
+ORD-11166,2023-03-30,Paul Riddle,East,Furniture,3,367.81,226.96,422.55
+ORD-11167,2023-10-02,Travis Kirby,West,Furniture,1,202.47,160.0,42.47
+ORD-11168,2023-10-12,Thomas Hawkins,North,Electronics,6,442.07,293.95,888.72
+ORD-11169,2023-12-03,Scott Price,North,Office Supplies,1,7.75,3.11,4.64
+ORD-11170,2023-01-14,Anthony Maldonado,East,Furniture,10,269.99,191.1,788.9
+ORD-11171,2023-12-05,Mr. David Morgan,East,Electronics,1,507.46,335.05,172.41
+ORD-11172,2023-10-02,Megan Norton,West,Clothing,10,130.92,71.97,589.5
+ORD-11173,2023-06-05,Pamela Harrington,East,Furniture,3,238.88,186.49,157.17
+ORD-11174,2023-08-30,Lauren Graves,East,Furniture,6,116.18,77.45,232.38
+ORD-11175,2023-01-30,Theresa Miller,East,Furniture,9,383.1,295.61,787.41
+ORD-11176,2023-09-19,Craig Miller,North,Furniture,8,370.55,291.6,631.6
+ORD-11177,2023-10-19,Austin Ross,East,Furniture,4,398.12,305.94,368.72
+ORD-11178,2023-11-28,Marie Meyers,North,Furniture,2,338.5,226.6,223.8
+ORD-11179,2023-08-28,Garrett Wilson,East,Furniture,5,482.23,361.86,601.85
+ORD-11180,2023-06-01,Edward Brown,North,Clothing,2,39.26,19.89,38.74
+ORD-11181,2023-11-13,Karen Bishop,North,Clothing,4,43.33,21.14,88.76
+ORD-11182,2023-12-27,Colton Salas,East,Electronics,9,337.77,187.69,1350.72
+ORD-11183,2023-12-07,Dana Rose,North,Office Supplies,10,44.63,19.33,253.0
+ORD-11184,2023-07-20,April Cox,East,Clothing,10,103.1,52.75,503.5
+ORD-11185,2023-12-20,Steven Kim,East,Electronics,5,361.64,241.34,601.5
+ORD-11186,2023-08-20,Michelle Murphy,West,Furniture,7,457.16,361.15,672.07
+ORD-11187,2023-10-06,Joel Mitchell,North,Electronics,8,203.56,140.22,506.72
+ORD-11188,2023-12-25,Erik Hayden,East,Office Supplies,6,6.39,2.2,25.14
+ORD-11189,2023-01-18,Joseph Davis,North,Clothing,2,63.2,29.67,67.06
+ORD-11190,2023-03-28,Mark Garrett,North,Clothing,7,43.75,24.95,131.6
+ORD-11191,2023-11-19,John Merritt,South,Clothing,3,94.5,47.58,140.76
+ORD-11192,2023-10-20,Christina Mitchell,East,Furniture,4,214.2,161.03,212.68
+ORD-11193,2023-11-16,Glenda Mullins,East,Furniture,4,168.2,125.52,170.72
+ORD-11194,2023-05-04,Lori Williams,North,Office Supplies,3,27.49,12.72,44.31
+ORD-11195,2023-11-26,Dawn Thompson,West,Electronics,9,406.6,244.03,1463.13
+ORD-11196,2023-07-28,Phillip Cain,North,Furniture,9,402.54,244.61,1421.37
+ORD-11197,2023-06-10,Kimberly Harper,West,Clothing,5,16.83,8.51,41.6
+ORD-11198,2023-12-07,Courtney Sanchez,South,Furniture,1,499.37,341.21,158.16
+ORD-11199,2023-06-18,Lisa Soto,East,Clothing,3,113.72,63.73,149.97
+ORD-11200,2023-03-11,Jeffrey Gill,West,Electronics,10,858.35,540.83,3175.2
+ORD-11201,2023-12-22,Rebecca Maddox,North,Office Supplies,2,21.57,7.49,28.16
+ORD-11202,2023-03-15,Adam Avila,North,Office Supplies,3,37.39,11.42,77.91
+ORD-11203,2023-12-03,Charles Lewis,West,Furniture,6,384.33,284.19,600.84
+ORD-11204,2023-09-14,Perry Turner,West,Electronics,6,116.87,61.76,330.66
+ORD-11205,2023-10-22,Latasha Barnes,East,Electronics,10,274.86,171.34,1035.2
+ORD-11206,2023-06-09,Jacqueline Gray,North,Clothing,5,96.99,40.32,283.35
+ORD-11207,2023-10-20,Jesse Brown,West,Electronics,1,148.27,87.76,60.51
+ORD-11208,2023-04-23,Rebecca Grant,West,Clothing,4,77.33,39.81,150.08
+ORD-11209,2023-05-03,Julie Hoover,South,Furniture,2,452.65,359.96,185.38
+ORD-11210,2023-05-29,Matthew Hernandez,South,Office Supplies,1,37.64,13.28,24.36
+ORD-11211,2023-12-21,Yvonne Dawson,West,Furniture,1,400.39,315.08,85.31
+ORD-11212,2023-11-14,Mark Mcdonald,East,Office Supplies,6,17.06,8.19,53.22
+ORD-11213,2023-11-14,Kim Crawford,West,Furniture,6,322.14,217.56,627.48
+ORD-11214,2023-06-04,Zachary Edwards,North,Furniture,2,201.76,143.26,117.0
+ORD-11215,2023-12-08,Stephen Moore,North,Furniture,10,120.85,83.34,375.1
+ORD-11216,2023-06-05,Cynthia Roberts,East,Clothing,7,87.81,39.27,339.78
+ORD-11217,2023-08-01,Mrs. Sarah Short,East,Electronics,8,856.72,546.33,2483.12
+ORD-11218,2023-11-08,Christopher Scott,East,Office Supplies,8,39.71,12.26,219.6
+ORD-11219,2023-12-18,Mr. Marcus Mcguire,East,Electronics,3,128.23,70.26,173.91
+ORD-11220,2023-12-12,Bailey Gregory,West,Clothing,4,114.71,55.06,238.6
+ORD-11221,2023-11-27,Stephanie Richmond,West,Electronics,6,590.19,369.43,1324.56
+ORD-11222,2023-05-02,Kenneth Molina,East,Furniture,7,324.36,242.16,575.4
+ORD-11223,2023-05-02,Brandi Chung,South,Clothing,1,118.61,53.26,65.35
+ORD-11224,2023-11-22,Katherine Riley,East,Office Supplies,1,31.76,15.77,15.99
+ORD-11225,2023-01-17,Wendy Williamson,South,Office Supplies,3,15.26,6.75,25.53
+ORD-11226,2023-11-01,Teresa Steele,East,Office Supplies,7,23.6,8.69,104.37
+ORD-11227,2023-04-23,Christian Clark,South,Electronics,2,888.64,548.34,680.6
+ORD-11228,2023-07-22,Carolyn Smith,West,Clothing,8,46.26,21.32,199.52
+ORD-11229,2023-08-20,Kelsey Garcia,West,Furniture,3,322.09,244.14,233.85
+ORD-11230,2023-04-25,Veronica Miller,West,Clothing,4,44.92,24.54,81.52
+ORD-11231,2023-11-18,Marcus Le,North,Furniture,7,430.71,305.25,878.22
+ORD-11232,2023-03-16,Thomas Williams,North,Electronics,1,265.1,173.41,91.69
+ORD-11233,2023-11-18,Dr. Lori Davis,West,Clothing,1,49.89,21.36,28.53
+ORD-11234,2023-02-03,Mary Cooper,North,Clothing,1,67.11,30.27,36.84
+ORD-11235,2023-01-29,John Garcia,East,Electronics,4,346.34,174.57,687.08
+ORD-11236,2023-02-05,Maria Cooper,North,Office Supplies,8,12.71,4.93,62.24
+ORD-11237,2023-12-07,Thomas Christian,North,Clothing,3,83.81,45.03,116.34
+ORD-11238,2023-07-31,Mark Sosa,West,Electronics,9,462.42,267.45,1754.73
+ORD-11239,2023-01-28,Jesse Gallagher,East,Furniture,5,383.74,258.01,628.65
+ORD-11240,2023-12-12,Cassandra Barker,West,Furniture,5,374.7,265.92,543.9
+ORD-11241,2023-02-24,Connor Long,South,Electronics,1,982.41,501.01,481.4
+ORD-11242,2023-07-26,Daniel Jimenez,North,Electronics,3,367.56,234.48,399.24
+ORD-11243,2023-10-20,Corey Sampson,East,Clothing,9,103.02,49.99,477.27
+ORD-11244,2023-12-22,Sara King,West,Office Supplies,9,31.98,10.88,189.9
+ORD-11245,2023-05-25,Richard Robinson II,West,Office Supplies,7,36.93,18.36,129.99
+ORD-11246,2023-12-17,Randy Duke,South,Office Supplies,1,32.94,14.56,18.38
+ORD-11247,2023-04-28,Michael Anderson,West,Office Supplies,6,36.86,14.53,133.98
+ORD-11248,2023-01-24,Carrie Andrews,South,Furniture,3,82.58,63.14,58.32
+ORD-11249,2023-03-21,Christopher Johnson,East,Office Supplies,8,10.93,5.36,44.56
+ORD-11250,2023-08-22,David Jefferson,North,Office Supplies,4,6.14,2.51,14.52
+ORD-11251,2023-10-09,Adam Ibarra DDS,South,Office Supplies,2,37.5,16.12,42.76
+ORD-11252,2023-11-04,Manuel Ray,North,Electronics,7,861.73,540.26,2250.29
+ORD-11253,2023-12-30,Jason Edwards,East,Electronics,10,611.57,312.71,2988.6
+ORD-11254,2023-09-08,Michael Alvarez,West,Electronics,6,109.87,59.42,302.7
+ORD-11255,2023-10-15,Nicole Carey,North,Electronics,9,157.05,108.75,434.7
+ORD-11256,2023-07-21,Vincent Barnes,East,Electronics,2,972.64,520.34,904.6
+ORD-11257,2023-08-03,Danielle Kennedy,West,Furniture,5,172.3,110.35,309.75
+ORD-11258,2023-01-19,Linda Velasquez,North,Electronics,5,657.35,407.33,1250.1
+ORD-11259,2023-11-16,Chloe Hernandez,East,Furniture,10,471.3,375.48,958.2
+ORD-11260,2023-03-17,Timothy Lang,North,Office Supplies,4,14.6,6.79,31.24
+ORD-11261,2023-02-17,Veronica Little,West,Office Supplies,9,5.63,2.56,27.63
+ORD-11262,2023-10-18,Elizabeth Henry,North,Electronics,10,776.86,535.07,2417.9
+ORD-11263,2023-09-20,Cassandra Day,West,Furniture,3,350.56,279.12,214.32
+ORD-11264,2023-11-09,Tina Brooks,South,Office Supplies,1,12.88,5.64,7.24
+ORD-11265,2023-12-23,Douglas Arias,East,Office Supplies,9,18.63,8.35,92.52
+ORD-11266,2023-12-19,Victor Guerrero,East,Office Supplies,1,45.96,21.43,24.53
+ORD-11267,2023-11-13,Wendy Mitchell,North,Furniture,1,280.56,183.02,97.54
+ORD-11268,2023-11-17,Kenneth Smith,South,Clothing,2,107.79,54.24,107.1
+ORD-11269,2023-05-12,Herbert Warren,West,Furniture,9,81.7,56.88,223.38
+ORD-11270,2023-10-24,Michael Cantu,North,Office Supplies,6,32.03,12.24,118.74
+ORD-11271,2023-03-24,James Franco,North,Clothing,2,22.58,11.93,21.3
+ORD-11272,2023-01-22,Mike Delgado,North,Electronics,1,982.26,599.68,382.58
+ORD-11273,2023-01-03,Carlos Curtis,North,Furniture,7,320.13,204.14,811.93
+ORD-11274,2023-06-05,Colleen Fowler,East,Electronics,8,846.05,475.27,2966.24
+ORD-11275,2023-10-06,Joseph Payne,West,Clothing,2,40.13,23.31,33.64
+ORD-11276,2023-11-26,Laura Reed,East,Clothing,7,75.79,41.48,240.17
+ORD-11277,2023-12-10,Cory Rogers,North,Electronics,1,633.91,414.94,218.97
+ORD-11278,2023-09-27,Charles Yates,West,Electronics,2,687.99,450.71,474.56
+ORD-11279,2023-11-06,Abigail Rogers,North,Office Supplies,10,46.9,22.26,246.4
+ORD-11280,2023-09-12,Alyssa Rivera,North,Clothing,9,106.35,44.9,553.05
+ORD-11281,2023-11-18,Gwendolyn Mccormick,West,Electronics,2,498.52,287.88,421.28
+ORD-11282,2023-11-01,Joshua Boyd,East,Office Supplies,8,8.29,3.44,38.8
+ORD-11283,2023-12-21,Mr. Jordan Perez,North,Electronics,5,478.58,265.93,1063.25
+ORD-11284,2023-02-09,Brenda Carpenter,North,Furniture,10,103.6,68.93,346.7
+ORD-11285,2023-10-22,Julie Nelson,North,Office Supplies,7,14.37,6.06,58.17
+ORD-11286,2023-10-14,Ms. Karla Tucker,East,Office Supplies,2,21.16,9.53,23.26
+ORD-11287,2023-12-20,Chelsea Johnson,North,Electronics,9,687.1,404.37,2544.57
+ORD-11288,2023-03-18,Sophia Terry,East,Furniture,7,114.93,83.29,221.48
+ORD-11289,2023-12-06,Tracey Kennedy,East,Electronics,10,261.8,136.18,1256.2
+ORD-11290,2023-03-04,Andrew Crosby,East,Furniture,4,124.83,82.13,170.8
+ORD-11291,2023-01-10,Michael Long,East,Electronics,5,284.99,192.5,462.45
+ORD-11292,2023-12-10,Jordan Anderson,North,Furniture,1,161.29,114.39,46.9
+ORD-11293,2023-10-21,Denise Cunningham,North,Furniture,4,395.87,310.53,341.36
+ORD-11294,2023-05-29,Marvin Dunn,North,Furniture,7,426.19,259.67,1165.64
+ORD-11295,2023-06-06,Erica Fischer,North,Electronics,10,253.29,153.57,997.2
+ORD-11296,2023-04-03,Randy Williams,North,Clothing,5,76.98,45.9,155.4
+ORD-11297,2023-09-17,Monica Brown,West,Furniture,8,326.52,220.97,844.4
+ORD-11298,2023-11-23,Alexandra Marks,North,Electronics,4,583.62,366.13,869.96
+ORD-11299,2023-02-22,Stephen Dunlap,West,Clothing,2,44.73,21.76,45.94
+ORD-11300,2023-02-19,Bradley Castro,North,Furniture,1,312.9,218.2,94.7
+ORD-11301,2023-08-31,Susan Stephens,West,Office Supplies,10,45.04,22.3,227.4
+ORD-11302,2023-09-11,Lisa Rhodes,South,Electronics,2,92.01,57.02,69.98
+ORD-11303,2023-10-15,Samantha Reed,South,Clothing,3,29.56,12.36,51.6
+ORD-11304,2023-11-18,Jeffery Branch,East,Clothing,10,138.9,63.92,749.8
+ORD-11305,2023-11-01,Dean Russell,West,Office Supplies,10,35.19,15.06,201.3
+ORD-11306,2023-11-08,Darlene Owens,West,Office Supplies,6,48.14,15.58,195.36
+ORD-11307,2023-07-17,Sean Hartman,West,Electronics,4,331.17,208.59,490.32
+ORD-11308,2023-07-12,Joel Carter,North,Clothing,5,76.8,45.93,154.35
+ORD-11309,2023-05-29,Jeffrey Lane,West,Clothing,1,133.81,73.57,60.24
+ORD-11310,2023-10-11,Robert Cross,West,Electronics,8,56.88,38.82,144.48
+ORD-11311,2023-12-08,Maurice Bonilla,North,Office Supplies,6,13.62,4.19,56.58
+ORD-11312,2023-11-07,Brian Davidson,West,Electronics,8,600.66,312.02,2309.12
+ORD-11313,2023-12-03,Sharon Peterson,West,Clothing,9,98.34,44.43,485.19
+ORD-11314,2023-10-29,Vanessa Alexander,West,Clothing,6,146.52,84.39,372.78
+ORD-11315,2023-12-05,Martha Austin,South,Clothing,1,146.7,70.88,75.82
+ORD-11316,2023-06-27,Stephanie Villa,West,Office Supplies,1,6.19,2.44,3.75
+ORD-11317,2023-10-13,Andrea Moss,East,Office Supplies,9,14.0,5.57,75.87
+ORD-11318,2023-04-04,Roberto Lopez,East,Clothing,9,90.67,48.38,380.61
+ORD-11319,2023-08-12,Shawn Mahoney,East,Electronics,2,389.88,204.11,371.54
+ORD-11320,2023-02-11,Brooke Russell,West,Office Supplies,4,37.72,11.4,105.28
+ORD-11321,2023-03-04,Anthony Baker,North,Office Supplies,7,32.74,15.41,121.31
+ORD-11322,2023-12-06,Jill Ward,West,Clothing,2,72.38,37.61,69.54
+ORD-11323,2023-12-20,Nicole Dunn,North,Clothing,8,88.07,45.68,339.12
+ORD-11324,2023-02-04,Wendy Morales,North,Electronics,5,722.64,377.38,1726.3
+ORD-11325,2023-09-16,Sherry Carey,South,Furniture,3,476.34,287.22,567.36
+ORD-11326,2023-05-24,John Contreras,North,Office Supplies,8,18.45,8.42,80.24
+ORD-11327,2023-03-28,Wesley Knight,North,Clothing,4,88.17,35.99,208.72
+ORD-11328,2023-01-19,David Holland,West,Electronics,8,948.15,637.43,2485.76
+ORD-11329,2023-12-19,John Williams,North,Office Supplies,6,14.13,5.49,51.84
+ORD-11330,2023-11-14,Bobby Pratt,West,Electronics,5,80.95,42.89,190.3
+ORD-11331,2023-11-04,Melissa Arnold,North,Electronics,8,296.74,205.28,731.68
+ORD-11332,2023-12-23,Victoria Stewart,East,Furniture,4,170.04,113.2,227.36
+ORD-11333,2023-12-11,Michael Brown,South,Furniture,1,436.01,314.83,121.18
+ORD-11334,2023-08-08,Charles Cisneros,North,Clothing,9,122.69,71.31,462.42
+ORD-11335,2023-06-15,Matthew Jarvis,North,Furniture,1,351.41,264.86,86.55
+ORD-11336,2023-02-02,Natasha Curtis,East,Furniture,8,297.98,222.9,600.64
+ORD-11337,2023-11-23,Stephanie Bell,West,Furniture,3,431.88,332.81,297.21
+ORD-11338,2023-08-09,Michael Keith,North,Electronics,3,445.87,291.61,462.78
+ORD-11339,2023-12-20,Joe Sherman,East,Clothing,3,56.79,23.77,99.06
+ORD-11340,2023-12-19,Carla Howell,West,Electronics,5,631.93,378.55,1266.9
+ORD-11341,2023-10-23,Susan Frost,East,Clothing,10,148.07,75.71,723.6
+ORD-11342,2023-09-18,James Crawford,North,Office Supplies,7,7.27,3.15,28.84
+ORD-11343,2023-08-05,James Diaz,West,Electronics,8,94.02,54.58,315.52
+ORD-11344,2023-10-28,Brian Bailey,North,Office Supplies,7,38.72,12.2,185.64
+ORD-11345,2023-09-27,Christopher Howard,East,Furniture,6,216.72,147.44,415.68
+ORD-11346,2023-10-17,Christopher Wilkerson PhD,West,Furniture,7,275.03,201.31,516.04
+ORD-11347,2023-03-21,Richard Mcneil,East,Office Supplies,4,28.35,13.87,57.92
+ORD-11348,2023-11-01,Brandon Oneal,East,Office Supplies,1,8.14,3.83,4.31
+ORD-11349,2023-10-31,Antonio Alvarez,East,Clothing,7,75.53,44.07,220.22
+ORD-11350,2023-12-12,Cathy Davis,West,Office Supplies,6,26.61,8.58,108.18
+ORD-11351,2023-12-16,Samuel Cooper,North,Furniture,2,435.27,310.65,249.24
+ORD-11352,2023-11-20,Joseph Preston,North,Furniture,5,400.34,272.5,639.2
+ORD-11353,2023-02-11,Christopher Hull,North,Electronics,9,848.96,533.74,2836.98
+ORD-11354,2023-07-28,Andrea Williams,West,Clothing,10,87.27,45.63,416.4
+ORD-11355,2023-10-07,Lorraine Williams,North,Furniture,9,282.16,221.84,542.88
+ORD-11356,2023-10-01,Jeffrey Noble,South,Clothing,3,33.8,20.15,40.95
+ORD-11357,2023-09-28,Kyle Cruz,East,Furniture,4,129.93,78.87,204.24
+ORD-11358,2023-02-14,Ian Bass,South,Office Supplies,2,28.7,14.2,29.0
+ORD-11359,2023-12-08,Patrick Garner,South,Furniture,1,483.65,293.41,190.24
+ORD-11360,2023-11-27,Mrs. Natalie Smith,West,Furniture,1,29.96,20.57,9.39
+ORD-11361,2023-12-29,Lindsay Davidson,West,Electronics,5,422.94,252.12,854.1
+ORD-11362,2023-12-04,John Thomas,East,Furniture,8,205.08,131.56,588.16
+ORD-11363,2023-04-17,Stephen Hendricks,West,Clothing,2,77.02,37.02,80.0
+ORD-11364,2023-01-11,Sherri Torres,West,Clothing,3,70.39,38.78,94.83
+ORD-11365,2023-11-06,Jacqueline Powell,West,Electronics,8,215.62,149.63,527.92
+ORD-11366,2023-08-03,Eric Nelson,West,Clothing,8,137.55,57.68,638.96
+ORD-11367,2023-10-13,Samuel Jennings,West,Clothing,2,78.32,36.87,82.9
+ORD-11368,2023-03-13,Janice Jimenez,North,Clothing,2,107.39,56.44,101.9
+ORD-11369,2023-11-30,Gary Tyler,North,Furniture,8,327.48,197.93,1036.4
+ORD-11370,2023-09-07,Diana Davis,East,Office Supplies,5,39.13,15.11,120.1
+ORD-11371,2023-09-12,Zachary Garcia,North,Clothing,8,116.1,52.07,512.24
+ORD-11372,2023-03-12,David Harris,North,Electronics,1,730.23,382.46,347.77
+ORD-11373,2023-09-27,Steven Hoffman,North,Clothing,2,94.19,55.89,76.6
+ORD-11374,2023-10-08,Tracey Walker,West,Clothing,4,81.93,38.52,173.64
+ORD-11375,2023-12-29,Erin Stone,East,Office Supplies,10,22.73,9.88,128.5
+ORD-11376,2023-12-05,Gloria Day,North,Clothing,3,27.08,11.55,46.59
+ORD-11377,2023-06-14,Bobby Young,East,Furniture,7,212.18,141.06,497.84
+ORD-11378,2023-02-14,Brandon Rice,East,Office Supplies,4,31.52,12.13,77.56
+ORD-11379,2023-09-15,Michael Pope,West,Electronics,3,495.53,333.94,484.77
+ORD-11380,2023-11-11,Ronnie Saunders,North,Office Supplies,6,27.78,10.96,100.92
+ORD-11381,2023-11-13,Sharon Black,West,Office Supplies,4,17.06,5.54,46.08
+ORD-11382,2023-07-01,Adrienne Torres,South,Furniture,3,34.59,27.12,22.41
+ORD-11383,2023-12-23,Kayla Maldonado,West,Furniture,5,73.01,54.4,93.05
+ORD-11384,2023-10-15,Terry Perry,South,Furniture,1,424.09,332.15,91.94
+ORD-11385,2023-12-22,Susan Keller,East,Electronics,10,840.47,579.57,2609.0
+ORD-11386,2023-12-15,Kellie Thompson,West,Electronics,1,213.43,127.73,85.7
+ORD-11387,2023-01-31,Kerri Foley,East,Office Supplies,1,10.37,4.21,6.16
+ORD-11388,2023-08-26,Michael Miller,West,Electronics,4,882.28,575.47,1227.24
+ORD-11389,2023-01-17,Adrian Fisher,West,Furniture,10,54.37,41.38,129.9
+ORD-11390,2023-07-11,Derek Rocha,North,Electronics,9,773.45,452.58,2887.83
+ORD-11391,2023-05-02,Jennifer Saunders,West,Office Supplies,2,7.03,2.5,9.06
+ORD-11392,2023-10-08,Stephen Costa,East,Clothing,9,82.33,36.59,411.66
+ORD-11393,2023-11-06,Ryan Delgado,North,Office Supplies,7,15.17,7.04,56.91
+ORD-11394,2023-12-05,Randall Rice,West,Clothing,1,109.32,56.67,52.65
+ORD-11395,2023-03-14,Anthony Jones,West,Office Supplies,2,12.61,5.33,14.56
+ORD-11396,2023-12-16,Chloe Navarro,East,Furniture,1,316.48,251.52,64.96
+ORD-11397,2023-12-11,Robin Herrera,North,Furniture,8,90.05,70.18,158.96
+ORD-11398,2023-10-08,Christopher Casey,West,Clothing,5,46.27,18.85,137.1
+ORD-11399,2023-08-01,Kristine Villa,West,Clothing,4,42.06,17.66,97.6
+ORD-11400,2023-10-16,David Beck,West,Furniture,8,51.42,32.02,155.2
+ORD-11401,2023-10-30,Adam Tran,North,Office Supplies,4,29.74,10.8,75.76
+ORD-11402,2023-10-10,Ashley Sandoval,North,Office Supplies,1,35.56,15.68,19.88
+ORD-11403,2023-03-01,Kathy Davis,North,Electronics,1,79.42,45.03,34.39
+ORD-11404,2023-04-07,Alex Warner,East,Clothing,6,58.28,32.91,152.22
+ORD-11405,2023-08-14,Sarah Morgan,North,Electronics,3,297.72,200.84,290.64
+ORD-11406,2023-11-01,Kimberly Phillips,West,Office Supplies,10,40.3,16.88,234.2
+ORD-11407,2023-04-18,Benjamin Cooper,West,Clothing,4,55.04,27.28,111.04
+ORD-11408,2023-08-05,Megan Harris,North,Office Supplies,8,24.3,8.87,123.44
+ORD-11409,2023-09-19,Ryan Powell,North,Electronics,4,892.98,478.32,1658.64
+ORD-11410,2023-12-01,Brandon Shaw,West,Furniture,9,386.11,287.99,883.08
+ORD-11411,2023-03-30,Megan Gilbert,North,Office Supplies,5,14.43,6.26,40.85
+ORD-11412,2023-05-06,Christopher Kelly,West,Clothing,10,32.96,18.51,144.5
+ORD-11413,2023-11-18,Kevin Brown MD,East,Furniture,5,76.83,47.98,144.25
+ORD-11414,2023-03-27,Angela Brown,West,Clothing,9,23.64,10.54,117.9
+ORD-11415,2023-11-29,Taylor Tucker,East,Clothing,5,26.49,14.62,59.35
+ORD-11416,2023-09-23,Karen Davis,East,Furniture,8,135.18,83.29,415.12
+ORD-11417,2023-11-10,Joseph Williams,West,Clothing,8,68.86,41.19,221.36
+ORD-11418,2023-07-18,Steve Mason,East,Electronics,4,852.71,563.37,1157.36
+ORD-11419,2023-01-27,Elizabeth Decker,East,Furniture,9,85.18,55.7,265.32
+ORD-11420,2023-11-01,Anne Torres,West,Electronics,3,236.23,139.76,289.41
+ORD-11421,2023-04-18,Elizabeth Bailey,East,Office Supplies,9,31.89,15.72,145.53
+ORD-11422,2023-05-12,Laura Golden,East,Furniture,7,272.04,211.12,426.44
+ORD-11423,2023-02-18,Troy Bradley,East,Furniture,1,394.44,293.77,100.67
+ORD-11424,2023-12-26,Wanda Williams,South,Electronics,3,702.2,433.14,807.18
+ORD-11425,2023-07-31,Mary Kelley,East,Clothing,3,145.61,70.02,226.77
+ORD-11426,2023-02-19,Tiffany Andrews,North,Electronics,4,745.59,432.85,1250.96
+ORD-11427,2023-10-14,Kurt Higgins,North,Electronics,1,616.19,364.04,252.15
+ORD-11428,2023-01-24,Jose Hartman,North,Clothing,6,48.73,28.92,118.86
+ORD-11429,2023-06-06,Lisa Bowers,North,Office Supplies,1,45.26,14.51,30.75
+ORD-11430,2023-02-27,Karen Castillo,East,Furniture,3,152.14,98.77,160.11
+ORD-11431,2023-11-29,Nicole Walton,West,Office Supplies,7,42.33,17.24,175.63
+ORD-11432,2023-05-07,Joshua Waters,South,Office Supplies,3,6.79,2.84,11.85
+ORD-11433,2023-01-11,Patrick Owen,North,Office Supplies,9,29.73,11.51,163.98
+ORD-11434,2023-01-13,Daniel Hartman,North,Office Supplies,5,45.07,15.81,146.3
+ORD-11435,2023-10-25,Larry Franco,West,Electronics,3,604.88,323.68,843.6
+ORD-11436,2023-12-18,Kimberly Ruiz,East,Furniture,6,295.05,208.01,522.24
+ORD-11437,2023-12-20,Rachel Anderson,West,Electronics,4,797.32,466.35,1323.88
+ORD-11438,2023-04-29,Cindy Kennedy,North,Furniture,7,29.7,23.12,46.06
+ORD-11439,2023-12-01,David Collier,East,Furniture,8,85.44,55.11,242.64
+ORD-11440,2023-07-30,Erica Lee,North,Electronics,5,261.16,176.39,423.85
+ORD-11441,2023-10-24,Tamara Wilkins,North,Office Supplies,3,25.0,11.54,40.38
+ORD-11442,2023-02-02,Brandi Brown,North,Electronics,7,62.26,42.33,139.51
+ORD-11443,2023-12-27,Jon Gill,West,Clothing,9,74.78,40.19,311.31
+ORD-11444,2023-11-05,Jeanette Dawson,West,Electronics,5,114.02,62.67,256.75
+ORD-11445,2023-04-11,Jillian Stewart,East,Clothing,5,106.07,61.43,223.2
+ORD-11446,2023-10-01,Ryan Smith,West,Clothing,8,37.26,18.62,149.12
+ORD-11447,2023-10-06,Brenda Porter,North,Electronics,7,138.3,75.36,440.58
+ORD-11448,2023-01-03,Jonathan Cook,South,Electronics,3,997.94,532.35,1396.77
+ORD-11449,2023-08-13,Kenneth Smith,West,Clothing,9,62.27,36.67,230.4
+ORD-11450,2023-07-06,Karen Lloyd,North,Furniture,3,44.08,29.89,42.57
+ORD-11451,2023-09-22,Charles Rose,West,Furniture,1,331.88,256.94,74.94
+ORD-11452,2023-02-21,Michelle Graves,East,Furniture,1,146.84,100.8,46.04
+ORD-11453,2023-02-17,John Potter,East,Furniture,8,334.47,202.94,1052.24
+ORD-11454,2023-11-20,Phillip Greene,East,Office Supplies,1,7.67,3.07,4.6
+ORD-11455,2023-10-23,Anthony Terry,South,Furniture,3,144.46,98.64,137.46
+ORD-11456,2023-05-20,Todd Hendrix,South,Electronics,2,356.49,200.05,312.88
+ORD-11457,2023-08-29,Victoria Stout,West,Furniture,8,378.24,288.76,715.84
+ORD-11458,2023-10-09,Karen Sanchez,West,Electronics,1,897.47,577.93,319.54
+ORD-11459,2023-04-14,Sarah Edwards,North,Office Supplies,10,24.28,9.81,144.7
+ORD-11460,2023-04-13,Charles Rasmussen,East,Clothing,6,147.95,75.73,433.32
+ORD-11461,2023-12-24,Susan Beasley,East,Office Supplies,10,31.85,12.88,189.7
+ORD-11462,2023-11-16,David Martinez,West,Office Supplies,9,49.89,19.62,272.43
+ORD-11463,2023-12-26,Cody Barajas,East,Office Supplies,2,48.71,22.32,52.78
+ORD-11464,2023-01-18,William Scott,West,Clothing,6,66.04,31.24,208.8
+ORD-11465,2023-07-19,Alexander Newman,North,Electronics,7,207.52,124.08,584.08
+ORD-11466,2023-06-21,Chad Fry,West,Clothing,10,69.29,29.98,393.1
+ORD-11467,2023-03-14,Betty Williams,West,Office Supplies,1,12.95,5.0,7.95
+ORD-11468,2023-11-05,Joseph Hartman,North,Clothing,5,52.85,27.94,124.55
+ORD-11469,2023-05-09,Carlos Martinez,West,Furniture,4,439.04,325.21,455.32
+ORD-11470,2023-07-28,Stephanie Baker,East,Clothing,6,143.75,68.55,451.2
+ORD-11471,2023-10-19,Diana Bennett,West,Electronics,6,291.33,148.87,854.76
+ORD-11472,2023-12-11,Alvin Wilson,South,Clothing,2,33.9,18.87,30.06
+ORD-11473,2023-07-28,Jonathan Salinas,West,Clothing,1,82.1,46.94,35.16
+ORD-11474,2023-03-10,Cassandra Nixon,South,Office Supplies,2,31.13,9.97,42.32
+ORD-11475,2023-03-04,Beth Ortiz,West,Clothing,6,27.21,15.75,68.76
+ORD-11476,2023-09-09,Paige Little,North,Office Supplies,4,12.94,5.04,31.6
+ORD-11477,2023-02-15,Angela Lee,North,Clothing,7,54.59,28.92,179.69
+ORD-11478,2023-06-13,Christopher Rose,West,Clothing,9,123.42,66.57,511.65
+ORD-11479,2023-03-28,Kimberly Newman,North,Clothing,10,108.03,46.14,618.9
+ORD-11480,2023-03-13,Gloria Maldonado,East,Electronics,3,272.71,175.39,291.96
+ORD-11481,2023-12-06,Gregory Johnson,West,Electronics,9,569.93,341.43,2056.5
+ORD-11482,2023-05-17,Sandra Ford,East,Furniture,3,48.13,36.45,35.04
+ORD-11483,2023-01-16,Lisa Weiss,East,Clothing,3,47.81,20.54,81.81
+ORD-11484,2023-06-07,Chloe Torres,West,Furniture,6,289.53,176.96,675.42
+ORD-11485,2023-06-03,Christian Cross,West,Electronics,3,641.3,348.71,877.77
+ORD-11486,2023-04-30,Cynthia Zimmerman,North,Electronics,10,111.16,73.71,374.5
+ORD-11487,2023-03-28,Ashley Elliott,East,Electronics,9,724.22,368.86,3198.24
+ORD-11488,2023-10-29,James Ortiz,West,Clothing,5,72.97,31.96,205.05
+ORD-11489,2023-12-18,Brittany Hutchinson,North,Electronics,1,395.43,263.21,132.22
+ORD-11490,2023-11-04,Mary Carter,West,Clothing,10,36.62,17.84,187.8
+ORD-11491,2023-12-22,Jonathan Anderson,North,Office Supplies,1,22.63,10.97,11.66
+ORD-11492,2023-08-07,Katherine Holt,East,Electronics,6,650.81,343.26,1845.3
+ORD-11493,2023-02-02,Steven Smith,West,Clothing,10,30.94,14.15,167.9
+ORD-11494,2023-04-07,Christopher Rose,North,Furniture,9,229.96,144.83,766.17
+ORD-11495,2023-01-18,Kathy Grant,West,Furniture,8,159.42,115.87,348.4
+ORD-11496,2023-05-12,Eileen Jenkins,West,Electronics,4,846.81,550.01,1187.2
+ORD-11497,2023-10-12,Paige Conway,West,Furniture,3,279.22,209.5,209.16
+ORD-11498,2023-09-23,Nicole Young,West,Office Supplies,4,37.02,17.05,79.88
+ORD-11499,2023-12-21,Dana Barber,East,Clothing,6,29.39,11.87,105.12
+ORD-11500,2023-02-11,Christopher Taylor,West,Furniture,3,126.71,78.07,145.92
+ORD-11501,2023-11-03,Antonio Burns,East,Clothing,8,25.05,12.95,96.8
+ORD-11502,2023-10-15,Tracy Patterson,East,Office Supplies,8,28.77,9.61,153.28
+ORD-11503,2023-07-28,Mr. Steven Jacobs,North,Electronics,9,582.58,381.0,1814.22
+ORD-11504,2023-09-14,Joshua Andrews,West,Clothing,9,92.32,46.68,410.76
+ORD-11505,2023-11-22,Andrew Romero,South,Office Supplies,1,46.36,20.85,25.51
+ORD-11506,2023-01-09,Jessica Harris,East,Electronics,9,278.59,162.58,1044.09
+ORD-11507,2023-08-07,Jessica Bowers,East,Office Supplies,1,32.75,10.84,21.91
+ORD-11508,2023-10-22,Melissa White,East,Furniture,8,370.56,280.17,723.12
+ORD-11509,2023-07-05,Becky Simmons,West,Electronics,10,661.16,424.28,2368.8
+ORD-11510,2023-12-17,Alan Pruitt,North,Office Supplies,4,14.96,4.86,40.4
+ORD-11511,2023-09-28,Sue Colon,East,Electronics,6,692.22,362.57,1977.9
+ORD-11512,2023-11-24,Robert Watkins,North,Furniture,6,421.82,329.77,552.3
+ORD-11513,2023-10-16,Becky Bowers,North,Clothing,7,68.39,40.08,198.17
+ORD-11514,2023-11-14,Brittany Owens,East,Electronics,2,471.03,263.71,414.64
+ORD-11515,2023-07-07,Erica Terry,East,Office Supplies,9,48.6,23.95,221.85
+ORD-11516,2023-01-23,Lacey Anderson,East,Furniture,10,102.37,67.91,344.6
+ORD-11517,2023-08-17,Kimberly Reid,North,Electronics,2,858.44,593.51,529.86
+ORD-11518,2023-07-18,Perry Acevedo,North,Electronics,1,352.06,240.65,111.41
+ORD-11519,2023-11-03,Richard Conner,North,Furniture,6,237.26,166.37,425.34
+ORD-11520,2023-11-18,Suzanne Larsen,West,Clothing,3,145.98,80.7,195.84
+ORD-11521,2023-11-01,Alexander Mendoza,West,Furniture,8,475.39,298.83,1412.48
+ORD-11522,2023-09-22,Ms. Tina Shah DVM,East,Electronics,8,961.93,585.0,3015.44
+ORD-11523,2023-10-12,Jennifer Santiago,East,Office Supplies,9,36.11,11.64,220.23
+ORD-11524,2023-05-20,Laura Sanchez,West,Clothing,8,64.8,29.71,280.72
+ORD-11525,2023-01-14,Tara Cherry,East,Clothing,10,34.16,19.19,149.7
+ORD-11526,2023-03-28,Samantha Wilson,East,Office Supplies,8,40.09,19.24,166.8
+ORD-11527,2023-10-04,Brittany Davis,West,Office Supplies,1,22.75,10.21,12.54
+ORD-11528,2023-12-04,Morgan Davis,South,Furniture,1,183.74,118.2,65.54
+ORD-11529,2023-05-10,Paul Jones,East,Furniture,10,177.67,108.49,691.8
+ORD-11530,2023-11-25,Joshua West,North,Electronics,1,858.89,526.0,332.89
+ORD-11531,2023-03-15,Bryan Diaz,West,Electronics,7,990.44,622.72,2574.04
+ORD-11532,2023-05-26,Michael White,East,Electronics,7,896.08,520.28,2630.6
+ORD-11533,2023-08-04,Michael Avila,West,Clothing,6,92.57,37.63,329.64
+ORD-11534,2023-02-28,Scott Reid,West,Electronics,2,142.89,98.82,88.14
+ORD-11535,2023-12-21,Stefanie Davis,East,Office Supplies,8,28.59,11.31,138.24
+ORD-11536,2023-10-02,Amy Peterson,South,Office Supplies,2,35.12,16.41,37.42
+ORD-11537,2023-02-11,Wendy Brown,North,Furniture,4,441.99,284.3,630.76
+ORD-11538,2023-07-30,Tammy Murphy,North,Furniture,9,496.04,299.63,1767.69
+ORD-11539,2023-08-27,Tamara Robinson,West,Clothing,10,21.14,12.07,90.7
+ORD-11540,2023-06-08,Katherine Burgess,East,Clothing,1,131.82,64.05,67.77
+ORD-11541,2023-11-29,Tyler Berry,West,Furniture,9,439.16,309.82,1164.06
+ORD-11542,2023-02-23,Jessica Gomez,South,Electronics,3,127.15,67.31,179.52
+ORD-11543,2023-07-02,Matthew Ortega,East,Office Supplies,4,17.25,6.23,44.08
+ORD-11544,2023-05-10,Tonya Morales,South,Furniture,1,232.44,184.9,47.54
+ORD-11545,2023-02-15,Brandon Warren,East,Clothing,7,73.91,37.48,255.01
+ORD-11546,2023-10-06,Megan Torres,North,Office Supplies,3,48.87,21.45,82.26
+ORD-11547,2023-07-18,Terri Lewis,West,Furniture,2,375.43,227.17,296.52
+ORD-11548,2023-06-08,William Castro,East,Office Supplies,4,13.04,6.4,26.56
+ORD-11549,2023-12-02,Seth Vega,East,Furniture,3,191.03,149.17,125.58
+ORD-11550,2023-10-17,Timothy Sherman,West,Office Supplies,6,39.97,16.37,141.6
+ORD-11551,2023-06-27,Jane Fox,West,Clothing,3,54.99,32.85,66.42
+ORD-11552,2023-12-31,Sharon Griffith,South,Electronics,3,405.53,210.74,584.37
+ORD-11553,2023-02-26,Aaron Jackson,West,Clothing,7,133.61,60.3,513.17
+ORD-11554,2023-10-07,Amy Barnes,East,Electronics,6,639.15,369.37,1618.68
+ORD-11555,2023-10-10,Jonathan Yang,North,Furniture,2,331.22,260.17,142.1
+ORD-11556,2023-08-03,Christopher Brown,East,Electronics,4,624.83,372.38,1009.8
+ORD-11557,2023-10-02,Shelly Scott,South,Furniture,2,27.4,17.57,19.66
+ORD-11558,2023-09-20,Shawna Mcknight,East,Clothing,9,99.23,42.22,513.09
+ORD-11559,2023-04-04,Aaron Casey,East,Electronics,8,452.43,315.24,1097.52
+ORD-11560,2023-05-11,Jason Wade,North,Electronics,8,897.28,518.5,3030.24
+ORD-11561,2023-04-13,Darlene Aguilar,East,Office Supplies,5,15.31,7.26,40.25
+ORD-11562,2023-05-26,Gerald Sanchez,West,Furniture,5,462.06,309.71,761.75
+ORD-11563,2023-06-01,Samuel Hudson,South,Office Supplies,1,16.7,6.46,10.24
+ORD-11564,2023-11-03,Deborah Mccoy,North,Furniture,10,37.59,23.18,144.1
+ORD-11565,2023-06-03,Jesse Lara,South,Clothing,2,48.32,25.6,45.44
+ORD-11566,2023-12-15,Jose Miller,South,Clothing,3,100.81,40.8,180.03
+ORD-11567,2023-01-07,Peggy Smith,South,Electronics,3,153.17,82.85,210.96
+ORD-11568,2023-09-02,David Moran,West,Electronics,10,363.77,185.34,1784.3
+ORD-11569,2023-10-22,Julia Cooper,North,Furniture,9,395.88,302.86,837.18
+ORD-11570,2023-09-03,Jaime Lewis,West,Clothing,6,138.48,63.39,450.54
+ORD-11571,2023-10-01,Jeffrey Wood,East,Electronics,1,362.97,206.22,156.75
+ORD-11572,2023-08-29,Timothy Scott,North,Furniture,7,477.77,310.21,1172.92
+ORD-11573,2023-12-24,Jeffery Harris,West,Electronics,6,728.06,408.72,1916.04
+ORD-11574,2023-09-25,Elizabeth Peterson,West,Electronics,9,661.43,422.57,2149.74
+ORD-11575,2023-05-15,Natalie Bennett,North,Furniture,5,38.45,27.13,56.6
+ORD-11576,2023-02-12,Cory Mitchell,North,Furniture,5,81.45,63.44,90.05
+ORD-11577,2023-12-01,Cassandra Estrada,North,Electronics,10,541.57,285.71,2558.6
+ORD-11578,2023-08-10,Tyler Bautista,North,Furniture,7,417.79,319.46,688.31
+ORD-11579,2023-09-24,Andrea Brown,East,Office Supplies,2,31.25,10.1,42.3
+ORD-11580,2023-06-22,Amy Baker,East,Furniture,7,196.57,125.32,498.75
+ORD-11581,2023-06-29,Brian May,West,Furniture,3,213.64,166.29,142.05
+ORD-11582,2023-01-23,Richard Nicholson,North,Electronics,1,361.2,252.67,108.53
+ORD-11583,2023-10-11,Mark Ramirez,North,Clothing,4,25.02,12.65,49.48
+ORD-11584,2023-01-25,Maria Berry,West,Electronics,2,247.37,143.97,206.8
+ORD-11585,2023-12-12,Michael Harris,West,Electronics,8,289.11,176.58,900.24
+ORD-11586,2023-08-01,Joseph Browning,North,Furniture,5,422.51,332.44,450.35
+ORD-11587,2023-11-09,Sierra Lindsey,East,Office Supplies,9,16.02,4.86,100.44
+ORD-11588,2023-09-28,Roger Sloan,West,Clothing,6,77.08,43.1,203.88
+ORD-11589,2023-12-06,Carlos Walker,North,Clothing,1,77.37,37.25,40.12
+ORD-11590,2023-04-30,Carolyn Duke,South,Electronics,1,622.59,431.58,191.01
+ORD-11591,2023-01-31,Eric Taylor,East,Furniture,9,339.55,242.89,869.94
+ORD-11592,2023-12-05,Luke Austin,North,Furniture,9,439.96,290.49,1345.23
+ORD-11593,2023-12-14,Daniel Lloyd,East,Electronics,10,829.98,525.83,3041.5
+ORD-11594,2023-11-01,Dean Phillips,West,Clothing,7,120.73,50.15,494.06
+ORD-11595,2023-10-12,Luke Nguyen,North,Office Supplies,4,16.82,5.82,44.0
+ORD-11596,2023-07-09,Valerie Reid,North,Electronics,8,113.57,60.06,428.08
+ORD-11597,2023-12-21,Amanda Estrada,North,Office Supplies,9,15.51,4.93,95.22
+ORD-11598,2023-06-06,Lisa Johnson,South,Electronics,1,501.11,297.7,203.41
+ORD-11599,2023-04-06,Bobby Anderson,West,Furniture,7,341.33,227.17,799.12
+ORD-11600,2023-11-17,Kimberly Cox,East,Office Supplies,8,46.47,19.55,215.36
+ORD-11601,2023-12-13,Holly Herman,South,Electronics,3,583.68,405.37,534.93
+ORD-11602,2023-07-28,David Harris,East,Clothing,5,111.01,52.01,295.0
+ORD-11603,2023-11-23,Rhonda Wilkerson,West,Clothing,7,98.33,47.5,355.81
+ORD-11604,2023-02-02,Dennis Ruiz,North,Furniture,5,209.36,162.48,234.4
+ORD-11605,2023-11-27,Richard Hunt,East,Furniture,4,252.54,176.44,304.4
+ORD-11606,2023-10-14,Jacqueline Lee,West,Office Supplies,3,33.96,13.21,62.25
+ORD-11607,2023-03-11,Thomas Perez,West,Clothing,6,26.62,11.67,89.7
+ORD-11608,2023-10-01,Julia Austin,East,Electronics,10,831.22,521.94,3092.8
+ORD-11609,2023-01-09,Kelly Lawrence,West,Furniture,9,331.1,215.63,1039.23
+ORD-11610,2023-06-07,Elizabeth Snyder,East,Clothing,3,147.84,76.7,213.42
+ORD-11611,2023-11-30,Jennifer Jones,East,Clothing,3,145.81,80.32,196.47
+ORD-11612,2023-03-21,Chase Taylor,West,Clothing,1,31.87,12.88,18.99
+ORD-11613,2023-05-03,Julie Smith,West,Electronics,10,70.69,45.19,255.0
+ORD-11614,2023-04-21,David Brown,West,Office Supplies,5,37.41,11.44,129.85
+ORD-11615,2023-09-11,Ms. Lori Duncan,West,Furniture,4,258.5,190.57,271.72
+ORD-11616,2023-07-28,Mike Dougherty,North,Clothing,5,31.17,17.89,66.4
+ORD-11617,2023-11-02,Monica Bell,South,Furniture,1,242.23,160.56,81.67
+ORD-11618,2023-12-28,Melissa Lawrence,East,Clothing,10,90.82,48.82,420.0
+ORD-11619,2023-11-01,Steven Martinez,North,Electronics,4,385.61,243.78,567.32
+ORD-11620,2023-12-28,Sara Young,South,Office Supplies,2,9.35,4.27,10.16
+ORD-11621,2023-11-04,Matthew Walker,East,Office Supplies,9,37.71,14.66,207.45
+ORD-11622,2023-08-04,Denise Wilson,North,Clothing,5,32.18,14.79,86.95
+ORD-11623,2023-06-08,Russell Delacruz,East,Office Supplies,4,45.61,17.36,113.0
+ORD-11624,2023-10-14,Mr. Steven Foster MD,North,Furniture,3,329.96,252.49,232.41
+ORD-11625,2023-07-10,Monica Martin,South,Furniture,3,115.44,69.96,136.44
+ORD-11626,2023-12-07,Justin Long,North,Furniture,2,286.81,204.23,165.16
+ORD-11627,2023-12-10,Stephen Hopkins,North,Electronics,5,423.53,215.97,1037.8
+ORD-11628,2023-05-03,Rebecca Horne,West,Electronics,8,308.59,184.78,990.48
+ORD-11629,2023-06-18,Justin Jenkins,East,Electronics,1,260.69,142.59,118.1
+ORD-11630,2023-03-21,Michael Hodges,North,Clothing,3,86.46,49.5,110.88
+ORD-11631,2023-07-13,Danielle Wade,North,Clothing,3,46.46,23.59,68.61
+ORD-11632,2023-08-26,Dr. Terry Goodman,West,Clothing,1,34.55,14.4,20.15
+ORD-11633,2023-09-29,Mackenzie Dunn,North,Furniture,1,399.37,310.47,88.9
+ORD-11634,2023-11-12,Vincent Washington,East,Furniture,10,312.55,239.21,733.4
+ORD-11635,2023-01-05,Antonio Peterson,East,Furniture,7,181.43,112.37,483.42
+ORD-11636,2023-11-19,Tina Johnson,West,Electronics,9,227.5,139.92,788.22
+ORD-11637,2023-12-11,Hayden Watson,West,Furniture,8,312.7,234.81,623.12
+ORD-11638,2023-10-26,Jonathan Hardy,East,Electronics,9,717.19,387.26,2969.37
+ORD-11639,2023-07-05,Donna Rocha,North,Office Supplies,7,40.78,12.27,199.57
+ORD-11640,2023-06-06,Jeffrey Graham,West,Clothing,9,118.33,54.42,575.19
+ORD-11641,2023-05-02,Audrey Williams,North,Office Supplies,2,27.83,13.75,28.16
+ORD-11642,2023-04-07,Paul Jones,West,Office Supplies,5,48.26,22.32,129.7
+ORD-11643,2023-12-12,Cassie Cantu,North,Furniture,3,51.5,32.78,56.16
+ORD-11644,2023-10-30,Daniel Ford,West,Clothing,3,30.68,15.11,46.71
+ORD-11645,2023-11-03,Brandon Mcmahon,West,Furniture,6,189.82,121.96,407.16
+ORD-11646,2023-09-25,Wesley Branch,North,Furniture,4,436.54,294.61,567.72
+ORD-11647,2023-04-07,Martha Byrd,East,Clothing,5,37.93,22.73,76.0
+ORD-11648,2023-10-10,Michael Anderson,West,Furniture,5,178.3,112.43,329.35
+ORD-11649,2023-04-15,Andrew Wilson,East,Furniture,4,131.83,97.16,138.68
+ORD-11650,2023-11-29,John West,West,Electronics,7,357.77,228.3,906.29
+ORD-11651,2023-01-09,Thomas Mills,North,Clothing,6,119.49,64.55,329.64
+ORD-11652,2023-12-22,Heather Williams,North,Clothing,2,88.41,47.74,81.34
+ORD-11653,2023-10-16,Gary Daniel,West,Electronics,7,382.34,205.79,1235.85
+ORD-11654,2023-11-12,Gerald Howell,North,Electronics,2,845.75,538.64,614.22
+ORD-11655,2023-10-30,Gabriel Cantu,North,Electronics,1,594.63,406.84,187.79
+ORD-11656,2023-02-06,Joel Armstrong,West,Furniture,7,482.73,381.94,705.53
+ORD-11657,2023-11-10,Ryan Hernandez,South,Electronics,3,413.81,274.23,418.74
+ORD-11658,2023-11-11,Joseph Boone,North,Office Supplies,8,22.89,10.03,102.88
+ORD-11659,2023-11-28,Paul Sutton,North,Office Supplies,9,33.92,10.45,211.23
+ORD-11660,2023-04-21,Eric Fowler,East,Furniture,8,495.34,306.76,1508.64
+ORD-11661,2023-09-23,John Carr PhD,West,Office Supplies,2,14.84,7.36,14.96
+ORD-11662,2023-07-17,William Watkins,West,Clothing,8,138.79,65.26,588.24
+ORD-11663,2023-01-22,Richard Daugherty,East,Furniture,7,350.28,259.12,638.12
+ORD-11664,2023-03-10,Noah Moore,East,Office Supplies,8,26.41,10.99,123.36
+ORD-11665,2023-06-10,Timothy Delacruz,East,Electronics,1,965.14,574.7,390.44
+ORD-11666,2023-11-19,Jessica Smith,East,Office Supplies,6,29.02,8.75,121.62
+ORD-11667,2023-07-31,Stephen Solomon,East,Office Supplies,1,29.31,9.27,20.04
+ORD-11668,2023-02-01,Mr. Tony Watson,North,Furniture,4,246.07,171.39,298.72
+ORD-11669,2023-03-20,Brian Ryan,West,Clothing,8,88.55,39.79,390.08
+ORD-11670,2023-05-02,Joseph Chambers,South,Electronics,3,777.83,493.53,852.9
+ORD-11671,2023-09-24,Nicholas Larson,North,Clothing,9,50.88,23.64,245.16
+ORD-11672,2023-08-26,Lisa Torres,South,Clothing,1,48.54,26.58,21.96
+ORD-11673,2023-10-04,Theresa Norman,South,Office Supplies,2,20.46,7.65,25.62
+ORD-11674,2023-07-01,Eric James,East,Electronics,7,663.0,421.18,1692.74
+ORD-11675,2023-08-30,Tyler Guzman,North,Furniture,6,368.62,257.49,666.78
+ORD-11676,2023-07-02,Mrs. Ashley Kirby,East,Office Supplies,9,39.35,13.14,235.89
+ORD-11677,2023-09-26,Jessica Lewis,West,Clothing,6,30.8,15.95,89.1
+ORD-11678,2023-10-12,Steve Bishop,East,Office Supplies,3,35.04,17.52,52.56
+ORD-11679,2023-06-20,Daniel Michael,West,Office Supplies,5,13.69,6.66,35.15
+ORD-11680,2023-09-06,Jason Torres,North,Office Supplies,8,29.86,10.63,153.84
+ORD-11681,2023-10-27,Kyle West,East,Furniture,3,422.3,267.22,465.24
+ORD-11682,2023-10-27,Katherine Burch,East,Office Supplies,3,21.19,6.49,44.1
+ORD-11683,2023-02-28,Jonathon Robbins,West,Electronics,8,691.58,397.71,2350.96
+ORD-11684,2023-08-07,Andre Reynolds DDS,West,Furniture,1,386.57,306.31,80.26
+ORD-11685,2023-03-07,Anthony Hicks,East,Clothing,3,27.78,11.65,48.39
+ORD-11686,2023-03-08,Kevin Day,East,Electronics,6,751.81,392.58,2155.38
+ORD-11687,2023-05-20,James Smith,East,Electronics,9,518.56,259.93,2327.67
+ORD-11688,2023-01-10,Alexander Huber,West,Electronics,10,975.69,563.01,4126.8
+ORD-11689,2023-01-19,Jason Bush,North,Electronics,5,903.73,622.74,1404.95
+ORD-11690,2023-09-08,Darren Smith,East,Office Supplies,1,20.55,7.82,12.73
+ORD-11691,2023-09-10,Bruce Jackson,North,Furniture,6,223.71,150.12,441.54
+ORD-11692,2023-11-23,Laura Stephens,South,Clothing,3,17.84,7.6,30.72
+ORD-11693,2023-12-19,Andrea Johnson,North,Furniture,7,476.25,355.22,847.21
+ORD-11694,2023-11-12,Morgan Barnett,North,Office Supplies,7,21.4,7.99,93.87
+ORD-11695,2023-02-11,Brandon Williams,North,Electronics,4,486.89,248.85,952.16
+ORD-11696,2023-10-31,Richard Wagner,West,Furniture,3,480.38,293.01,562.11
+ORD-11697,2023-11-30,Emily Stafford,North,Office Supplies,4,10.31,5.15,20.64
+ORD-11698,2023-09-11,Vanessa Kelly,West,Office Supplies,5,42.08,14.23,139.25
+ORD-11699,2023-03-27,Stacie Warren,South,Electronics,2,300.04,207.59,184.9
+ORD-11700,2023-10-09,Steven Garcia,North,Clothing,4,68.06,27.64,161.68
+ORD-11701,2023-10-23,Matthew Knox,South,Clothing,3,97.94,47.67,150.81
+ORD-11702,2023-11-25,Brian Lewis,East,Clothing,6,82.77,42.27,243.0
+ORD-11703,2023-11-02,Tara Price,North,Furniture,4,206.33,164.32,168.04
+ORD-11704,2023-05-11,Jeremy Hodges,West,Office Supplies,7,24.66,7.8,118.02
+ORD-11705,2023-04-28,Nina Bailey,West,Electronics,8,739.62,514.47,1801.2
+ORD-11706,2023-11-11,James Lee,North,Clothing,5,84.29,42.88,207.05
+ORD-11707,2023-04-22,Richard Mcdowell,North,Office Supplies,2,32.78,15.57,34.42
+ORD-11708,2023-11-03,Rachel Mendez,East,Electronics,3,320.17,192.24,383.79
+ORD-11709,2023-04-24,Bryan Williams,North,Clothing,10,122.29,66.33,559.6
+ORD-11710,2023-10-25,Sarah Randall,West,Electronics,7,594.59,338.31,1793.96
+ORD-11711,2023-01-24,Amy Klein,East,Furniture,9,481.36,348.91,1192.05
+ORD-11712,2023-03-13,Melanie Massey,North,Electronics,4,276.22,139.99,544.92
+ORD-11713,2023-11-01,Tonya Johnson,West,Clothing,3,117.28,52.85,193.29
+ORD-11714,2023-12-19,David Cook,North,Clothing,9,44.17,18.21,233.64
+ORD-11715,2023-10-09,Gina Cook,West,Electronics,3,595.15,329.52,796.89
+ORD-11716,2023-11-12,Erik Golden,East,Clothing,6,44.26,21.5,136.56
+ORD-11717,2023-10-28,Brittany Blackwell,North,Furniture,8,338.38,247.89,723.92
+ORD-11718,2023-06-27,Alexis Wilson,East,Furniture,8,71.73,51.45,162.24
+ORD-11719,2023-12-28,Robert Johnson,North,Clothing,8,61.89,32.22,237.36
+ORD-11720,2023-11-02,Carlos Mathis,East,Electronics,7,387.09,224.77,1136.24
+ORD-11721,2023-10-19,John Perry,West,Clothing,3,106.51,50.79,167.16
+ORD-11722,2023-12-15,Jamie Roy,East,Furniture,3,115.22,83.16,96.18
+ORD-11723,2023-09-11,Joseph Cline,East,Furniture,4,272.1,165.11,427.96
+ORD-11724,2023-12-16,James Ramirez,North,Clothing,10,112.64,49.15,634.9
+ORD-11725,2023-02-28,John Chapman,North,Clothing,3,73.53,39.47,102.18
+ORD-11726,2023-08-18,Alyssa Barr,West,Furniture,10,96.49,70.52,259.7
+ORD-11727,2023-10-03,Chelsea Clarke,East,Furniture,3,348.51,243.99,313.56
+ORD-11728,2023-06-27,Jennifer Delgado DDS,North,Clothing,7,122.75,73.12,347.41
+ORD-11729,2023-12-21,Elizabeth Patterson,North,Electronics,8,445.92,283.36,1300.48
+ORD-11730,2023-10-01,Gregory Clarke,West,Furniture,7,293.65,191.21,717.08
+ORD-11731,2023-11-24,Kathleen Woods,East,Office Supplies,3,16.64,6.44,30.6
+ORD-11732,2023-04-06,Eric Cobb,North,Clothing,4,20.16,9.84,41.28
+ORD-11733,2023-10-12,Jennifer Schultz,West,Office Supplies,6,35.05,15.01,120.24
+ORD-11734,2023-08-09,Stephanie Owens,West,Clothing,4,86.9,42.12,179.12
+ORD-11735,2023-11-28,Vincent Wood,North,Electronics,6,780.68,394.12,2319.36
+ORD-11736,2023-08-05,Cindy Joseph,West,Furniture,9,293.92,202.52,822.6
+ORD-11737,2023-10-11,Wendy Harper,North,Electronics,7,472.0,255.14,1518.02
+ORD-11738,2023-11-07,Allison Rasmussen,North,Furniture,9,240.88,187.62,479.34
+ORD-11739,2023-10-03,Phillip Wiggins,South,Office Supplies,3,26.73,12.49,42.72
+ORD-11740,2023-03-16,Jennifer Nelson,East,Office Supplies,7,42.47,20.52,153.65
+ORD-11741,2023-11-23,Kimberly Coleman,West,Furniture,5,136.84,94.92,209.6
+ORD-11742,2023-03-01,Joshua Barker,East,Furniture,2,400.21,296.71,207.0
+ORD-11743,2023-02-26,Karen Snyder,South,Office Supplies,1,36.18,16.62,19.56
+ORD-11744,2023-08-17,Kenneth Jordan,West,Clothing,5,114.19,68.17,230.1
+ORD-11745,2023-03-13,Justin Johnson,North,Furniture,7,455.06,348.77,744.03
+ORD-11746,2023-11-13,Jamie Flowers,West,Office Supplies,9,17.93,6.55,102.42
+ORD-11747,2023-12-08,Jerry Ingram,North,Electronics,4,153.45,96.45,228.0
+ORD-11748,2023-10-03,Michael Fritz,North,Clothing,6,25.99,15.49,63.0
+ORD-11749,2023-11-08,Mark Myers,East,Electronics,3,830.24,491.29,1016.85
+ORD-11750,2023-07-12,Rebecca Mitchell,East,Furniture,10,28.26,17.99,102.7
+ORD-11751,2023-05-06,James Rodriguez,West,Clothing,2,112.32,45.38,133.88
+ORD-11752,2023-10-28,Samuel Lee,East,Furniture,1,207.73,138.33,69.4
+ORD-11753,2023-05-18,James Kelley,North,Electronics,5,476.65,294.08,912.85
+ORD-11754,2023-12-16,James Kent,North,Office Supplies,7,33.18,16.46,117.04
+ORD-11755,2023-11-01,Mark Walters,North,Electronics,9,601.49,365.47,2124.18
+ORD-11756,2023-10-07,Phillip Cruz,West,Furniture,4,269.29,179.15,360.56
+ORD-11757,2023-06-21,Tony Miller,East,Office Supplies,9,5.55,2.51,27.36
+ORD-11758,2023-04-30,Angela Wilson,East,Office Supplies,1,44.29,17.13,27.16
+ORD-11759,2023-09-03,Stacie Khan,East,Office Supplies,5,39.15,12.12,135.15
+ORD-11760,2023-08-14,Angela Baldwin,East,Furniture,1,419.14,324.71,94.43
+ORD-11761,2023-11-02,Michael Rodriguez,East,Clothing,7,87.69,46.89,285.6
+ORD-11762,2023-10-13,Jackie Cantu,East,Electronics,8,666.51,405.46,2088.4
+ORD-11763,2023-12-11,Crystal Thompson,North,Furniture,10,345.41,269.92,754.9
+ORD-11764,2023-12-14,Lisa Horton,East,Clothing,3,115.65,46.9,206.25
+ORD-11765,2023-09-08,Wayne Ross,West,Furniture,6,308.16,246.06,372.6
+ORD-11766,2023-02-13,Paul Webster,East,Clothing,10,30.91,15.48,154.3
+ORD-11767,2023-07-28,Heather Lopez,South,Office Supplies,3,35.9,10.81,75.27
+ORD-11768,2023-11-25,Christie Singleton,East,Furniture,9,495.0,312.16,1645.56
+ORD-11769,2023-11-11,Robert Bryant,West,Electronics,6,464.71,268.87,1175.04
+ORD-11770,2023-12-08,Sandra Hill,West,Furniture,3,185.21,141.21,132.0
+ORD-11771,2023-11-18,Paul Griffin,North,Electronics,2,786.92,409.74,754.36
+ORD-11772,2023-04-04,Roger Guerrero,North,Electronics,7,650.17,438.91,1478.82
+ORD-11773,2023-11-21,Allison Fowler,East,Office Supplies,5,21.6,6.55,75.25
+ORD-11774,2023-07-22,Richard Mason,North,Furniture,9,115.19,91.03,217.44
+ORD-11775,2023-04-18,Lisa Davis,East,Furniture,4,464.58,328.76,543.28
+ORD-11776,2023-03-20,Patricia Rhodes DVM,West,Clothing,1,44.95,18.9,26.05
+ORD-11777,2023-07-07,Shelby Robinson,West,Electronics,4,164.65,95.4,277.0
+ORD-11778,2023-01-02,Breanna Dickson,North,Furniture,7,156.23,122.55,235.76
+ORD-11779,2023-03-14,Kelly Johnson,South,Furniture,1,483.77,345.9,137.87
+ORD-11780,2023-09-28,Daniel Stone,East,Office Supplies,8,37.21,12.95,194.08
+ORD-11781,2023-04-02,Matthew Poole,West,Electronics,8,813.75,415.19,3188.48
+ORD-11782,2023-12-09,Michelle Oliver,East,Office Supplies,10,18.51,9.12,93.9
+ORD-11783,2023-01-16,Jake Frazier,North,Electronics,3,99.6,55.83,131.31
+ORD-11784,2023-10-25,Andrea Rodriguez,West,Office Supplies,7,29.1,10.46,130.48
+ORD-11785,2023-05-03,Heather House MD,North,Clothing,3,143.82,68.76,225.18
+ORD-11786,2023-10-26,Rebecca Terry,West,Electronics,9,763.86,415.79,3132.63
+ORD-11787,2023-09-29,Tabitha Allen,South,Furniture,1,258.53,198.65,59.88
+ORD-11788,2023-11-08,Elizabeth Bruce,West,Electronics,8,555.52,324.72,1846.4
+ORD-11789,2023-08-21,Kimberly Hughes,North,Office Supplies,5,18.86,6.37,62.45
+ORD-11790,2023-05-30,Angel Young,West,Office Supplies,10,21.0,9.73,112.7
+ORD-11791,2023-07-27,Mitchell Brown,North,Electronics,4,393.71,238.47,620.96
+ORD-11792,2023-12-30,Tara Perry,North,Office Supplies,6,21.63,6.97,87.96
+ORD-11793,2023-11-27,Lori Harrison,South,Clothing,1,61.71,24.7,37.01
+ORD-11794,2023-10-03,Rebecca Warren,North,Clothing,9,50.56,24.26,236.7
+ORD-11795,2023-10-04,Tonya Taylor,East,Office Supplies,2,16.57,5.39,22.36
+ORD-11796,2023-11-08,Lisa Gregory,East,Furniture,7,297.43,180.68,817.25
+ORD-11797,2023-06-30,Oscar Beard,West,Electronics,7,353.35,209.66,1005.83
+ORD-11798,2023-11-28,Nicole Chase,West,Office Supplies,1,26.55,8.64,17.91
+ORD-11799,2023-02-08,Kimberly Ingram,South,Office Supplies,2,30.81,10.64,40.34
+ORD-11800,2023-09-21,Lisa Scott,East,Furniture,3,26.65,18.53,24.36
+ORD-11801,2023-07-03,Jordan Hunter,East,Office Supplies,5,17.26,5.74,57.6
+ORD-11802,2023-11-06,Malik Owens,North,Clothing,9,146.94,69.62,695.88
+ORD-11803,2023-01-03,Megan Ross,East,Clothing,9,39.04,19.57,175.23
+ORD-11804,2023-11-26,Travis Dodson,East,Clothing,3,42.1,23.54,55.68
+ORD-11805,2023-07-15,Laura Wood,North,Clothing,6,34.34,16.22,108.72
+ORD-11806,2023-01-22,Michael Cisneros,East,Office Supplies,10,26.38,11.86,145.2
+ORD-11807,2023-09-26,Lindsey Johnson,North,Office Supplies,7,45.84,17.99,194.95
+ORD-11808,2023-08-15,Julie Owens,East,Clothing,3,39.81,17.15,67.98
+ORD-11809,2023-05-26,Jeffrey Jackson,East,Office Supplies,2,48.35,22.51,51.68
+ORD-11810,2023-01-27,Christopher Hernandez,North,Furniture,3,258.8,160.63,294.51
+ORD-11811,2023-11-10,Carl Abbott,South,Office Supplies,3,32.6,11.78,62.46
+ORD-11812,2023-08-17,Ryan Pratt,East,Furniture,2,120.37,84.26,72.22
+ORD-11813,2023-06-16,Maria Manning,East,Electronics,7,867.51,488.54,2652.79
+ORD-11814,2023-09-05,Brittany Thomas,West,Furniture,5,55.9,41.31,72.95
+ORD-11815,2023-06-27,Amanda Gregory,East,Clothing,10,64.23,35.08,291.5
+ORD-11816,2023-10-26,Lori Flores,West,Furniture,8,289.23,211.02,625.68
+ORD-11817,2023-10-14,Catherine Kelly,East,Office Supplies,10,23.62,9.04,145.8
+ORD-11818,2023-12-22,Patrick Ortega,North,Furniture,7,24.46,19.26,36.4
+ORD-11819,2023-01-15,Matthew Browning,East,Clothing,7,101.64,54.51,329.91
+ORD-11820,2023-10-23,Sarah Jones,West,Clothing,7,77.57,37.37,281.4
+ORD-11821,2023-05-22,Jared Martinez,East,Furniture,7,380.51,277.29,722.54
+ORD-11822,2023-07-06,Sarah Murphy,West,Clothing,3,28.1,15.6,37.5
+ORD-11823,2023-12-09,Timothy Lara,North,Furniture,4,213.31,131.47,327.36
+ORD-11824,2023-09-01,Ricky Miller,West,Clothing,7,93.14,48.1,315.28
+ORD-11825,2023-12-04,Kyle Williams,East,Electronics,4,822.72,550.14,1090.32
+ORD-11826,2023-11-20,Mark Mcdaniel,East,Electronics,9,833.44,538.66,2653.02
+ORD-11827,2023-10-16,Angela Chen,East,Furniture,5,400.11,300.98,495.65
+ORD-11828,2023-12-19,Danielle Rodriguez,North,Electronics,6,688.06,441.94,1476.72
+ORD-11829,2023-07-27,Lisa Booth,West,Clothing,4,131.0,53.45,310.2
+ORD-11830,2023-12-22,Courtney Fox,East,Furniture,1,307.34,193.82,113.52
+ORD-11831,2023-07-22,Rachel Young,West,Office Supplies,10,38.28,12.61,256.7
+ORD-11832,2023-12-22,Richard Vargas,North,Electronics,8,778.92,478.77,2401.2
+ORD-11833,2023-05-27,Judith Diaz,North,Clothing,7,100.79,49.39,359.8
+ORD-11834,2023-10-25,Kelly Davis,East,Office Supplies,9,48.46,17.96,274.5
+ORD-11835,2023-04-16,Alejandra Morrow,East,Clothing,7,99.98,42.0,405.86
+ORD-11836,2023-07-20,Caitlin Davis,North,Clothing,4,22.29,9.57,50.88
+ORD-11837,2023-03-27,Tracy Gregory,South,Clothing,3,45.32,21.7,70.86
+ORD-11838,2023-10-26,Candice Miller,East,Furniture,10,251.49,157.74,937.5
+ORD-11839,2023-12-01,Beth Bowman,West,Office Supplies,2,47.8,16.98,61.64
+ORD-11840,2023-10-13,Lisa Porter,North,Electronics,4,510.74,270.54,960.8
+ORD-11841,2023-08-18,Leroy Ortega,East,Office Supplies,5,12.28,5.34,34.7
+ORD-11842,2023-12-08,James Wyatt,West,Office Supplies,5,30.6,10.29,101.55
+ORD-11843,2023-04-19,Lori Smith,East,Furniture,1,114.78,75.82,38.96
+ORD-11844,2023-06-25,Jessica Glass,East,Office Supplies,8,16.09,6.91,73.44
+ORD-11845,2023-09-30,Timothy Kline Jr.,North,Clothing,1,125.0,55.92,69.08
+ORD-11846,2023-11-09,Krista Fowler,East,Clothing,2,147.67,86.15,123.04
+ORD-11847,2023-04-23,Karen Rice,West,Electronics,9,760.89,401.29,3236.4
+ORD-11848,2023-10-14,Terri Walker,North,Office Supplies,3,36.43,11.15,75.84
+ORD-11849,2023-05-18,Angela Wilson,North,Clothing,10,77.4,38.36,390.4
+ORD-11850,2023-08-08,Andrea Garcia,North,Clothing,1,146.39,68.48,77.91
+ORD-11851,2023-09-01,John Steele,West,Office Supplies,4,21.28,10.27,44.04
+ORD-11852,2023-08-08,Donna Jones,East,Furniture,7,163.1,103.73,415.59
+ORD-11853,2023-01-01,Autumn Kelly,North,Electronics,2,255.01,172.41,165.2
+ORD-11854,2023-11-26,Sarah Kelley,South,Electronics,3,474.5,315.24,477.78
+ORD-11855,2023-07-28,Samantha Palmer,East,Furniture,5,322.85,223.93,494.6
+ORD-11856,2023-10-12,Tracy Cunningham,East,Clothing,8,51.56,29.85,173.68
+ORD-11857,2023-05-11,Jeffrey Rogers,East,Clothing,1,39.12,15.83,23.29
+ORD-11858,2023-07-01,Donald Kim,North,Clothing,5,80.47,39.08,206.95
+ORD-11859,2023-02-13,Jessica Rice,North,Clothing,10,54.25,27.76,264.9
+ORD-11860,2023-12-04,Amanda Nguyen,South,Electronics,2,327.45,186.05,282.8
+ORD-11861,2023-11-17,Michael Pierce,West,Electronics,2,725.36,373.2,704.32
+ORD-11862,2023-11-23,Jason Hicks,North,Clothing,3,44.37,20.0,73.11
+ORD-11863,2023-05-15,Amanda Golden,East,Electronics,1,215.96,134.05,81.91
+ORD-11864,2023-12-23,John Mclean,West,Electronics,2,261.92,175.6,172.64
+ORD-11865,2023-11-03,Phillip Hill,North,Electronics,6,552.93,335.6,1303.98
+ORD-11866,2023-04-24,William Davis,South,Clothing,3,65.79,31.77,102.06
+ORD-11867,2023-11-07,Ms. Melissa Oneal MD,East,Furniture,8,310.76,189.97,966.32
+ORD-11868,2023-12-04,Deborah Hernandez,West,Furniture,6,93.49,61.78,190.26
+ORD-11869,2023-02-05,Gregory Hancock,South,Office Supplies,3,24.95,8.82,48.39
+ORD-11870,2023-03-18,Henry Leon,West,Furniture,10,451.44,329.21,1222.3
+ORD-11871,2023-03-22,Tammie Lewis,East,Furniture,8,267.76,180.43,698.64
+ORD-11872,2023-10-23,Mia Morse,East,Electronics,7,601.77,357.1,1712.69
+ORD-11873,2023-11-04,Brandon Wilson,East,Office Supplies,5,35.98,17.92,90.3
+ORD-11874,2023-11-05,Stephanie Perkins,North,Electronics,10,413.75,260.09,1536.6
+ORD-11875,2023-03-06,William Garza,North,Clothing,3,40.52,16.49,72.09
+ORD-11876,2023-11-02,Connie Moore,West,Electronics,7,330.84,168.32,1137.64
+ORD-11877,2023-08-03,Katelyn Murray,North,Office Supplies,5,16.89,6.14,53.75
+ORD-11878,2023-11-04,Dennis Garner,North,Electronics,8,851.65,451.42,3201.84
+ORD-11879,2023-11-28,Veronica Howard,East,Furniture,5,196.03,133.7,311.65
+ORD-11880,2023-06-02,Gloria Carroll,East,Clothing,7,65.13,35.21,209.44
+ORD-11881,2023-08-08,Cody Stevens,East,Furniture,1,259.17,158.45,100.72
+ORD-11882,2023-03-10,Daniel Shelton,North,Clothing,5,40.25,19.91,101.7
+ORD-11883,2023-02-28,Scott Gonzalez,East,Clothing,8,79.97,42.36,300.88
+ORD-11884,2023-12-03,Damon Griffith,East,Electronics,4,108.46,55.92,210.16
+ORD-11885,2023-07-28,Robert Crawford,West,Office Supplies,4,32.85,10.66,88.76
+ORD-11886,2023-11-13,Megan Perkins,East,Furniture,7,434.96,347.96,609.0
+ORD-11887,2023-10-05,Cody Jones,North,Furniture,9,27.48,16.8,96.12
+ORD-11888,2023-04-08,Christian Jones,West,Furniture,6,331.31,199.27,792.24
+ORD-11889,2023-12-29,Danielle Floyd,North,Furniture,5,93.53,56.97,182.8
+ORD-11890,2023-05-10,Mrs. Karen Tran,East,Office Supplies,10,25.25,9.24,160.1
+ORD-11891,2023-09-08,Donald Green,East,Clothing,10,125.51,51.71,738.0
+ORD-11892,2023-12-01,Lucas Murphy,West,Electronics,6,575.08,326.77,1489.86
+ORD-11893,2023-11-17,Jonathan Ramsey,West,Electronics,8,265.13,139.94,1001.52
+ORD-11894,2023-03-10,Jennifer Wade,South,Clothing,3,99.61,58.25,124.08
+ORD-11895,2023-11-22,Zachary Malone,West,Furniture,1,449.61,350.21,99.4
+ORD-11896,2023-12-28,Martin Hill,North,Electronics,5,207.26,106.29,504.85
+ORD-11897,2023-12-17,Lori Miller,West,Office Supplies,5,49.92,16.39,167.65
+ORD-11898,2023-11-01,Victor Garcia,West,Office Supplies,9,8.58,3.18,48.6
+ORD-11899,2023-04-23,Morgan Jones,East,Electronics,4,54.6,30.22,97.52
+ORD-11900,2023-08-12,Jennifer Aguilar,North,Furniture,3,72.0,52.18,59.46
+ORD-11901,2023-10-14,Mrs. Tamara Combs,North,Furniture,2,60.37,38.84,43.06
+ORD-11902,2023-07-09,James Ruiz,South,Furniture,2,47.13,34.46,25.34
+ORD-11903,2023-10-04,Julian Haney,West,Clothing,1,24.95,10.77,14.18
+ORD-11904,2023-12-19,Sherry Robinson,West,Clothing,5,32.89,13.29,98.0
+ORD-11905,2023-07-03,John Williams,West,Furniture,1,48.03,28.83,19.2
+ORD-11906,2023-12-25,Shannon Thompson,West,Furniture,2,206.6,148.3,116.6
+ORD-11907,2023-11-14,Matthew Mccullough,North,Electronics,1,582.77,370.78,211.99
+ORD-11908,2023-12-08,Richard Ali,East,Office Supplies,3,14.04,6.03,24.03
+ORD-11909,2023-11-13,Brenda Watson,South,Electronics,2,563.12,320.26,485.72
+ORD-11910,2023-06-15,Anna Cruz,East,Electronics,8,563.16,357.84,1642.56
+ORD-11911,2023-10-15,Elizabeth Estes,East,Furniture,3,356.95,251.63,315.96
+ORD-11912,2023-11-05,Justin Morales,North,Furniture,6,335.87,256.62,475.5
+ORD-11913,2023-01-15,Jenna Bell,East,Office Supplies,3,42.7,12.89,89.43
+ORD-11914,2023-10-13,Nancy Weaver,East,Electronics,2,115.33,74.69,81.28
+ORD-11915,2023-12-17,Jason Kirk,West,Clothing,3,41.69,22.82,56.61
+ORD-11916,2023-12-25,Angela Fry,West,Clothing,8,86.82,45.43,331.12
+ORD-11917,2023-01-07,Tammy Collins,West,Electronics,9,688.85,396.05,2635.2
+ORD-11918,2023-03-21,Holly Johnson,East,Furniture,6,357.54,240.24,703.8
+ORD-11919,2023-03-14,Lisa Chan,West,Office Supplies,9,38.67,13.14,229.77
+ORD-11920,2023-10-23,Brian Hood,South,Office Supplies,3,29.78,12.78,51.0
+ORD-11921,2023-09-27,Carl Richardson,North,Furniture,8,221.87,157.34,516.24
+ORD-11922,2023-11-02,Denise Rodriguez,East,Clothing,2,67.84,34.88,65.92
+ORD-11923,2023-11-22,Chad Nguyen,North,Furniture,9,427.06,291.35,1221.39
+ORD-11924,2023-06-21,Jeffrey Lewis,North,Furniture,7,419.04,288.19,915.95
+ORD-11925,2023-12-18,Benjamin Haynes,West,Clothing,1,41.84,19.28,22.56
+ORD-11926,2023-11-07,Sierra Castillo,West,Furniture,6,273.01,178.03,569.88
+ORD-11927,2023-12-30,Michelle Davis,East,Electronics,3,119.38,65.52,161.58
+ORD-11928,2023-03-28,Brandon Gonzalez,West,Furniture,6,121.87,85.62,217.5
+ORD-11929,2023-11-11,Miguel Bradley,North,Clothing,7,101.51,42.26,414.75
+ORD-11930,2023-01-22,John Cooper,East,Furniture,7,299.5,202.43,679.49
+ORD-11931,2023-06-22,Lawrence Taylor,North,Electronics,2,993.92,680.59,626.66
+ORD-11932,2023-12-29,Robin Hayes MD,North,Office Supplies,5,34.54,16.67,89.35
+ORD-11933,2023-08-17,Sophia Henderson,North,Furniture,10,49.16,31.66,175.0
+ORD-11934,2023-11-05,Lisa Hicks,West,Electronics,2,487.21,248.28,477.86
+ORD-11935,2023-11-06,Steven Glass,West,Office Supplies,1,17.06,5.41,11.65
+ORD-11936,2023-12-13,Susan Price,West,Clothing,2,74.74,37.64,74.2
+ORD-11937,2023-10-21,Denise Cunningham,East,Office Supplies,8,9.68,3.1,52.64
+ORD-11938,2023-11-13,Brenda Duncan,East,Office Supplies,6,7.9,3.43,26.82
+ORD-11939,2023-10-30,Jennifer Hill,North,Office Supplies,2,29.56,12.82,33.48
+ORD-11940,2023-12-01,Johnny Robertson,East,Furniture,2,334.81,230.12,209.38
+ORD-11941,2023-11-04,Laura Perkins,East,Electronics,6,190.07,107.39,496.08
+ORD-11942,2023-12-25,Joshua Hodge,East,Electronics,1,326.5,226.71,99.79
+ORD-11943,2023-08-12,Mary Carlson,North,Clothing,8,100.69,49.74,407.6
+ORD-11944,2023-10-30,Martha Evans,West,Clothing,10,149.76,72.91,768.5
+ORD-11945,2023-01-07,Anthony Howard,West,Clothing,3,102.69,60.41,126.84
+ORD-11946,2023-01-31,Amber Joseph,West,Electronics,6,704.61,492.58,1272.18
+ORD-11947,2023-03-14,Rachel Pham,North,Clothing,7,85.25,40.53,313.04
+ORD-11948,2023-10-06,Michael Smith,East,Electronics,1,339.88,233.76,106.12
+ORD-11949,2023-04-04,Anthony Jackson,East,Furniture,8,32.51,25.5,56.08
+ORD-11950,2023-04-25,Jeffery Kennedy,South,Furniture,3,229.41,172.07,172.02
+ORD-11951,2023-12-21,Chase Fox,North,Office Supplies,6,25.09,10.44,87.9
+ORD-11952,2023-08-31,Ashley Lewis,South,Clothing,3,110.75,61.72,147.09
+ORD-11953,2023-10-14,Maria Hester MD,East,Furniture,4,380.56,241.43,556.52
+ORD-11954,2023-10-30,Leroy Robertson,North,Furniture,6,25.13,15.82,55.86
+ORD-11955,2023-08-15,Bailey Wilson,West,Furniture,2,218.49,142.79,151.4
+ORD-11956,2023-10-02,Carlos Garcia,East,Office Supplies,5,10.8,3.73,35.35
+ORD-11957,2023-11-11,Becky Mccarthy,East,Electronics,6,377.0,197.39,1077.66
+ORD-11958,2023-09-28,Adrian Melton,East,Clothing,6,111.65,56.27,332.28
+ORD-11959,2023-04-20,Randy Fowler,North,Office Supplies,10,16.41,6.38,100.3
+ORD-11960,2023-08-25,Erika Freeman,West,Electronics,4,767.68,530.85,947.32
+ORD-11961,2023-02-24,Mark Cunningham,West,Furniture,9,80.82,52.84,251.82
+ORD-11962,2023-08-24,Amanda Stokes,East,Furniture,1,472.03,376.67,95.36
+ORD-11963,2023-03-26,Shannon Smith,North,Furniture,7,429.31,321.54,754.39
+ORD-11964,2023-06-16,Robert Rodriguez,West,Office Supplies,3,8.31,2.86,16.35
+ORD-11965,2023-12-30,Paul Benson,North,Furniture,4,67.16,45.02,88.56
+ORD-11966,2023-04-07,Sarah Love,South,Office Supplies,2,33.89,16.12,35.54
+ORD-11967,2023-06-20,Sean Navarro,North,Furniture,1,244.01,186.09,57.92
+ORD-11968,2023-12-01,Brandy Kelly,South,Office Supplies,2,22.97,7.6,30.74
+ORD-11969,2023-01-06,Brian Garcia,West,Clothing,7,142.52,83.76,411.32
+ORD-11970,2023-11-21,Sherry Kelly,East,Furniture,2,321.06,218.8,204.52
+ORD-11971,2023-10-11,Teresa Chapman,West,Clothing,10,115.02,51.28,637.4
+ORD-11972,2023-11-09,Nicole Murillo,West,Clothing,5,46.03,24.83,106.0
+ORD-11973,2023-05-06,Rebecca Holt,North,Furniture,3,432.64,317.54,345.3
+ORD-11974,2023-03-09,Krista Rivera,South,Electronics,2,170.29,105.48,129.62
+ORD-11975,2023-11-16,Richard Alexander,East,Electronics,2,665.65,345.52,640.26
+ORD-11976,2023-01-01,Chris Clark DDS,West,Furniture,4,272.9,210.25,250.6
+ORD-11977,2023-11-22,Courtney Robinson,East,Clothing,1,32.15,13.36,18.79
+ORD-11978,2023-11-25,Leonard Garza,East,Furniture,8,283.54,219.42,512.96
+ORD-11979,2023-02-18,Michael Murphy,North,Furniture,5,491.48,300.65,954.15
+ORD-11980,2023-06-14,Christina Bailey,North,Electronics,10,419.11,262.97,1561.4
+ORD-11981,2023-12-21,Donald Bauer,East,Office Supplies,3,29.58,10.53,57.15
+ORD-11982,2023-01-28,Tamara Yoder DVM,East,Electronics,1,75.79,40.77,35.02
+ORD-11983,2023-06-01,Nancy Walker,South,Electronics,3,270.64,141.46,387.54
+ORD-11984,2023-07-24,Eric West,East,Clothing,2,86.2,49.38,73.64
+ORD-11985,2023-11-13,James Rodriguez,East,Electronics,1,700.53,462.73,237.8
+ORD-11986,2023-11-21,Francisco Lee,South,Office Supplies,3,17.63,6.57,33.18
+ORD-11987,2023-06-28,Jonathan Miller,West,Office Supplies,7,22.03,7.12,104.37
+ORD-11988,2023-12-05,Eric Hall,East,Electronics,3,835.58,476.78,1076.4
+ORD-11989,2023-04-12,Erik Henderson,South,Clothing,1,21.93,9.62,12.31
+ORD-11990,2023-12-12,Tony Bird,West,Electronics,6,619.59,327.57,1752.12
+ORD-11991,2023-09-15,Jorge Moore,East,Furniture,3,497.07,329.49,502.74
+ORD-11992,2023-10-21,Juan Acevedo,West,Electronics,6,931.9,628.85,1818.3
+ORD-11993,2023-02-18,Anthony Jones,West,Furniture,9,414.73,288.25,1138.32
+ORD-11994,2023-10-03,Elizabeth Rosales,West,Office Supplies,8,34.49,12.26,177.84
+ORD-11995,2023-11-07,John Bentley,West,Furniture,2,235.88,177.18,117.4
+ORD-11996,2023-07-04,Allison Mcintyre,East,Clothing,10,35.6,17.3,183.0
+ORD-11997,2023-01-26,Richard Martin,West,Furniture,10,306.59,215.19,914.0
+ORD-11998,2023-10-02,Vincent Ross,East,Electronics,7,713.67,362.84,2455.81
+ORD-11999,2023-08-28,David Kelly DDS,North,Clothing,5,149.17,60.62,442.75
+ORD-12000,2023-10-02,Stacey Crosby,West,Office Supplies,8,14.19,6.07,64.96
+ORD-12001,2023-06-13,Philip Smith,North,Electronics,8,273.95,162.13,894.56
+ORD-12002,2023-11-02,Joel Smith,East,Electronics,2,914.58,529.35,770.46
+ORD-12003,2023-04-19,Justin Burton,East,Office Supplies,8,5.07,2.24,22.64
+ORD-12004,2023-12-09,Alexander Jones,South,Office Supplies,1,47.2,22.36,24.84
+ORD-12005,2023-10-13,Douglas Richards,West,Electronics,5,932.98,589.51,1717.35
+ORD-12006,2023-02-22,Frederick Newman,North,Clothing,6,27.27,15.27,72.0
+ORD-12007,2023-10-05,Allison Cabrera,West,Furniture,6,256.7,198.74,347.76
+ORD-12008,2023-12-02,Abigail Rojas,North,Furniture,3,433.45,260.82,517.89
+ORD-12009,2023-04-30,Kristy Cohen,West,Clothing,4,16.12,7.05,36.28
+ORD-12010,2023-05-30,Cody Baker,North,Electronics,5,675.94,365.94,1550.0
+ORD-12011,2023-06-21,Robert Gonzalez,East,Electronics,1,116.54,75.33,41.21
+ORD-12012,2023-03-17,Dustin Garrison Jr.,North,Electronics,10,257.71,135.22,1224.9
+ORD-12013,2023-12-15,Molly Brown,East,Office Supplies,7,44.57,18.75,180.74
+ORD-12014,2023-12-16,Kevin Gonzalez,East,Electronics,6,229.47,132.97,579.0
+ORD-12015,2023-07-24,Kimberly Massey,South,Electronics,2,268.62,182.32,172.6
+ORD-12016,2023-11-07,Henry Beard,East,Furniture,7,243.92,162.27,571.55
+ORD-12017,2023-04-05,Joanne Dougherty,West,Electronics,9,92.17,61.42,276.75
+ORD-12018,2023-11-25,Alicia Hayes,West,Clothing,2,24.88,12.19,25.38
+ORD-12019,2023-04-28,Jay Ayala,East,Electronics,1,177.02,116.78,60.24
+ORD-12020,2023-11-25,Julie Sparks,North,Furniture,6,129.3,82.34,281.76
+ORD-12021,2023-04-09,Sara Spears,East,Office Supplies,4,38.86,17.81,84.2
+ORD-12022,2023-12-20,Ronald Sutton,East,Electronics,7,504.18,328.64,1228.78
+ORD-12023,2023-11-27,Robert Howard,West,Furniture,6,456.22,303.93,913.74
+ORD-12024,2023-08-15,Julie Carson,West,Electronics,4,55.28,34.06,84.88
+ORD-12025,2023-01-27,Allen York,East,Electronics,8,73.79,39.5,274.32
+ORD-12026,2023-04-20,Jessica Phillips,North,Clothing,7,106.91,62.42,311.43
+ORD-12027,2023-10-14,Marvin Hester,East,Clothing,5,84.36,41.81,212.75
+ORD-12028,2023-10-02,Stephanie Little,South,Furniture,2,237.85,175.44,124.82
+ORD-12029,2023-11-07,Christopher Wood,North,Clothing,4,88.22,51.9,145.28
+ORD-12030,2023-11-07,Elizabeth Choi,West,Furniture,9,100.64,71.59,261.45
+ORD-12031,2023-11-18,John Mcdaniel,West,Office Supplies,2,42.89,19.53,46.72
+ORD-12032,2023-02-10,Brian Shelton,East,Electronics,7,432.46,269.61,1139.95
+ORD-12033,2023-02-06,Donna Robinson,East,Electronics,10,234.15,144.69,894.6
+ORD-12034,2023-08-18,Katherine Torres,East,Clothing,5,21.8,10.47,56.65
+ORD-12035,2023-11-05,Peter Fuller,North,Electronics,4,223.37,138.88,337.96
+ORD-12036,2023-03-12,Karen Phillips,West,Furniture,7,52.32,33.87,129.15
+ORD-12037,2023-11-26,Rebecca Hawkins,North,Office Supplies,2,37.78,12.6,50.36
+ORD-12038,2023-11-10,Donna Scott,West,Furniture,10,281.79,204.59,772.0
+ORD-12039,2023-08-27,Candice Simmons,West,Clothing,5,61.86,28.77,165.45
+ORD-12040,2023-10-23,Christopher Moreno,North,Office Supplies,1,27.61,9.3,18.31
+ORD-12041,2023-12-08,Luis Chavez,East,Furniture,3,43.98,27.62,49.08
+ORD-12042,2023-10-08,Travis Hammond,North,Clothing,7,22.68,9.67,91.07
+ORD-12043,2023-10-15,James Lucero,West,Furniture,1,90.71,68.55,22.16
+ORD-12044,2023-02-06,Alicia Jackson,East,Office Supplies,5,9.15,4.45,23.5
+ORD-12045,2023-04-16,Jared Miller,East,Office Supplies,3,18.93,8.3,31.89
+ORD-12046,2023-12-18,Arthur Bradley,South,Electronics,1,350.55,185.19,165.36
+ORD-12047,2023-03-14,Derek Ruiz,South,Office Supplies,2,8.25,3.73,9.04
+ORD-12048,2023-10-07,Eduardo Ramos,West,Furniture,9,266.92,175.29,824.67
+ORD-12049,2023-09-28,Denise Williams,North,Electronics,2,223.79,112.5,222.58
+ORD-12050,2023-05-05,Jennifer Savage,North,Clothing,2,91.34,47.0,88.68
+ORD-12051,2023-06-01,Michael Garcia,West,Office Supplies,1,38.52,11.57,26.95
+ORD-12052,2023-11-23,Anthony Ho,West,Office Supplies,8,35.99,15.42,164.56
+ORD-12053,2023-03-11,Kevin Swanson,South,Clothing,2,98.82,42.34,112.96
+ORD-12054,2023-01-16,Chloe Mccarthy,West,Office Supplies,7,32.64,12.98,137.62
+ORD-12055,2023-01-29,Bryan Williams,West,Clothing,4,145.73,69.38,305.4
+ORD-12056,2023-01-25,Gregory West,North,Office Supplies,10,43.1,14.0,291.0
+ORD-12057,2023-10-19,Ronald Jackson,South,Electronics,1,452.8,293.43,159.37
+ORD-12058,2023-05-18,Vincent Thomas,East,Clothing,7,140.44,80.4,420.28
+ORD-12059,2023-11-17,Shannon Cook,North,Clothing,6,61.96,29.54,194.52
+ORD-12060,2023-04-18,Mark Padilla,West,Furniture,5,341.19,256.82,421.85
+ORD-12061,2023-06-26,Shannon Matthews,West,Furniture,6,445.08,294.79,901.74
+ORD-12062,2023-11-14,Dr. Alexa King,East,Clothing,2,34.14,15.7,36.88
+ORD-12063,2023-06-14,Tracy Aguilar,East,Electronics,4,215.94,125.6,361.36
+ORD-12064,2023-08-20,Carolyn Dalton,West,Clothing,4,106.36,55.53,203.32
+ORD-12065,2023-09-25,Ryan Howe,North,Office Supplies,7,15.2,7.48,54.04
+ORD-12066,2023-10-14,Kyle Becker,South,Clothing,1,53.73,23.05,30.68
+ORD-12067,2023-01-11,Roberta Krueger,East,Clothing,4,52.65,28.16,97.96
+ORD-12068,2023-01-14,Daniel Barrett,West,Furniture,3,478.51,311.25,501.78
+ORD-12069,2023-06-26,Olivia Young,North,Electronics,10,506.22,318.98,1872.4
+ORD-12070,2023-09-01,Alice Owens,North,Furniture,10,135.17,100.96,342.1
+ORD-12071,2023-11-24,Richard French,South,Electronics,2,619.29,367.22,504.14
+ORD-12072,2023-01-11,Heather Byrd,East,Office Supplies,8,36.29,16.97,154.56
+ORD-12073,2023-10-02,Leon Hernandez,West,Electronics,4,917.46,556.54,1443.68
+ORD-12074,2023-11-07,Tanya Allen,South,Clothing,3,135.32,58.27,231.15
+ORD-12075,2023-12-18,Jose Rodriguez,North,Furniture,10,33.54,25.13,84.1
+ORD-12076,2023-06-11,Amanda Levine,North,Clothing,5,90.09,48.87,206.1
+ORD-12077,2023-11-03,Regina Wong,North,Office Supplies,10,15.49,7.1,83.9
+ORD-12078,2023-06-13,Emily Cortez,North,Electronics,5,613.17,308.95,1521.1
+ORD-12079,2023-10-26,Dean Aguilar,North,Office Supplies,10,48.4,22.66,257.4
+ORD-12080,2023-01-07,Michael Washington,West,Electronics,2,762.91,486.09,553.64
+ORD-12081,2023-12-23,Robin Mitchell,East,Furniture,8,85.5,66.96,148.32
+ORD-12082,2023-12-29,Elizabeth Beard,North,Furniture,10,57.02,34.66,223.6
+ORD-12083,2023-10-29,Stacey Buckley,West,Clothing,3,34.79,16.49,54.9
+ORD-12084,2023-05-23,James Miller,East,Electronics,4,911.14,521.39,1559.0
+ORD-12085,2023-11-25,Jill Moses,West,Clothing,1,63.14,36.28,26.86
+ORD-12086,2023-08-21,Dawn Brown,North,Clothing,4,89.39,41.85,190.16
+ORD-12087,2023-10-28,Kathleen Montgomery,West,Office Supplies,7,20.39,7.59,89.6
+ORD-12088,2023-03-31,Samantha Wyatt,North,Furniture,8,366.0,274.24,734.08
+ORD-12089,2023-05-12,Tracey Wilkins,North,Clothing,7,111.85,61.79,350.42
+ORD-12090,2023-05-10,Julia Gallagher,West,Clothing,7,50.19,26.65,164.78
+ORD-12091,2023-04-14,Steven Copeland,North,Clothing,3,25.9,10.5,46.2
+ORD-12092,2023-08-16,Christina Johnson,North,Clothing,3,93.02,39.64,160.14
+ORD-12093,2023-03-21,Angela Schmidt MD,East,Furniture,3,412.67,257.96,464.13
+ORD-12094,2023-03-21,Cheryl Russell,West,Furniture,9,217.45,131.79,770.94
+ORD-12095,2023-03-22,David Rice,East,Clothing,3,56.55,29.03,82.56
+ORD-12096,2023-12-12,Hunter Vasquez,West,Office Supplies,3,32.3,15.93,49.11
+ORD-12097,2023-05-05,Fernando Townsend,East,Electronics,10,172.43,106.89,655.4
+ORD-12098,2023-05-30,Karina Garcia,South,Electronics,3,794.61,547.4,741.63
+ORD-12099,2023-11-17,Gary Turner,East,Furniture,5,355.14,222.43,663.55
+ORD-12100,2023-12-05,Jennifer Cruz,West,Furniture,5,402.91,296.34,532.85
+ORD-12101,2023-12-21,Elizabeth Quinn,East,Office Supplies,2,41.19,14.8,52.78
+ORD-12102,2023-03-07,Ryan Moore,West,Furniture,8,193.15,126.57,532.64
+ORD-12103,2023-11-15,Debbie Simpson,East,Clothing,8,33.76,15.4,146.88
+ORD-12104,2023-03-23,Miss Sarah Turner,West,Electronics,4,629.15,370.81,1033.36
+ORD-12105,2023-10-17,Robin Gray,North,Electronics,6,505.57,339.72,995.1
+ORD-12106,2023-04-30,Diane Tate,East,Electronics,1,866.94,563.25,303.69
+ORD-12107,2023-11-18,Richard Mora,South,Electronics,2,817.34,439.87,754.94
+ORD-12108,2023-08-22,Thomas Miles,North,Office Supplies,9,42.03,12.72,263.79
+ORD-12109,2023-03-20,Susan Bell,East,Furniture,5,419.96,314.33,528.15
+ORD-12110,2023-12-01,Ashley Montgomery,North,Office Supplies,4,43.88,19.91,95.88
+ORD-12111,2023-10-01,Tonya Barker,South,Office Supplies,3,40.23,17.95,66.84
+ORD-12112,2023-03-23,Brian Edwards,North,Electronics,8,789.62,492.17,2379.6
+ORD-12113,2023-12-22,Sarah Lynch,East,Clothing,1,88.52,50.36,38.16
+ORD-12114,2023-08-31,Stephanie Huang,North,Clothing,6,33.98,14.87,114.66
+ORD-12115,2023-10-14,Sarah Lucas,South,Clothing,1,27.82,13.24,14.58
+ORD-12116,2023-11-18,Justin Wright,West,Office Supplies,7,15.16,5.47,67.83
+ORD-12117,2023-08-17,Angela Molina,South,Office Supplies,2,9.36,3.07,12.58
+ORD-12118,2023-08-11,Curtis Andersen,North,Office Supplies,2,25.61,10.0,31.22
+ORD-12119,2023-06-15,Veronica Duarte,East,Office Supplies,2,14.41,4.49,19.84
+ORD-12120,2023-06-26,Ashley Smith,North,Electronics,9,860.57,489.22,3342.15
+ORD-12121,2023-05-03,Steven Wise,West,Office Supplies,5,12.9,5.71,35.95
+ORD-12122,2023-06-19,Susan Stevenson,North,Furniture,3,77.84,50.83,81.03
+ORD-12123,2023-12-11,Hannah Moreno,East,Furniture,2,384.44,259.11,250.66
+ORD-12124,2023-08-23,Kenneth Rodriguez,West,Electronics,2,53.82,29.58,48.48
+ORD-12125,2023-04-05,Thomas Dixon,North,Electronics,7,351.44,206.13,1017.17
+ORD-12126,2023-05-30,Rodney Holmes,North,Office Supplies,2,14.03,5.54,16.98
+ORD-12127,2023-01-19,Andrea Miller,West,Clothing,5,125.59,58.52,335.35
+ORD-12128,2023-11-16,Tiffany Walker,West,Office Supplies,1,42.82,20.33,22.49
+ORD-12129,2023-08-25,Lisa Wells,North,Clothing,1,129.89,72.1,57.79
+ORD-12130,2023-11-10,Vicki Larson,West,Office Supplies,6,24.9,11.4,81.0
+ORD-12131,2023-07-30,James Rios,North,Electronics,10,201.99,122.54,794.5
+ORD-12132,2023-07-09,Randy Huang,East,Electronics,4,837.12,562.82,1097.2
+ORD-12133,2023-02-08,Sara Spencer,West,Furniture,6,198.27,131.69,399.48
+ORD-12134,2023-01-19,Eric Hill,North,Electronics,5,585.05,394.5,952.75
+ORD-12135,2023-07-05,Dalton Collins,West,Furniture,7,30.91,21.61,65.1
+ORD-12136,2023-07-01,John Ward,South,Electronics,1,50.03,28.6,21.43
+ORD-12137,2023-12-07,Daniel Payne,North,Clothing,4,84.61,45.59,156.08
+ORD-12138,2023-07-16,Deborah Brown,East,Clothing,8,126.82,51.12,605.6
+ORD-12139,2023-11-24,Laura Howard,West,Office Supplies,7,21.61,7.55,98.42
+ORD-12140,2023-07-31,Victoria Bruce,North,Furniture,5,122.13,74.98,235.75
+ORD-12141,2023-11-27,James Collins,South,Furniture,3,173.05,120.18,158.61
+ORD-12142,2023-10-14,Stephanie Williams,North,Clothing,1,34.18,17.0,17.18
+ORD-12143,2023-10-25,Karen Ward,East,Office Supplies,7,24.35,8.41,111.58
+ORD-12144,2023-10-23,Marcus Hanson,West,Office Supplies,8,47.19,18.1,232.72
+ORD-12145,2023-10-15,Pamela Anderson,South,Office Supplies,2,17.77,8.81,17.92
+ORD-12146,2023-12-10,Nicole Barrett,East,Furniture,10,158.61,122.93,356.8
+ORD-12147,2023-10-02,Lonnie Burgess,East,Clothing,4,127.7,68.11,238.36
+ORD-12148,2023-10-06,Michael Mann,East,Electronics,3,81.48,49.58,95.7
+ORD-12149,2023-12-22,Kelly Garcia,North,Clothing,4,98.4,53.95,177.8
+ORD-12150,2023-08-01,Jose Rodriguez,West,Electronics,9,613.15,351.5,2354.85
+ORD-12151,2023-05-15,Craig Coleman,North,Electronics,7,278.78,189.15,627.41
+ORD-12152,2023-07-13,Jeremy Chen,North,Office Supplies,7,22.48,10.19,86.03
+ORD-12153,2023-11-18,Michael Goodwin,East,Office Supplies,4,25.83,10.31,62.08
+ORD-12154,2023-12-19,Trevor Myers,West,Electronics,5,736.81,449.48,1436.65
+ORD-12155,2023-10-18,Richard Friedman,North,Electronics,3,445.33,287.33,474.0
+ORD-12156,2023-09-19,James Vega,West,Clothing,4,115.42,60.97,217.8
+ORD-12157,2023-06-11,John Webb,South,Furniture,1,357.97,265.06,92.91
+ORD-12158,2023-06-12,Christina Freeman,North,Office Supplies,10,6.39,2.6,37.9
+ORD-12159,2023-06-07,Jeremy Williams,East,Electronics,6,900.07,557.56,2055.06
+ORD-12160,2023-04-18,Melody Bradley,West,Electronics,7,603.27,388.75,1501.64
+ORD-12161,2023-11-09,Anna Luna,North,Clothing,10,47.88,25.4,224.8
+ORD-12162,2023-09-02,Sara Levy,North,Furniture,2,350.19,233.1,234.18
+ORD-12163,2023-03-03,Dwayne Turner,West,Clothing,8,81.24,46.01,281.84
+ORD-12164,2023-02-05,Mindy Casey,North,Furniture,3,311.36,211.56,299.4
+ORD-12165,2023-08-15,Jodi Wheeler,West,Furniture,4,123.6,81.16,169.76
+ORD-12166,2023-10-27,Stephanie Davis,West,Office Supplies,3,23.72,9.72,42.0
+ORD-12167,2023-12-26,Pamela Reyes,East,Electronics,7,277.28,157.07,841.47
+ORD-12168,2023-06-25,Kelly Martin,West,Office Supplies,4,12.43,4.61,31.28
+ORD-12169,2023-12-15,Dalton Hester,South,Electronics,2,957.53,520.94,873.18
+ORD-12170,2023-11-25,Allison Gross,East,Office Supplies,7,33.94,12.54,149.8
+ORD-12171,2023-03-19,Jeffery Mcmillan,West,Furniture,2,332.89,217.15,231.48
+ORD-12172,2023-10-12,Michael Walker,East,Clothing,4,15.53,7.32,32.84
+ORD-12173,2023-04-21,Vanessa Robles,North,Furniture,1,468.18,326.05,142.13
+ORD-12174,2023-12-17,Carolyn Lester,East,Clothing,10,149.8,77.74,720.6
+ORD-12175,2023-09-25,Samantha Dougherty,East,Clothing,10,78.59,39.01,395.8
+ORD-12176,2023-01-17,Mrs. Dorothy Griffin,North,Electronics,1,347.81,187.89,159.92
+ORD-12177,2023-09-08,Stephanie Jones,North,Electronics,5,375.47,251.02,622.25
+ORD-12178,2023-11-29,Kimberly Richard,East,Office Supplies,6,27.75,11.38,98.22
+ORD-12179,2023-11-22,Kelly Merritt,East,Clothing,7,101.6,51.29,352.17
+ORD-12180,2023-02-02,Mr. Brian Henderson MD,East,Office Supplies,1,15.19,7.11,8.08
+ORD-12181,2023-07-26,Cathy Merritt,North,Clothing,1,126.9,73.0,53.9
+ORD-12182,2023-11-17,Dr. Vernon Alvarez,North,Electronics,8,504.92,321.48,1467.52
+ORD-12183,2023-03-29,Maurice Young,West,Furniture,7,309.84,186.1,866.18
+ORD-12184,2023-10-22,Kathy Mooney,West,Office Supplies,10,49.31,16.73,325.8
+ORD-12185,2023-10-05,Sherri Bishop,East,Furniture,5,433.64,301.53,660.55
+ORD-12186,2023-09-20,Emily Zimmerman,East,Furniture,3,191.26,137.94,159.96
+ORD-12187,2023-11-20,Jessica Hanson,North,Electronics,2,714.55,417.89,593.32
+ORD-12188,2023-12-09,Brandon Nash,West,Furniture,9,35.62,26.65,80.73
+ORD-12189,2023-10-11,Amy Sanchez,West,Clothing,4,63.02,31.36,126.64
+ORD-12190,2023-09-26,Alicia Proctor,South,Office Supplies,1,37.37,17.47,19.9
+ORD-12191,2023-02-05,Austin Evans,West,Furniture,6,110.06,73.79,217.62
+ORD-12192,2023-10-12,Stephanie Bonilla,East,Office Supplies,7,9.99,3.73,43.82
+ORD-12193,2023-04-25,Kevin Sexton MD,West,Clothing,1,97.06,54.64,42.42
+ORD-12194,2023-11-12,Amanda Mills,North,Clothing,1,15.49,8.96,6.53
+ORD-12195,2023-12-28,Jerome Hernandez,East,Clothing,4,121.53,53.04,273.96
+ORD-12196,2023-02-08,Tristan Lloyd,North,Office Supplies,3,17.92,5.51,37.23
+ORD-12197,2023-03-11,Gregory Warner,West,Clothing,5,74.84,32.26,212.9
+ORD-12198,2023-04-07,Michael Haney,East,Office Supplies,6,7.3,2.93,26.22
+ORD-12199,2023-07-20,Ann Hopkins,West,Office Supplies,4,46.26,17.46,115.2
+ORD-12200,2023-05-05,Regina Roberson,North,Furniture,8,470.18,287.58,1460.8
+ORD-12201,2023-12-17,Mary Ortiz,South,Electronics,1,222.66,150.8,71.86
+ORD-12202,2023-08-02,Tracy Lynch,North,Office Supplies,5,22.19,7.55,73.2
+ORD-12203,2023-09-16,Tony Ortiz,North,Electronics,5,915.52,473.99,2207.65
+ORD-12204,2023-11-11,Justin Stone,West,Furniture,4,151.16,115.85,141.24
+ORD-12205,2023-07-15,Katelyn Ramsey,North,Furniture,6,95.38,69.17,157.26
+ORD-12206,2023-07-18,Aaron Reese,North,Clothing,7,115.49,66.15,345.38
+ORD-12207,2023-07-12,Holly Lee,West,Electronics,4,135.5,68.64,267.44
+ORD-12208,2023-06-22,Michael Baker,East,Furniture,8,152.02,100.22,414.4
+ORD-12209,2023-09-11,Kimberly Porter,East,Office Supplies,10,37.4,13.17,242.3
+ORD-12210,2023-10-31,Darryl Vargas,North,Electronics,9,525.97,331.47,1750.5
+ORD-12211,2023-08-15,Adam Oliver,West,Office Supplies,4,29.02,13.75,61.08
+ORD-12212,2023-06-03,John Carter,South,Office Supplies,2,22.08,8.14,27.88
+ORD-12213,2023-10-07,Sarah Hill,East,Office Supplies,8,31.23,11.39,158.72
+ORD-12214,2023-07-20,Christina Martinez,North,Electronics,7,879.39,464.15,2906.68
+ORD-12215,2023-09-09,Tamara Miller,West,Office Supplies,1,21.61,8.38,13.23
+ORD-12216,2023-06-10,Jasmine Zhang,South,Office Supplies,2,28.28,14.12,28.32
+ORD-12217,2023-12-11,Frank Bennett,North,Clothing,10,73.73,38.1,356.3
+ORD-12218,2023-12-26,Mrs. Robin Taylor,West,Office Supplies,2,10.67,3.41,14.52
+ORD-12219,2023-01-17,Stanley Adams,West,Office Supplies,4,15.57,5.28,41.16
+ORD-12220,2023-12-02,Stephanie Williams,North,Office Supplies,8,11.12,4.57,52.4
+ORD-12221,2023-08-03,Jennifer Foster,South,Office Supplies,1,37.56,17.3,20.26
+ORD-12222,2023-10-20,Monique Roberts,South,Furniture,1,424.01,323.95,100.06
+ORD-12223,2023-11-07,David Key,North,Electronics,1,790.74,534.93,255.81
+ORD-12224,2023-06-02,Katie Wolf,North,Electronics,1,225.25,127.87,97.38
+ORD-12225,2023-11-26,Angela Sutton,West,Electronics,3,663.05,384.14,836.73
+ORD-12226,2023-11-27,Tracy Newman,West,Furniture,9,262.94,173.87,801.63
+ORD-12227,2023-10-16,Mary Gates,North,Furniture,4,445.03,329.08,463.8
+ORD-12228,2023-11-08,Cynthia Garner,West,Office Supplies,10,13.28,4.21,90.7
+ORD-12229,2023-07-18,Suzanne Thomas,North,Electronics,1,174.24,93.56,80.68
+ORD-12230,2023-11-11,Timothy Rose,West,Clothing,4,43.21,17.45,103.04
+ORD-12231,2023-02-04,James Williams,West,Office Supplies,7,28.27,13.86,100.87
+ORD-12232,2023-12-05,Martin Jordan,West,Office Supplies,2,7.09,3.24,7.7
+ORD-12233,2023-02-11,Teresa Black,West,Furniture,8,192.45,151.11,330.72
+ORD-12234,2023-12-16,Todd Howard,North,Furniture,5,292.16,182.66,547.5
+ORD-12235,2023-12-15,Gerald Soto,North,Clothing,2,105.47,58.53,93.88
+ORD-12236,2023-10-15,Valerie Hansen,East,Furniture,5,118.66,93.69,124.85
+ORD-12237,2023-06-28,Benjamin Clark,North,Office Supplies,10,22.87,9.32,135.5
+ORD-12238,2023-07-04,Brandon Wallace Jr.,West,Electronics,3,894.92,565.53,988.17
+ORD-12239,2023-05-25,Kimberly Love,North,Office Supplies,10,33.36,10.95,224.1
+ORD-12240,2023-04-15,Samantha Price,North,Furniture,4,114.2,83.58,122.48
+ORD-12241,2023-02-19,Shelia Jackson,West,Office Supplies,8,17.99,6.62,90.96
+ORD-12242,2023-03-27,Alexander Meyer,West,Furniture,9,319.32,210.91,975.69
+ORD-12243,2023-03-28,Jessica Pope DVM,East,Clothing,4,114.55,50.33,256.88
+ORD-12244,2023-10-29,Tracy Smith,East,Office Supplies,9,19.62,6.18,120.96
+ORD-12245,2023-09-27,Latoya Stokes,North,Electronics,8,527.48,300.1,1819.04
+ORD-12246,2023-11-15,Julie Lopez,North,Clothing,6,16.23,8.07,48.96
+ORD-12247,2023-09-30,Michael Benson,North,Electronics,8,168.47,115.98,419.92
+ORD-12248,2023-10-08,Harold Parker,West,Clothing,1,74.11,31.95,42.16
+ORD-12249,2023-04-21,Anthony Chaney,North,Office Supplies,10,42.03,17.86,241.7
+ORD-12250,2023-07-15,Melissa Chen,West,Electronics,9,570.77,291.45,2513.88
+ORD-12251,2023-04-09,Matthew Kim,West,Electronics,2,258.78,170.9,175.76
+ORD-12252,2023-11-25,George Smith,North,Electronics,5,693.49,412.65,1404.2
+ORD-12253,2023-03-07,Kurt King,East,Clothing,6,126.22,67.8,350.52
+ORD-12254,2023-03-21,Victoria Smith,South,Furniture,3,74.44,46.82,82.86
+ORD-12255,2023-10-16,Derek Harmon,North,Electronics,1,425.53,254.28,171.25
+ORD-12256,2023-03-30,Daniel Peterson,East,Office Supplies,9,19.33,9.25,90.72
+ORD-12257,2023-12-05,Samantha Richard,North,Furniture,8,212.33,142.11,561.76
+ORD-12258,2023-07-28,Brenda Torres,North,Electronics,5,270.52,164.89,528.15
+ORD-12259,2023-12-28,Kirk Gilbert,West,Electronics,8,566.15,390.4,1406.0
+ORD-12260,2023-01-07,Amanda Bennett,South,Clothing,2,46.91,20.62,52.58
+ORD-12261,2023-11-05,Amy Mitchell,South,Furniture,3,132.55,97.91,103.92
+ORD-12262,2023-10-05,Emily Morris,West,Clothing,3,93.47,38.15,165.96
+ORD-12263,2023-07-14,Patrick Hicks,North,Furniture,7,71.07,43.21,195.02
+ORD-12264,2023-12-06,Adam Ray,South,Furniture,1,438.21,317.54,120.67
+ORD-12265,2023-10-17,Ashley Hill,East,Clothing,5,44.93,21.52,117.05
+ORD-12266,2023-05-29,Christopher Rogers,South,Electronics,1,925.15,591.78,333.37
+ORD-12267,2023-10-08,Matthew Hughes,East,Clothing,5,107.31,61.24,230.35
+ORD-12268,2023-09-17,Jacob Prince,West,Office Supplies,10,32.06,12.3,197.6
+ORD-12269,2023-10-02,David Kirby,West,Furniture,4,245.68,171.34,297.36
+ORD-12270,2023-12-07,Jason Gonzales,West,Clothing,8,65.02,34.51,244.08
+ORD-12271,2023-01-09,Mitchell Vaughan,North,Furniture,3,107.35,68.57,116.34
+ORD-12272,2023-04-27,Stephanie Lee,East,Electronics,5,989.73,649.02,1703.55
+ORD-12273,2023-12-15,James Marshall,North,Office Supplies,6,17.08,5.43,69.9
+ORD-12274,2023-12-05,Kathryn Walker,West,Furniture,8,90.94,69.29,173.2
+ORD-12275,2023-11-30,Heather Ellis,East,Clothing,3,99.49,40.75,176.22
+ORD-12276,2023-10-29,Jenna Rivera,West,Electronics,6,244.48,168.02,458.76
+ORD-12277,2023-10-20,Megan Hopkins,East,Electronics,2,579.91,327.09,505.64
+ORD-12278,2023-12-14,Cameron Lopez,North,Clothing,7,27.98,15.46,87.64
+ORD-12279,2023-11-08,Sandra Navarro,East,Electronics,5,105.02,70.53,172.45
+ORD-12280,2023-04-16,Jeffrey Brooks PhD,South,Furniture,2,285.05,203.79,162.52
+ORD-12281,2023-02-03,Kyle Byrd,East,Clothing,1,118.98,69.93,49.05
+ORD-12282,2023-10-05,Kimberly Diaz,West,Furniture,10,245.45,170.08,753.7
+ORD-12283,2023-09-21,Laura Schneider,East,Clothing,8,103.92,44.52,475.2
+ORD-12284,2023-10-26,Jody Nelson,West,Office Supplies,7,22.95,10.76,85.33
+ORD-12285,2023-01-28,Elizabeth Farrell,North,Office Supplies,6,7.98,3.67,25.86
+ORD-12286,2023-01-06,Christopher Ramirez,East,Furniture,7,344.64,244.97,697.69
+ORD-12287,2023-12-31,Ryan Jones,West,Electronics,5,559.53,343.76,1078.85
+ORD-12288,2023-01-12,Carlos Chapman,East,Furniture,10,97.53,61.18,363.5
+ORD-12289,2023-02-15,Dustin Phelps,North,Clothing,9,104.86,60.08,403.02
+ORD-12290,2023-04-09,Melissa Smith,East,Electronics,9,568.14,380.85,1685.61
+ORD-12291,2023-11-07,Crystal Gaines,South,Clothing,1,41.84,17.69,24.15
+ORD-12292,2023-08-25,Stanley Santiago,North,Electronics,6,286.55,164.66,731.34
+ORD-12293,2023-12-20,John Murphy,East,Electronics,10,864.29,459.55,4047.4
+ORD-12294,2023-07-27,Brandon Flores,South,Furniture,2,414.1,249.31,329.58
+ORD-12295,2023-12-24,Brian Reed,West,Clothing,6,112.43,48.74,382.14
+ORD-12296,2023-04-19,Douglas Payne,East,Clothing,4,90.34,52.29,152.2
+ORD-12297,2023-02-26,Eric Howard,West,Electronics,9,958.49,588.98,3325.59
+ORD-12298,2023-03-16,Jordan Wilkins,West,Furniture,4,154.77,123.78,123.96
+ORD-12299,2023-11-19,Brooke George,North,Clothing,10,77.42,42.25,351.7
+ORD-12300,2023-03-10,Michelle Scott,North,Clothing,4,15.0,6.43,34.28
+ORD-12301,2023-10-16,Steven Barnes,North,Clothing,2,132.83,55.29,155.08
+ORD-12302,2023-03-12,Dana Day,North,Furniture,6,462.98,341.28,730.2
+ORD-12303,2023-12-27,Robert Ward,North,Office Supplies,4,38.27,14.83,93.76
+ORD-12304,2023-12-12,Paula Miller,West,Furniture,3,249.82,198.23,154.77
+ORD-12305,2023-12-02,Tony Shelton,East,Clothing,5,115.22,64.04,255.9
+ORD-12306,2023-06-13,Michelle Massey,East,Furniture,5,312.04,191.81,601.15
+ORD-12307,2023-11-13,Melanie Gregory,East,Office Supplies,7,48.17,21.28,188.23
+ORD-12308,2023-09-24,Daniel Estrada,East,Electronics,8,957.66,493.76,3711.2
+ORD-12309,2023-12-01,Crystal Johnson,North,Clothing,3,137.07,75.76,183.93
+ORD-12310,2023-07-09,Craig Smith,North,Electronics,3,807.78,457.99,1049.37
+ORD-12311,2023-01-09,Brett Wolf,North,Electronics,3,97.19,60.48,110.13
+ORD-12312,2023-10-03,Anthony Austin,East,Office Supplies,8,17.04,7.93,72.88
+ORD-12313,2023-02-14,Andrew Nguyen,East,Furniture,8,349.28,262.45,694.64
+ORD-12314,2023-12-03,Scott Jones,North,Office Supplies,3,25.31,11.43,41.64
+ORD-12315,2023-03-03,Kristina Cline,West,Electronics,3,218.47,133.84,253.89
+ORD-12316,2023-11-01,Laura Harris,East,Clothing,1,60.98,33.14,27.84
+ORD-12317,2023-10-26,Vickie Collins,North,Clothing,6,43.91,20.25,141.96
+ORD-12318,2023-11-21,Joel Taylor,East,Electronics,8,890.27,554.6,2685.36
+ORD-12319,2023-06-03,Joyce Kent,West,Clothing,4,107.67,56.05,206.48
+ORD-12320,2023-09-27,David Barry,South,Clothing,1,71.85,40.38,31.47
+ORD-12321,2023-11-01,Joseph Herring,South,Furniture,1,390.04,308.34,81.7
+ORD-12322,2023-11-15,Michael Brown,North,Clothing,3,79.39,34.92,133.41
+ORD-12323,2023-06-02,Mr. David Hahn,North,Clothing,1,25.25,13.48,11.77
+ORD-12324,2023-03-11,Samantha Rodgers,East,Furniture,8,486.34,329.91,1251.44
+ORD-12325,2023-07-12,Heather Campbell,East,Office Supplies,7,36.02,12.18,166.88
+ORD-12326,2023-12-03,James Gutierrez,East,Furniture,6,401.99,280.88,726.66
+ORD-12327,2023-11-02,Christopher Hobbs,West,Electronics,3,165.59,114.06,154.59
+ORD-12328,2023-12-13,Jeanette Palmer,North,Electronics,4,574.53,314.08,1041.8
+ORD-12329,2023-01-06,Katelyn Vaughn,North,Electronics,10,264.55,171.98,925.7
+ORD-12330,2023-11-19,Stephanie Jennings,South,Clothing,2,149.5,60.69,177.62
+ORD-12331,2023-07-11,Debbie Perez,East,Clothing,2,69.41,39.71,59.4
+ORD-12332,2023-12-04,David Wilkins,North,Office Supplies,8,10.01,4.83,41.44
+ORD-12333,2023-02-05,Dana Ruiz,East,Office Supplies,5,23.57,10.54,65.15
+ORD-12334,2023-06-24,Tracy Evans,North,Clothing,9,66.41,32.78,302.67
+ORD-12335,2023-10-20,Michael Lee,East,Clothing,7,64.75,36.26,199.43
+ORD-12336,2023-11-20,Christina Jones,East,Office Supplies,3,8.76,4.11,13.95
+ORD-12337,2023-11-20,Evan Hampton,West,Furniture,5,310.94,221.58,446.8
+ORD-12338,2023-11-29,Linda Wise,West,Clothing,9,118.34,53.58,582.84
+ORD-12339,2023-03-14,Christina Wright,South,Electronics,2,388.29,194.71,387.16
+ORD-12340,2023-02-12,Jeffrey Gray,North,Clothing,6,113.43,67.73,274.2
+ORD-12341,2023-05-19,Jennifer Miller,North,Electronics,5,697.08,422.3,1373.9
+ORD-12342,2023-02-23,Kristine Watts,West,Office Supplies,1,12.38,4.89,7.49
+ORD-12343,2023-03-25,Jeffrey Levine,East,Clothing,9,105.7,47.12,527.22
+ORD-12344,2023-10-15,Jimmy Heath,East,Office Supplies,7,45.91,17.83,196.56
+ORD-12345,2023-08-21,Gene King,North,Furniture,5,215.14,148.81,331.65
+ORD-12346,2023-08-21,Lee Garcia,East,Office Supplies,5,44.72,20.15,122.85
+ORD-12347,2023-11-27,Juan Baker,North,Clothing,9,118.9,63.19,501.39
+ORD-12348,2023-08-07,Barry Ortiz,East,Electronics,5,513.82,278.77,1175.25
+ORD-12349,2023-12-20,Jennifer Smith,South,Clothing,3,20.36,10.3,30.18
+ORD-12350,2023-10-25,Timothy Rice,South,Clothing,3,15.39,9.07,18.96
+ORD-12351,2023-07-31,Nicholas Bishop,East,Electronics,2,468.51,301.19,334.64
+ORD-12352,2023-06-13,Rhonda Edwards,West,Furniture,8,186.02,146.52,316.0
+ORD-12353,2023-01-07,Michael Green,North,Furniture,1,305.08,187.38,117.7
+ORD-12354,2023-05-20,Ryan Lowe,West,Electronics,10,333.47,203.43,1300.4
+ORD-12355,2023-11-04,Shawn Brandt,West,Clothing,6,116.56,53.56,378.0
+ORD-12356,2023-08-14,Jennifer Flores,West,Clothing,9,38.43,18.1,182.97
+ORD-12357,2023-10-27,Anthony Martinez,North,Office Supplies,6,17.94,6.32,69.72
+ORD-12358,2023-01-21,Joseph Landry,North,Office Supplies,8,6.58,2.41,33.36
+ORD-12359,2023-12-29,Shane White,West,Clothing,7,130.05,73.96,392.63
+ORD-12360,2023-12-10,Joshua Graham,East,Clothing,9,55.62,25.88,267.66
+ORD-12361,2023-04-21,Carmen Bell,East,Furniture,1,355.71,230.26,125.45
+ORD-12362,2023-02-11,David Jones,North,Electronics,3,691.78,355.49,1008.87
+ORD-12363,2023-03-09,Nicole Price MD,West,Electronics,4,320.74,179.03,566.84
+ORD-12364,2023-10-15,David Miller MD,East,Electronics,10,131.22,74.46,567.6
+ORD-12365,2023-11-14,Ronald Miller,North,Electronics,2,97.43,52.16,90.54
+ORD-12366,2023-10-21,Matthew Barnett,South,Clothing,2,15.39,7.79,15.2
+ORD-12367,2023-11-29,Andrew Davis,South,Clothing,1,96.41,53.19,43.22
+ORD-12368,2023-09-23,James Morrison,West,Office Supplies,5,49.65,17.37,161.4
+ORD-12369,2023-08-22,Michael Miller,North,Clothing,5,137.2,79.9,286.5
+ORD-12370,2023-10-05,Latasha Perez,West,Office Supplies,10,20.06,6.16,139.0
+ORD-12371,2023-06-25,Robert Riley,North,Office Supplies,9,48.21,18.17,270.36
+ORD-12372,2023-10-13,Ashley Cortez,West,Clothing,6,51.46,29.02,134.64
+ORD-12373,2023-01-03,Caitlin Hartman,East,Furniture,5,137.63,89.02,243.05
+ORD-12374,2023-12-23,Adam James,North,Office Supplies,5,45.52,18.55,134.85
+ORD-12375,2023-10-02,William Rivera,East,Furniture,4,198.65,141.31,229.36
+ORD-12376,2023-07-10,Charles Jones,East,Office Supplies,9,46.1,17.07,261.27
+ORD-12377,2023-11-27,Cindy Holmes,North,Furniture,1,272.03,193.3,78.73
+ORD-12378,2023-10-30,Justin Terry,South,Office Supplies,3,49.34,21.53,83.43
+ORD-12379,2023-06-06,James Stewart,East,Office Supplies,4,27.85,11.01,67.36
+ORD-12380,2023-12-30,Katrina Saunders,North,Office Supplies,1,35.56,14.44,21.12
+ORD-12381,2023-12-16,Judy West,East,Clothing,8,39.59,22.12,139.76
+ORD-12382,2023-07-06,Alexander Hobbs,West,Office Supplies,6,47.38,20.92,158.76
+ORD-12383,2023-08-29,Devin Gibbs,North,Furniture,3,288.44,208.61,239.49
+ORD-12384,2023-12-23,Diana Bruce,East,Electronics,8,383.66,243.75,1119.28
+ORD-12385,2023-08-01,Jesus Ellis,North,Office Supplies,2,46.07,18.03,56.08
+ORD-12386,2023-09-19,Ashley Martin,East,Clothing,7,62.67,36.82,180.95
+ORD-12387,2023-10-02,Erica Butler,South,Electronics,3,836.87,456.81,1140.18
+ORD-12388,2023-04-30,Julia Alexander,East,Electronics,4,425.15,275.93,596.88
+ORD-12389,2023-11-21,Ronald Mitchell,East,Office Supplies,9,21.54,6.94,131.4
+ORD-12390,2023-10-01,Michael Peck,West,Clothing,7,89.55,42.4,330.05
+ORD-12391,2023-10-14,Erica Perez,North,Furniture,1,129.4,78.48,50.92
+ORD-12392,2023-03-30,Ryan Beasley,East,Electronics,10,807.17,531.23,2759.4
+ORD-12393,2023-02-07,Linda White,East,Office Supplies,6,43.18,13.16,180.12
+ORD-12394,2023-09-27,Angelica Coleman,North,Electronics,6,473.17,329.65,861.12
+ORD-12395,2023-11-05,Derrick Walker,West,Furniture,8,172.09,122.04,400.4
+ORD-12396,2023-12-29,Alexandria Macdonald,North,Office Supplies,8,10.33,4.82,44.08
+ORD-12397,2023-11-02,Michelle Bonilla,South,Electronics,1,417.82,274.43,143.39
+ORD-12398,2023-04-15,Christopher Rhodes,West,Clothing,10,144.37,76.13,682.4
+ORD-12399,2023-06-14,Clarence Mann,East,Office Supplies,6,33.45,12.06,128.34
+ORD-12400,2023-02-07,Marilyn Fowler,West,Office Supplies,7,49.77,18.35,219.94
+ORD-12401,2023-02-25,Derrick Sullivan,East,Furniture,1,381.24,234.09,147.15
+ORD-12402,2023-05-26,Rebecca Martin,East,Clothing,6,107.93,57.34,303.54
+ORD-12403,2023-11-14,Eric Torres,East,Electronics,8,846.87,533.38,2507.92
+ORD-12404,2023-10-24,Laura Smith,South,Clothing,1,21.39,11.61,9.78
+ORD-12405,2023-12-13,Linda Martin,South,Furniture,3,99.31,68.77,91.62
+ORD-12406,2023-12-13,Laura Barnes PhD,North,Furniture,6,294.07,177.03,702.24
+ORD-12407,2023-11-17,Taylor Taylor,East,Office Supplies,8,45.65,14.99,245.28
+ORD-12408,2023-08-28,Melanie Stanton,North,Clothing,4,29.8,15.5,57.2
+ORD-12409,2023-12-25,Lisa Park,South,Furniture,3,148.73,98.14,151.77
+ORD-12410,2023-10-18,Mary Callahan,East,Office Supplies,1,46.72,15.46,31.26
+ORD-12411,2023-09-18,Kristen Harrison,West,Clothing,9,109.53,47.52,558.09
+ORD-12412,2023-07-12,Susan Dawson,North,Furniture,1,341.4,267.85,73.55
+ORD-12413,2023-11-26,Stephen Jacobs,East,Furniture,10,294.26,229.15,651.1
+ORD-12414,2023-11-07,Lauren Aguilar,East,Electronics,8,923.71,572.18,2812.24
+ORD-12415,2023-12-31,Paul Norris,East,Clothing,2,81.11,34.0,94.22
+ORD-12416,2023-12-03,William Moore,West,Furniture,4,279.19,176.02,412.68
+ORD-12417,2023-04-04,Robert Warren,East,Office Supplies,6,21.82,8.37,80.7
+ORD-12418,2023-08-22,Monica Lee,South,Clothing,3,133.67,61.1,217.71
+ORD-12419,2023-12-07,Paula Johnson,West,Furniture,9,385.78,260.98,1123.2
+ORD-12420,2023-04-23,Kimberly Compton,North,Office Supplies,3,35.59,14.36,63.69
+ORD-12421,2023-11-24,Corey Smith,East,Electronics,7,300.09,152.19,1035.3
+ORD-12422,2023-06-09,Alisha Smith,West,Furniture,3,358.75,263.76,284.97
+ORD-12423,2023-07-15,Gregory Williamson,West,Electronics,6,690.44,360.23,1981.26
+ORD-12424,2023-09-24,Alison Mayo,North,Office Supplies,6,23.45,9.47,83.88
+ORD-12425,2023-09-26,Amber Miller,West,Furniture,10,237.51,176.41,611.0
+ORD-12426,2023-01-27,Charles Poole,North,Furniture,8,213.0,132.94,640.48
+ORD-12427,2023-01-23,Luis Rodriguez,North,Clothing,10,82.23,41.61,406.2
+ORD-12428,2023-12-25,Megan Douglas,West,Furniture,8,178.19,132.21,367.84
+ORD-12429,2023-03-10,Debra Donaldson,South,Furniture,1,479.37,301.8,177.57
+ORD-12430,2023-10-09,Gail Lee,West,Clothing,3,91.52,49.64,125.64
+ORD-12431,2023-05-09,Alejandro Ford,East,Furniture,6,219.83,148.92,425.46
+ORD-12432,2023-02-07,Benjamin Lucas,North,Office Supplies,10,33.76,16.44,173.2
+ORD-12433,2023-09-29,William Valencia,North,Furniture,3,462.18,278.25,551.79
+ORD-12434,2023-06-23,James Sutton MD,West,Office Supplies,5,27.59,9.63,89.8
+ORD-12435,2023-10-09,Bruce Mercado,North,Office Supplies,8,28.75,12.42,130.64
+ORD-12436,2023-01-10,Stephanie Ross,East,Office Supplies,4,46.54,18.04,114.0
+ORD-12437,2023-07-13,Brenda Buckley,South,Clothing,2,62.38,35.04,54.68
+ORD-12438,2023-12-17,Kathryn Preston,North,Furniture,5,50.57,32.3,91.35
+ORD-12439,2023-02-20,Sara Owens,North,Clothing,2,92.69,50.58,84.22
+ORD-12440,2023-10-10,Patrick Shah,West,Electronics,3,108.42,61.53,140.67
+ORD-12441,2023-08-22,Dr. Jack Mckenzie,North,Clothing,3,53.94,28.69,75.75
+ORD-12442,2023-05-02,Marcus Boyd,West,Office Supplies,9,9.73,4.0,51.57
+ORD-12443,2023-12-10,Kimberly Ray,West,Furniture,8,176.06,129.47,372.72
+ORD-12444,2023-11-20,Philip Gentry,East,Clothing,3,140.1,70.2,209.7
+ORD-12445,2023-06-20,Patricia Smith,South,Furniture,1,150.11,117.97,32.14
+ORD-12446,2023-10-16,Kathryn Patton,West,Clothing,5,54.37,25.36,145.05
+ORD-12447,2023-12-01,Denise Hernandez,East,Electronics,8,242.74,141.11,813.04
+ORD-12448,2023-12-30,Andrea Savage,North,Clothing,7,135.18,56.08,553.7
+ORD-12449,2023-01-21,Christopher Hamilton,North,Furniture,7,208.91,157.95,356.72
+ORD-12450,2023-08-27,Monica Whitney,West,Furniture,2,455.68,314.8,281.76
+ORD-12451,2023-06-13,Joshua Miranda,East,Clothing,5,112.58,62.02,252.8
+ORD-12452,2023-12-17,Alec Leonard,West,Furniture,10,26.08,18.71,73.7
+ORD-12453,2023-07-11,Randy Wilson,East,Clothing,7,104.33,55.02,345.17
+ORD-12454,2023-10-20,Christina Green,South,Clothing,2,85.53,46.33,78.4
+ORD-12455,2023-11-18,Julie Johnson,West,Clothing,1,55.36,23.07,32.29
+ORD-12456,2023-06-07,Jennifer Bullock,West,Clothing,2,93.41,40.34,106.14
+ORD-12457,2023-12-20,John Zimmerman,West,Furniture,9,57.25,40.23,153.18
+ORD-12458,2023-04-16,Tracy Brown,North,Clothing,1,29.67,14.54,15.13
+ORD-12459,2023-03-19,David Cox,North,Office Supplies,5,32.99,11.88,105.55
+ORD-12460,2023-12-20,Mike Wilson,East,Furniture,5,158.89,104.94,269.75
+ORD-12461,2023-12-06,Gary Stone,West,Clothing,1,120.98,52.53,68.45
+ORD-12462,2023-10-07,Jacob Holland,East,Furniture,4,181.01,118.1,251.64
+ORD-12463,2023-11-20,Richard Smith,North,Office Supplies,3,29.64,10.8,56.52
+ORD-12464,2023-02-06,Larry Maldonado,North,Furniture,2,293.06,228.33,129.46
+ORD-12465,2023-04-25,Sarah Hoffman,East,Clothing,2,47.53,24.3,46.46
+ORD-12466,2023-10-24,Peter Gregory,North,Clothing,8,125.7,50.77,599.44
+ORD-12467,2023-02-18,Robert Crawford,South,Clothing,3,53.6,23.42,90.54
+ORD-12468,2023-10-05,Scott Jones,West,Office Supplies,5,48.42,22.31,130.55
+ORD-12469,2023-01-15,Dustin Blanchard,North,Office Supplies,9,38.69,12.37,236.88
+ORD-12470,2023-09-09,Sarah Stanley MD,West,Furniture,3,118.91,89.23,89.04
+ORD-12471,2023-07-13,Christopher Stanley,East,Furniture,10,298.49,206.14,923.5
+ORD-12472,2023-10-31,Susan Hernandez,North,Furniture,6,334.89,255.72,475.02
+ORD-12473,2023-02-06,Alexis Clarke,West,Furniture,7,251.34,156.3,665.28
+ORD-12474,2023-11-22,Brian Galvan,West,Clothing,10,121.64,72.78,488.6
+ORD-12475,2023-10-23,Carmen Campbell,West,Office Supplies,7,5.74,2.67,21.49
+ORD-12476,2023-10-18,Shane Meyers,South,Clothing,3,71.16,35.21,107.85
+ORD-12477,2023-02-09,Eric Reese,West,Electronics,5,884.46,525.8,1793.3
+ORD-12478,2023-05-19,Christopher Christensen,North,Clothing,1,54.67,22.98,31.69
+ORD-12479,2023-08-01,David Decker,East,Office Supplies,8,28.64,11.87,134.16
+ORD-12480,2023-12-28,Susan Gill,West,Clothing,5,92.3,50.18,210.6
+ORD-12481,2023-10-17,Shawn Hurst,North,Furniture,7,211.71,149.76,433.65
+ORD-12482,2023-12-13,Kenneth Alvarado,West,Furniture,2,191.36,144.43,93.86
+ORD-12483,2023-04-02,Edward Torres DVM,North,Clothing,3,90.22,51.02,117.6
+ORD-12484,2023-10-21,Nicole Collins,West,Electronics,7,207.25,127.73,556.64
+ORD-12485,2023-10-07,Kari Crosby,East,Clothing,6,71.46,35.6,215.16
+ORD-12486,2023-04-11,Abigail Ward,North,Clothing,10,55.7,22.43,332.7
+ORD-12487,2023-12-19,Erin Brown,East,Furniture,7,70.2,48.06,154.98
+ORD-12488,2023-10-31,Jacqueline Acosta,East,Clothing,10,141.8,79.49,623.1
+ORD-12489,2023-02-26,Betty Graves,East,Furniture,1,427.82,298.72,129.1
+ORD-12490,2023-07-27,Mark Hale,West,Electronics,2,528.65,337.45,382.4
+ORD-12491,2023-12-14,Karen Hale,North,Electronics,2,643.46,402.51,481.9
+ORD-12492,2023-05-16,Courtney Mueller,West,Clothing,9,66.11,33.22,296.01
+ORD-12493,2023-02-09,Joseph Jones,East,Electronics,7,894.11,564.06,2310.35
+ORD-12494,2023-11-07,Alexandra Eaton,West,Furniture,2,275.68,214.07,123.22
+ORD-12495,2023-01-22,Manuel Dougherty,East,Clothing,7,85.31,37.42,335.23
+ORD-12496,2023-08-22,Steve Malone,North,Electronics,6,479.39,307.72,1030.02
+ORD-12497,2023-10-01,Jennifer David,East,Clothing,7,17.27,9.15,56.84
+ORD-12498,2023-07-05,Janice Jenkins,West,Office Supplies,3,36.03,16.89,57.42
+ORD-12499,2023-10-22,Joshua Holt,East,Office Supplies,10,44.14,15.99,281.5

@@ -1,0 +1,60 @@
+// Total Revenue
+// Calculates the total sales value by multiplying the unit price by the quantity sold for each order line.
+Total Revenue = SUMX('sales_data', 'sales_data'[Unit_Price] * 'sales_data'[Quantity])
+
+// Total Profit
+// Sums up the calculated profit column across all orders.
+Total Profit = SUM('sales_data'[Profit])
+
+// Profit Margin %
+// Calculates the ratio of Total Profit to Total Revenue. Uses DIVIDE to safely handle potential divide-by-zero errors.
+Profit Margin % = DIVIDE([Total Profit], [Total Revenue], 0)
+
+// Total Orders
+// Counts the unique number of Order IDs. Useful for understanding transaction volume.
+Total Orders = DISTINCTCOUNT('sales_data'[Order_ID])
+
+// Average Order Value (AOV)
+// Calculates the average revenue generated per unique order.
+Average Order Value = DIVIDE([Total Revenue], [Total Orders], 0)
+
+// Total Units Sold
+// Calculates the overall volume of items sold across all orders.
+Total Units Sold = SUM('sales_data'[Quantity])
+
+// Previous Period Revenue (Month-over-Month)
+// Calculates Total Revenue for the previous month using the Date column.
+// Note: For best practice in Power BI, consider linking 'sales_data'[Date] to a dedicated Calendar table.
+Previous Month Revenue = CALCULATE([Total Revenue], PREVIOUSMONTH('sales_data'[Date]))
+
+// Revenue Growth % (Month-over-Month)
+// Calculates the percentage growth in revenue compared to the previous month.
+Revenue Growth % = 
+VAR PrevRev = [Previous Month Revenue]
+RETURN DIVIDE([Total Revenue] - PrevRev, PrevRev, 0)
+
+// Best Region
+// Identifies the region that generated the highest Total Revenue.
+Best Region = 
+CALCULATE (
+    MAX('sales_data'[Region]),
+    TOPN (
+        1, 
+        ALL('sales_data'[Region]), 
+        [Total Revenue], 
+        DESC
+    )
+)
+
+// Best Product Category
+// Identifies the product category that generated the highest Total Revenue.
+Best Category = 
+CALCULATE (
+    MAX('sales_data'[Category]),
+    TOPN (
+        1, 
+        ALL('sales_data'[Category]), 
+        [Total Revenue], 
+        DESC
+    )
+)
